@@ -35,6 +35,10 @@ Campos principais de cada cargo:
 
 ## Painel
 
+Publicado em **https://uiratan.github.io/painel-carreiras-ti/**. O workflow `.github/workflows/pages.yml` faz o build e publica a cada push na `master`.
+
+Para rodar localmente:
+
 ```bash
 cd site
 npm install
