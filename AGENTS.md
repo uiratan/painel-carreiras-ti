@@ -25,13 +25,14 @@ Os JSONs em `data/` são a fonte única do levantamento e alimentam o painel em 
 
 - `data/perfil.json`: perfil padrão, linha de corte, carreiras em escopo e data da última atualização.
 - `data/carreiras.json`: resumo e leis gerais das carreiras em escopo.
-- `data/cargos.json`: cargos, tabelas, componentes fixos e variáveis (fora da soma), regras de adicional, auxílios, evolução na carreira e selo de fonte (`lei`, `edital`, `compilacao`, `noticia`).
-- `data/concursos.json`: concursos abertos, em andamento, autorizados, previstos e vigentes.
-- `data/pendencias.json`: somente pendências abertas de verificação em fonte primária, parcelas variáveis e fatos futuros.
+- `data/cargos.json`: cargos, tabelas, componentes fixos e variáveis (fora da soma), regras de adicional, auxílios, evolução na carreira e selo de fonte (`lei`, `edital`, `compilacao`, `noticia`). Não guarda situação de concurso nem pendências.
+- `data/concursos.json`: concursos abertos, em andamento, autorizados, previstos e vigentes. Cada concurso exige `cargoId` de um cargo existente; é a única fonte da situação, e a do cargo é derivada dela no painel.
+- `data/pendencias.json`: somente pendências abertas de verificação em fonte primária, parcelas variáveis e fatos futuros. Usar `cargoId` quando a pendência for de um cargo; sem ele, vale para a carreira inteira.
+- `data/trts.json`: ranking dos TRTs para Analista Judiciário de TI (nomeações, vacâncias, provimento, último e próximo concurso).
 - `data/editais.json`: editais de tribunais para cargos de TI (cronograma, estrutura da prova, regras, retificações, inscritos e temas de conteúdo), base da aba de comparativo de editais.
 
 Ler os arquivos relevantes antes de responder e partir deles, reconferindo valores e situações que possam ter mudado.
 
 ## Manutenção
 
-Ao descobrir valor, regra de carreira, pendência resolvida ou mudança de situação, atualizar na mesma resposta os JSONs correspondentes em `data/` (e `atualizadoEm` em `data/perfil.json`). Depois de alterar `data/` ou `site/`, rodar `npm run build` em `site/`.
+Ao descobrir valor, regra de carreira, pendência resolvida ou mudança de situação, atualizar na mesma resposta os JSONs correspondentes em `data/` (e `atualizadoEm` em `data/perfil.json`). Mudança de situação vai só em `data/concursos.json`. Depois de alterar `data/` ou `site/`, rodar `npm run build` em `site/`; ele já roda `npm run validar` (ids, `cargoId` e campos removidos de `cargos.json`) antes do tsc e do vite.

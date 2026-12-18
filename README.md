@@ -4,13 +4,14 @@ Levantamento de concursos públicos com cargo ou área de Tecnologia da Informa�
 
 Cada cargo traz salário inicial, final de carreira, regras de evolução, adicionais de titulação, auxílios e a fonte de cada valor, lida na lei ou tabela oficial vigente sempre que existe.
 
-![Visão geral: indicadores, calculadora do perfil e filtros](docs/img/visao-geral.png)
+![Oportunidades: concursos ativos com ingresso, total do perfil e corte](docs/img/oportunidades.png)
 
 ## Estrutura
 
 ```
-data/   fonte única do levantamento (JSON)
-site/   painel em Vite + React + TypeScript + Recharts que lê data/
+data/      fonte única do levantamento (JSON)
+site/      painel em Vite + React + TypeScript + Recharts que lê data/
+scripts/   scripts de manutenção dos dados
 AGENTS.md  método de pesquisa (o perfil fica em data/perfil.json)
 ```
 
@@ -21,8 +22,14 @@ AGENTS.md  método de pesquisa (o perfil fica em data/perfil.json)
 | `perfil.json` | Perfil padrão (mestrado, cursos, certificações, filhos, linha de corte) e `atualizadoEm` |
 | `carreiras.json` | Resumo e leis gerais das 6 carreiras em escopo |
 | `cargos.json` | Cargos com `ingresso`, `topo`, componentes fixos/variáveis/condicionais, `adicionais`, `auxilios`, `evolucao` e `fonte` |
-| `concursos.json` | Concursos abertos, em andamento, autorizados, previstos e vigentes |
-| `pendencias.json` | O que ainda falta confirmar em fonte primária, parcelas variáveis e fatos futuros |
+| `concursos.json` | Concursos abertos, em andamento, autorizados, previstos e vigentes, cada um ligado ao cargo por `cargoId` |
+| `pendencias.json` | O que ainda falta confirmar em fonte primária, parcelas variáveis e fatos futuros; `cargoId` quando a pendência é de um cargo |
+| `trts.json` | Ranking dos 24 TRTs para Analista Judiciário de TI (nomeações, vacâncias, provimento, último e próximo concurso) |
+| `editais.json` | Editais de tribunais para cargos de TI: cronograma, estrutura da prova, retificações, inscritos e temas de conteúdo |
+
+A situação do concurso fica só em `concursos.json`. O cargo não guarda situação nem pendências: o painel deriva a situação do concurso mais relevante do cargo (aberto > em andamento > autorizado > previsto > suspenso > homologado; sem concurso, "sem previsão") e junta as pendências pelo `cargoId`.
+
+`npm run validar` (em `site/`) confere ids duplicados, `cargoId` obrigatório e existente em `concursos.json`, `cargoId` existente em `pendencias.json` e a ausência de `situacaoConcurso`/`pendencias` em `cargos.json`. O `npm run build` roda essa validação antes.
 
 Campos principais de cada cargo:
 
@@ -43,16 +50,19 @@ Para rodar localmente:
 cd site
 npm install
 npm run dev      # http://localhost:5173
-npm run build    # checagem de tipos + build de produção em site/dist
+npm run validar  # integridade referencial de data/
+npm run build    # validação + checagem de tipos + build de produção em site/dist
 ```
 
-O painel importa os JSONs pelo alias `@data` (definido em `vite.config.ts` e `tsconfig.json`). Ele mostra:
+O painel importa os JSONs pelo alias `@data` (definido em `vite.config.ts` e `tsconfig.json`). Tem cinco abas:
 
-- indicadores (quantos passam no corte pelo ingresso e pelo total, cargos com lei oficial, com final de carreira, pendências abertas);
-- calculadora do perfil, que recalcula o adicional de cada carreira pela regra da lei;
-- gráfico comparativo em dois modos: ingresso + perfil + auxílios, e salário inicial → final de carreira;
-- tabela de cargos com o detalhamento de parcelas, evolução na carreira, auxílios e fonte;
-- abas de carreiras/concursos e de pendências.
+1. **Oportunidades** (inicial): concursos abertos, em andamento, autorizados e previstos, da data mais próxima (fim da inscrição ou prova) para a mais distante, com banca, vagas de TI, ingresso, total com o perfil e se passa no corte.
+2. **Remuneração**: resumo do perfil com a calculadora recolhida (recalcula o adicional de cada carreira pela regra da lei), quantos passam no corte pelo ingresso e pelo total, filtros (carreira, situação, corte, busca e cargos sem TI confirmado), gráfico comparativo e tabela de cargos ordenável pelo cabeçalho.
+3. **Carreiras**: resumo e leis de cada carreira, seus cargos (ingresso → topo) e concursos homologados/vigentes.
+4. **Tribunais**: ranking dos TRTs e comparativo de editais.
+5. **Pendências**: agrupadas por carreira e por cargo; as sem `cargoId` ficam em "Carreira inteira".
+
+![Remuneração: perfil, indicadores, filtros e gráfico](docs/img/remuneracao.png)
 
 ### Gráfico comparativo
 
@@ -66,15 +76,17 @@ Salário inicial e final de carreira de cada cargo:
 
 ### Detalhe do cargo
 
-Ao clicar numa linha da tabela, o painel abre a lei e a estrutura da carreira, a evolução até o topo, os componentes da remuneração, os auxílios e as pendências do cargo:
+Clicar num cargo em qualquer aba (ou numa barra do gráfico) abre uma janela central em duas colunas: à esquerda a remuneração (fixos, adicional do perfil, auxílios e variáveis fora da soma) e a evolução até o topo; à direita os concursos e as pendências do cargo, e a lei e fonte. O endereço recebe `#cargo=<id>`, que serve de link direto. Fecha com Esc, com o botão ou clicando fora.
 
-![Detalhe de um cargo na tabela](docs/img/detalhe-cargo.png)
+![Detalhe do cargo com concursos e pendências](docs/img/detalhe-cargo.png)
 
-### Carreiras e pendências
+### Carreiras, tribunais e pendências
 
-![Aba de carreiras e concursos](docs/img/carreiras.png)
+![Aba de carreiras](docs/img/carreiras.png)
 
-![Aba de pendências](docs/img/pendencias.png)
+![Aba de tribunais](docs/img/tribunais.png)
+
+![Aba de pendências agrupadas por cargo](docs/img/pendencias.png)
 
 ## Método
 

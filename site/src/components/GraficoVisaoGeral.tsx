@@ -19,6 +19,7 @@ interface Props {
   criterioMinimo: number;
   modoCarreira: ModoCarreira;
   onModoCarreira: (modo: ModoCarreira) => void;
+  onAbrirCargo?: (cargoId: string) => void;
 }
 
 interface ChartDatum {
@@ -98,7 +99,7 @@ function CustomTooltip({ active, payload }: { active?: boolean; payload?: Array<
   );
 }
 
-export function GraficoVisaoGeral({ resultados, criterioMinimo, modoCarreira, onModoCarreira }: Props) {
+export function GraficoVisaoGeral({ resultados, criterioMinimo, modoCarreira, onModoCarreira, onAbrirCargo }: Props) {
   const [mostrarTodos, setMostrarTodos] = useState(false);
 
   const validos = resultados.filter((r) =>
@@ -191,7 +192,16 @@ export function GraficoVisaoGeral({ resultados, criterioMinimo, modoCarreira, on
       ) : (
         <div style={{ width: '100%', height }}>
           <ResponsiveContainer width="100%" height="100%">
-            <BarChart data={data} layout="vertical" margin={{ top: 24, right: 32, left: 10, bottom: 10 }}>
+            <BarChart
+              data={data}
+              layout="vertical"
+              margin={{ top: 24, right: 32, left: 10, bottom: 10 }}
+              style={onAbrirCargo ? { cursor: 'pointer' } : undefined}
+              onClick={(estado) => {
+                const id = (estado?.activePayload?.[0]?.payload as ChartDatum | undefined)?.id;
+                if (id && onAbrirCargo) onAbrirCargo(id);
+              }}
+            >
               <CartesianGrid strokeDasharray="3 3" stroke="#e5e7eb" horizontal={false} />
               <XAxis
                 type="number"

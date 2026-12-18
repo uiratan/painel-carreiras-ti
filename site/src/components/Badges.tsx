@@ -1,5 +1,20 @@
-import type { GrauFonte, Regime, SituacaoConcurso, TipoTI } from '../lib/types';
-import { LABELS_FONTE, LABELS_REGIME, LABELS_SITUACAO, LABELS_TIPO_TI } from '../lib/calculo';
+import type { GrauFonte, Pendencia, Regime, SituacaoConcurso, TipoTI } from '../lib/types';
+import { LABELS_FONTE, LABELS_REGIME, LABELS_SITUACAO, LABELS_TIPO_TI, SITUACOES_ATIVAS } from '../lib/calculo';
+
+const LABELS_TIPO_PEND: Record<Pendencia['tipo'], string> = {
+  fato_futuro: 'Fato futuro',
+  fonte_primaria: 'Fonte primária',
+  variavel: 'Parcela variável',
+  nao_lido: 'Não lido',
+};
+
+export function SeloPendencia({ tipo }: { tipo: Pendencia['tipo'] }) {
+  return (
+    <span className={`badge ${tipo === 'fato_futuro' ? 'badge-lei' : 'badge-compilacao'}`}>
+      {LABELS_TIPO_PEND[tipo]}
+    </span>
+  );
+}
 
 export function SeloFonte({ grau, title }: { grau: GrauFonte; title?: string }) {
   return (
@@ -26,11 +41,7 @@ export function SeloRegime({ regime }: { regime: Regime }) {
 }
 
 export function SeloSituacao({ situacao }: { situacao: SituacaoConcurso }) {
-  const isAtivo =
-    situacao === 'aberto' ||
-    situacao === 'em_andamento' ||
-    situacao === 'autorizado' ||
-    situacao === 'previsto';
+  const isAtivo = SITUACOES_ATIVAS.includes(situacao);
   return (
     <span className={`badge ${isAtivo ? 'badge-edital' : 'badge-carreira'}`}>
       {LABELS_SITUACAO[situacao]}

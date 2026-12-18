@@ -5,6 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "validar": "node scripts/validar-dados.mjs",
+    "prebuild": "npm run validar",
     "build": "tsc -b && vite build",
     "preview": "vite preview"
   },

@@ -1,107 +1,96 @@
-import type { Carreira, Concurso } from '../lib/types';
-import { LABELS_CARREIRA } from '../lib/calculo';
-import { SeloFonte, SeloSituacao } from './Badges';
+import type { Carreira, Concurso, ResultadoCalculo } from '../lib/types';
+import { formatBRL, formatData } from '../lib/calculo';
+import { SeloSituacao } from './Badges';
 
 interface Props {
   carreiras: Carreira[];
+  resultados: ResultadoCalculo[];
   concursos: Concurso[];
   onSelecionarCarreira: (carreiraId: string) => void;
+  onAbrirCargo: (cargoId: string) => void;
 }
 
-export function PainelCarreiras({ carreiras, concursos, onSelecionarCarreira }: Props) {
+export function PainelCarreiras({ carreiras, resultados, concursos, onSelecionarCarreira, onAbrirCargo }: Props) {
   return (
-    <div>
-      <div className="carreiras-grid">
-        {carreiras.map((c) => (
-          <article key={c.id} className="card" style={{ marginBottom: 0 }}>
+    <div className="carreiras-grid">
+      {carreiras.map((car) => {
+        const cargos = resultados
+          .filter((r) => r.cargo.carreira === car.id)
+          .sort((a, b) => (b.cargo.ingresso ?? -1) - (a.cargo.ingresso ?? -1));
+        const vigentes = concursos.filter((c) => c.carreira === car.id && c.situacao === 'homologado');
+
+        return (
+          <article key={car.id} className="card" style={{ marginBottom: 0 }}>
             <div className="card-header">
-              <h2 className="card-title">{c.nome}</h2>
-              <button
-                type="button"
-                className="btn-secondary"
-                onClick={() => onSelecionarCarreira(c.id)}
-              >
-                Filtrar cargos
+              <h2 className="card-title">{car.nome}</h2>
+              <button type="button" className="btn-secondary" onClick={() => onSelecionarCarreira(car.id)}>
+                Ver na remuneração
               </button>
             </div>
-            <p style={{ margin: '0 0 10px', fontSize: '0.88rem' }}>{c.resumo}</p>
-            <div style={{ marginBottom: 10 }}>
-              <strong style={{ fontSize: '0.78rem', textTransform: 'uppercase' }} className="muted">
-                Leis de referência
-              </strong>
-              <ul style={{ margin: '4px 0 0', paddingLeft: 18, fontSize: '0.83rem' }}>
-                {c.leisGerais.map((lei, idx) => (
+            <p style={{ margin: '0 0 10px', fontSize: '0.88rem' }}>{car.resumo}</p>
+
+            <div className="carreira-bloco">
+              <h4>Leis de referência</h4>
+              <ul style={{ margin: 0, paddingLeft: 18, fontSize: '0.83rem' }}>
+                {car.leisGerais.map((lei, idx) => (
                   <li key={idx}>{lei}</li>
                 ))}
               </ul>
             </div>
-            <p className="muted" style={{ margin: 0, fontSize: '0.83rem' }}>
-              {c.notas}
-            </p>
-          </article>
-        ))}
-      </div>
 
-      <section className="card">
-        <div className="card-header">
-          <div>
-            <h2 className="card-title">Concursos registrados ({concursos.length})</h2>
-            <p className="card-subtitle">
-              Concursos abertos, em andamento, autorizados, previstos e vigentes mapeados nos dados.
-            </p>
-          </div>
-        </div>
-        <div className="table-wrap">
-          <table className="data-table">
-            <thead>
-              <tr>
-                <th>Órgão</th>
-                <th>Carreira</th>
-                <th>Situação</th>
-                <th>Edital / Banca</th>
-                <th>Prova / Validade</th>
-                <th>Fonte</th>
-                <th>Notas</th>
-              </tr>
-            </thead>
-            <tbody>
-              {concursos.map((conc) => (
-                <tr key={conc.id} className="row-main" style={{ cursor: 'default' }}>
-                  <td>
-                    <strong>{conc.orgao}</strong>
-                    {conc.vagasTI !== null && (
-                      <div className="cargo-desc">
-                        {conc.vagasTI === 0 ? '0 vagas de TI' : `${conc.vagasTI} vagas TI`}
-                      </div>
-                    )}
-                  </td>
-                  <td>
-                    <span className="badge badge-carreira">{LABELS_CARREIRA[conc.carreira]}</span>
-                  </td>
-                  <td>
-                    <SeloSituacao situacao={conc.situacao} />
-                  </td>
-                  <td>
-                    <div>{conc.edital}</div>
-                    {conc.banca && <div className="cargo-desc">Banca: {conc.banca}</div>}
-                  </td>
-                  <td>
-                    {conc.inscricaoFim && <div className="cargo-desc">Inscrição até: {conc.inscricaoFim}</div>}
-                    {conc.dataProva && <div>Prova: {conc.dataProva}</div>}
-                    {conc.validadeAte && <div className="cargo-desc">Validade: {conc.validadeAte}</div>}
-                  </td>
-                  <td>
-                    <SeloFonte grau={conc.fonteGrau} />
-                  </td>
-                  <td style={{ maxWidth: 320, fontSize: '0.82rem' }} className="muted">
-                    {conc.notas}
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </section>
+            <div className="carreira-bloco">
+              <h4>Cargos ({cargos.length})</h4>
+              <ul className="carreira-cargos">
+                {cargos.map((r) => (
+                  <li key={r.cargo.id}>
+                    <button type="button" className="link-btn" onClick={() => onAbrirCargo(r.cargo.id)}>
+                      {r.cargo.orgao}
+                      {r.cargo.uf ? ` (${r.cargo.uf})` : ''} · <span className="muted">{r.cargo.cargo}</span>
+                    </button>
+                    <span className="carreira-valores">
+                      {formatBRL(r.cargo.ingresso)}
+                      {r.cargo.topo !== null && <span className="muted"> → {formatBRL(r.cargo.topo)}</span>}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="carreira-bloco">
+              <h4>Concursos homologados / vigentes ({vigentes.length})</h4>
+              {vigentes.length === 0 ? (
+                <p className="muted" style={{ margin: 0, fontSize: '0.83rem' }}>
+                  Nenhum concurso vigente registrado.
+                </p>
+              ) : (
+                <ul className="carreira-cargos">
+                  {vigentes.map((c) => (
+                    <li key={c.id}>
+                      {c.cargoId ? (
+                        <button type="button" className="link-btn" onClick={() => onAbrirCargo(c.cargoId)}>
+                          {c.orgao}
+                        </button>
+                      ) : (
+                        <span>{c.orgao}</span>
+                      )}
+                      <span className="carreira-valores">
+                        <SeloSituacao situacao={c.situacao} />
+                        {c.validadeAte && <span className="muted"> até {formatData(c.validadeAte)}</span>}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+
+            {car.notas && (
+              <p className="muted" style={{ margin: '10px 0 0', fontSize: '0.83rem' }}>
+                {car.notas}
+              </p>
+            )}
+          </article>
+        );
+      })}
     </div>
   );
 }

@@ -132,9 +132,7 @@ export interface Cargo {
   auxilios: Auxilio[];
   adicionais: RegraAdicional;
   fonte: Fonte;
-  situacaoConcurso: SituacaoConcurso;
   notas: string;
-  pendencias: string[];
 }
 
 export interface Concurso {
@@ -155,6 +153,7 @@ export interface Concurso {
 
 export interface Pendencia {
   id: string;
+  cargoId?: string;
   carreira: CarreiraId;
   orgao: string;
   descricao: string;
@@ -178,6 +177,7 @@ export interface ResultadoCalculo {
   passaNoTotal: boolean;
   ressalvaAdicional?: string;
   adicionalExcluidoPorRegra: boolean;
+  situacao: SituacaoConcurso;
 }
 
 export type SeloTRT = 'edital' | 'ato_oficial' | 'transparencia' | 'csjt_cnj' | 'calculo';

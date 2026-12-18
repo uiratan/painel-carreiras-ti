@@ -74,11 +74,7 @@
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15350.htm",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "previsto",
-    "notas": "Lei 15.350/2026 prevê vencimento S36 em R$ 13.394,05 (07/2027), R$ 17.157,78 (07/2028) e R$ 18.383,18 (07/2029). Concurso novo previsto para 2027, sem edital; concurso de 2022 válido até 06/2027.",
-    "pendencias": [
-      "Edital novo previsto para 2027"
-    ],
+    "notas": "Lei 15.350/2026 prevê vencimento S36 em R$ 13.394,05 (07/2027), R$ 17.157,78 (07/2028) e R$ 18.383,18 (07/2029).",
     "evolucao": {
       "estrutura": "Nível III — 2 classes, 10 padrões: Classe Inicial (S36 a S40) e Classe Especial (S41 a S45)",
       "padraoInicial": "Classe Inicial, Padrão S36",
@@ -173,13 +169,7 @@
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15349.htm",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
-    "notas": "Não há vaga de TI no concurso aberto (Edital 1/2026, Cebraspe, provas em 17/01/2027). Último concurso com Informática Legislativa foi em 2007 (FCC, 20 vagas + 1 PcD). Pró-Saúde exige contribuição do titular (29 a 33 anos: R$ 431,60; Res. 2/2025). Pré-escolar varia por estado (DF 1.364,92; MG/RJ/SP 1.284,50; PR/RS/SC 1.175,22).",
-    "pendencias": [
-      "Ato da Mesa para GDAE > 40% e cursos/certificações do AE",
-      "Tabela Pró-Saúde 2026",
-      "Confirmar 3 cargos vagos de TI em fonte oficial"
-    ],
+    "notas": "Pró-Saúde exige contribuição do titular (29 a 33 anos: R$ 431,60; Res. 2/2025). Pré-escolar varia por estado (DF 1.364,92; MG/RJ/SP 1.284,50; PR/RS/SC 1.175,22).",
     "evolucao": {
       "estrutura": "3 classes, 10 padrões: Classe A (1–4), Classe B (5–8) e Classe Especial (9–10)",
       "padraoInicial": "Classe A, Padrão 1",
@@ -276,12 +266,7 @@
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15351.htm",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "homologado",
     "notas": "Vencimento + GCE (0,5) + GDAE no piso de 40% sobre o maior vencimento (20.794,23). Resolução-TCU 381/2026 (BTCU) mantém 40% até ato próprio limitado ao IPCA e prevê AEQ após regulamentação. Portaria-TCU 15/2026 fixou auxílio-alimentação em R$ 1.860,44 (desde 01/02/2026). Em 17/12/2026 o Congresso rejeitou os dispositivos de 2027–2029 do Veto 13/2026 (vão à promulgação).",
-    "pendencias": [
-      "Ato do TCU fixando GDAE acima de 40%",
-      "Confirmar se pagamento do AEQ já ocorre"
-    ],
     "evolucao": {
       "estrutura": "3 classes, 13 padrões: Classe A (1–5), Classe B (6–9) e Classe Especial (10–13)",
       "padraoInicial": "Classe A, Padrão 1",
@@ -332,9 +317,7 @@
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/anexos/anl11890-01-10a.htm",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "em_andamento",
-    "notas": "Qualquer graduação. Prova realizada em 13/12/2026; resultado final previsto para 15/04/2027.",
-    "pendencias": [],
+    "notas": "Qualquer graduação.",
     "evolucao": {
       "estrutura": "4 classes, 20 padrões: Classe A (I–V), Classe B (I–V), Classe C (I–V) e Classe Especial (I–V)",
       "padraoInicial": "Classe A, Padrão I",
@@ -397,11 +380,7 @@
       "url": "https://www7.tcepe.tc.br/transparencia/folha/cons_valores_cargosefetivos/cons_valores_cargosefetivos.php",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "em_andamento",
-    "notas": "Reaplicação em 30/08/2026. Resultado final de Auditor TI em 08/12/2026, apenas CR, homologação pendente.",
-    "pendencias": [
-      "Confirmar tabela out/2026 e auxílio-alimentação em fonte primária"
-    ],
+    "notas": "",
     "evolucao": {
       "estrutura": "Classe única, 8 faixas salariais (ACE-3 a ACE-10; +8% entre faixas)",
       "padraoInicial": "ACE-3 (R$ 29.395,20)",
@@ -464,11 +443,7 @@
       "url": "https://www7.tcepe.tc.br/transparencia/folha/cons_valores_cargosefetivos/cons_valores_cargosefetivos.php",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "homologado",
-    "notas": "Analista TI homologado em 01/09/2026.",
-    "pendencias": [
-      "Confirmar tabela out/2026 e auxílio-alimentação em fonte primária"
-    ],
+    "notas": "",
     "evolucao": {
       "estrutura": "Classe única, 8 faixas salariais (ACE-1 a ACE-8; +8% entre faixas)",
       "padraoInicial": "ACE-1 (R$ 25.201,65)",
@@ -525,12 +500,7 @@
       "url": "https://www.tce.pr.gov.br/data/files/59/35/DB/A7/A538A910AE7937A96D1819A8/Tabela%20Remuneracao%202025.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "homologado",
     "notas": "Fixo no ingresso = M-01 R$ 14.226,11 + representação 80% R$ 11.380,89 = R$ 25.607,00 (+ alimentação R$ 2.500 = R$ 28.107,00). Bate com notícia oficial TCE-PR dez/2024 (R$ 24.265,13 = valor 2024 × 1,8). Topo P-13 = R$ 29.358,22 × 1,8 = R$ 52.844,80, limitado ao teto estadual. PL 644/2026 (+4,39% desde 01/05/2026) aprovado na ALEP segundo imprensa; número da lei não localizado — se vigente, M-01 = R$ 14.850,64 e fixo = R$ 26.731,15 (cálculo).",
-    "pendencias": [
-      "Confirmar número da lei de 2026 (PL 644/2026, +4,39% desde 01/05/2026) e tabela 2026 oficial",
-      "Tabela de Temporalidade (Anexo III Lei 18.691/2015) não lida"
-    ],
     "evolucao": {
       "estrutura": "Carreira de nível superior: Níveis M, N, O e P × Referências 1 a 13",
       "padraoInicial": "Nível M, Referência 01 (R$ 14.226,11 + 80% representação)",
@@ -600,12 +570,7 @@
       "url": "https://www.tcmrio.tc.br/Noticias/12821/Estrutura-remuneratoria_2026.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "previsto",
     "notas": "Classe D (2.722,46) + Gratificação de Controle Externo permanente de 680 pontos (ponto 31,06 = 21.120,80). Resolução TCMRio 143, de 08/07/2026 (DO.RIO), regulamenta a GDI (arts. 7º e 12 da Lei 9.204/2025): ciclo anual jan–dez, avaliação em março e implantação em julho (grupos A–D).",
-    "pendencias": [
-      "Percentual do AQ",
-      "Valor do ponto da GDI (ciclo regulamentado pela Res. TCMRio 143/2026)"
-    ],
     "evolucao": {
       "estrutura": "5 Classes de VB (D, C, B, A, Especial) e 5 Faixas de GCE (680 a 760 pts) a cada 5 anos + GDI acumulável até 300 pts",
       "padraoInicial": "Classe D / Faixa 1 (R$ 23.843,26)",
@@ -674,11 +639,7 @@
       "url": "https://www.sinj.df.gov.br/sinj/Norma/933f05bd8a48429f90eabc7dd313719e/Lei_7860_2026.html",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "homologado",
-    "notas": "Cebraspe 2024 (3 vagas TI + CR), validade prorrogada. Edital de 2026 (prova 22/11/2026) é apenas para Analista Administrativo.",
-    "pendencias": [
-      "Pré-escolar em fonte primária"
-    ],
+    "notas": "",
     "evolucao": {
       "estrutura": "4 classes × 6 padrões = 24 padrões: A (I–VI), B (I–VI), C (I–VI) e Especial (I–VI)",
       "padraoInicial": "Classe A, Padrão I",
@@ -731,11 +692,7 @@
       "url": "https://www.tcepi.tc.br/wp-content/uploads/2025/04/LEI-ESTADUAL-No-5.673-2007-PLANO-DE-CARGOS-DO-TCE-REDACAO-ATUALIZADA-ATE-A-LEI-No-8.943-2026-E-RESOL-TCEPI-15-2026.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "homologado",
     "notas": "Classe I = R$ 22.127,09 (jul/2026, Portaria 505/2026 — GD absorvida no vencimento) + AQ mestrado R$ 1.000 + alimentação R$ 2.999,92 = R$ 26.127,01. Passa de R$ 20 mil já no vencimento.",
-    "pendencias": [
-      "Confirmar valor atual do AQ de mestrado (R$ 800 + 25% Lei 7.710/2021 = R$ 1.000, cálculo)"
-    ],
     "evolucao": {
       "estrutura": "12 Classes (I a XII)",
       "padraoInicial": "Classe I (R$ 22.127,09)",
@@ -805,9 +762,7 @@
       "url": "https://www.tce.sp.gov.br/sites/default/files/transparencia/TABELAS%202026-01_0.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "em_andamento",
-    "notas": "Prova realizada em 11/10/2026. Total citado com saúde: R$ 24.146,20.",
-    "pendencias": [],
+    "notas": "Total citado com saúde: R$ 24.146,20.",
     "evolucao": {
       "estrutura": "3 Níveis (I–III) × 12 Graus (A–L): salto A→B = +10%, B→L = +3%/grau, mudança de nível ≈ +15,9%",
       "padraoInicial": "Nível I, Grau A (base R$ 19.036,55; c/ GCE 10% = R$ 20.940,20)",
@@ -859,9 +814,7 @@
       "url": "https://tcers.tc.br/repo/misc/tabela-de-vencimentos.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "homologado",
-    "notas": "Edital 1/2025 Cebraspe (5 vagas TI), homologado em 16/06/2026 (validade 2 anos). Auxílio-refeição não localizado.",
-    "pendencias": [],
+    "notas": "Auxílio-refeição não localizado.",
     "evolucao": {
       "estrutura": "Classe única, 16 níveis (A a P: +3%/nível de A a O e +5,24% de O a P)",
       "padraoInicial": "Nível A (R$ 20.572,72)",
@@ -919,9 +872,7 @@
       "url": "https://sapl.al.ma.leg.br/sapl/sapl_documentos/materia/55538_texto_integral",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "em_andamento",
-    "notas": "Prova realizada em 29/11/2026.",
-    "pendencias": [],
+    "notas": "",
     "evolucao": {
       "estrutura": "Classe única AUD, 16 padrões (AUD1 a AUD16; 15 degraus de +3%, jornada 30h)",
       "padraoInicial": "AUD1 (R$ 20.112,20)",
@@ -970,9 +921,7 @@
       "url": "https://wiki.tcerr.tc.br/index.php/Lei_Estadual_1.297/2019",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "homologado",
     "notas": "Fixo no ingresso: A-1 R$ 12.254,31 + Auxílio de Controle Externo R$ 7.819,98 = R$ 20.074,29; com mestrado (R$ 1.407,60) = R$ 21.481,89. Topo C-15 R$ 36.878,17 (+ auxílio). Lei 2.324/2026 acrescenta +35%/+25% ao auxílio para quem exerce função.",
-    "pendencias": [],
     "evolucao": {
       "estrutura": "3 Classes, 15 padrões: A (1–5), B (6–10), C (11–15)",
       "padraoInicial": "Classe A, Padrão 1 (R$ 12.254,31)",
@@ -1030,9 +979,7 @@
       "url": "https://www.tcees.tc.br/portal-da-transparencia/wp-content/uploads/sites/10/formidable/91/2026-10-QUADRO-OCUPACAO-CARGOS.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "aberto",
-    "notas": "PROCESSO ATUAL É TEMPORÁRIO (PSS 2/2026, contrato de 36 meses, sem progressão): 16 vagas (15 C# + 1 infra) + CR IA; inscrições 16/11 a 18/12/2026, sem prova, resultado jan/2027; 40h. Remuneração fixa R$ 17.645,21 + alimentação R$ 2.217,82 = R$ 19.863,03 (abaixo de R$ 20 mil por R$ 137); + creche R$ 1.194,94/filho, saúde variável e bonificação anual por desempenho (LC 994/2022). O topo de R$ 34.498,27 (Nível III, Ref. 15) é da carreira EFETIVA de Auditor de Controle Externo e não é alcançável pelo contratado temporário.",
-    "pendencias": [],
+    "notas": "PROCESSO ATUAL É TEMPORÁRIO (PSS 2/2026, contrato de 36 meses, sem progressão), 40h. Remuneração fixa R$ 17.645,21 + alimentação R$ 2.217,82 = R$ 19.863,03 (abaixo de R$ 20 mil por R$ 137); + creche R$ 1.194,94/filho, saúde variável e bonificação anual por desempenho (LC 994/2022). O topo de R$ 34.498,27 (Nível III, Ref. 15) é da carreira EFETIVA de Auditor de Controle Externo e não é alcançável pelo contratado temporário.",
     "evolucao": {
       "estrutura": "Carreira efetiva de referência (Auditor de Controle Externo, LC 622/2012): Níveis I–III × Referências 1–15. Temporário: sem carreira.",
       "padraoInicial": "Nível I, Ref. 1 — R$ 17.645,21 (valor pago ao temporário)",
@@ -1098,12 +1045,7 @@
       "url": "https://portal.tcm.sp.gov.br/Management/GestaoPublicacao/DocumentoId?idFile=828268bb-c873-4d7a-8d09-db7da4d5c2ea",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "homologado",
     "notas": "QTC-17 = R$ 16.358,74 (2026) + GIEP R$ 12.113,88 (após 6 meses) = R$ 28.472,62 + auxílios (alimentação R$ 2.167,19 e refeição ~R$ 2.181,96, valores de notícia). No ingresso imediato (sem GIEP) fica abaixo de R$ 20 mil; passa com GIEP. Tabela 2026: 18 = 17.994,59; 19 = 19.794,12; 20 = 21.773,50; 21 = 23.950,83; 22 = 26.345,94; 23 = 28.980,51; 24 = 31.878,62.",
-    "pendencias": [
-      "Anexo II da Lei 13.877/2004 (tempo e títulos por nível) não lido",
-      "Auxílios alimentação/refeição só em notícia"
-    ],
     "evolucao": {
       "estrutura": "8 níveis (QTC-17 a QTC-24)",
       "padraoInicial": "QTC-17 (R$ 16.358,74)",
@@ -1167,11 +1109,7 @@
       "url": "http://al.rn.leg.br/storage/legislacao/2026/vjgxm1a0txdjcsvg2tp8u2lbllr6tq.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "homologado",
-    "notas": "Prova em 11/04/2026, homologado em 11/08/2026, nomeações em 09/2026. Auxílio-saúde por faixa etária (Res. 27/2023) não lido. Analista Administrativo TI tem ingresso de R$ 11.016,92.",
-    "pendencias": [
-      "Valor do auxílio-saúde (Res. 27/2023)"
-    ],
+    "notas": "Auxílio-saúde por faixa etária (Res. 27/2023) não lido. Analista Administrativo TI tem ingresso de R$ 11.016,92.",
     "evolucao": {
       "estrutura": "4 Classes (A: 1–4, B: 5–7, C: 8–10, D: 11–13) + Classe Especial = 14 posições (+4% entre referências)",
       "padraoInicial": "Classe A, Referência 1 (R$ 16.237,63)",
@@ -1250,13 +1188,7 @@
       "descricao": "Lei MS 3.877/2010 consolidada + Leis 6.409/2025 e 6.562/2026 (valores 2026 calculados sobre a tabela TCE-MS ago/2024)",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "homologado",
     "notas": "A-I 2026 = R$ 14.774,93 (cálculo: 14.232,67 do edital × 1,0381). Topo E-III ≈ R$ 37.650,46 (34.521,83 × 1,0506 × 1,0381). Abaixo de R$ 20 mil no ingresso mesmo com auxílios de notícia; com GE máxima de 20% (R$ 2.954,99) + alimentação ≈ R$ 18.930.",
-    "pendencias": [
-      "Tabela oficial TCE-MS 2026 (valores calculados)",
-      "Percentual por título da Gratificação de Especialização",
-      "Auxílios só em notícia"
-    ],
     "evolucao": {
       "estrutura": "Classes A, B, C e Especial (E), cada uma com padrões I–III",
       "padraoInicial": "Classe A, Padrão I (R$ 14.774,93)",
@@ -1328,9 +1260,7 @@
       "url": "https://www.tce.mg.gov.br/IMG/PrestaContas/Transparencia/2026/tabela-de-vencimentos-01012026.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "homologado",
-    "notas": "Edital 1/2025 Cebraspe (10 vagas, prova 25/01/2026, homologado 05/2026; edital citava R$ 12.502,85). Confirmação de TC-59 como padrão de ingresso veio de notícia.",
-    "pendencias": [],
+    "notas": "O Edital 1/2025 citava R$ 12.502,85; a confirmação de TC-59 como padrão de ingresso veio de notícia.",
     "evolucao": {
       "estrutura": "3 Classes, 36 padrões (TC-59 a TC-94): C (59–67), B (68–78) e A (79–94)",
       "padraoInicial": "Classe C, Padrão TC-59 (R$ 13.870,65)",
@@ -1400,9 +1330,7 @@
       "url": "https://transparencia.tcero.tc.br/Servidores/Vencimentos",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "homologado",
     "notas": "Atualizado com tabela 2026 e todos os auxílios oficiais: fixo R$ 9.577,36 + mestrado R$ 798,42 + alimentação R$ 3.100,00 = R$ 13.475,78 fixo (+ Gratificação de Resultados 2026 de até R$ 4.104,90 Analista TI / R$ 5.037,95 Auditor + saúde até R$ 2.130,98).",
-    "pendencias": [],
     "evolucao": {
       "estrutura": "Níveis de atuação (Técnico Profissional, Especialista, Consultor) × Classes × Referências A–F (Anexo IV LC 1.023/2019)",
       "padraoInicial": "Técnico Profissional, Classe I, Ref. A (R$ 9.577,36)",
@@ -1481,9 +1409,7 @@
       "url": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/110399/lei-23237",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
     "notas": "A-1 2026 = R$ 14.144,57 + GIF mestrado 20% R$ 2.828,91 + alimentação R$ 1.414,46 + transporte R$ 1.414,46 = R$ 19.802,40 fixo (passa de R$ 20 mil no total, não no vencimento). + GD até R$ 1.414,46 e GCE até R$ 2.828,91. Edital aberto 01/2026 (FCC) é só para Técnico nível médio.",
-    "pendencias": [],
     "evolucao": {
       "estrutura": "4 Níveis (A–D) × 9 Graus",
       "padraoInicial": "Nível A, Grau 1 (R$ 14.144,57)",
@@ -1535,11 +1461,7 @@
       "url": "https://www.tcm.ba.gov.br/wp-content/uploads/2026/06/vencimentos-servidores-efetivos.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
     "notas": "A-1 R$ 13.193,44 + mestrado 2% (R$ 263,87) = R$ 13.457,31 fixo; com PVDF máxima (até R$ 10.705,20, variável) chegaria a ~R$ 24,2 mil. Topo fixo C-6 R$ 15.170,71. PL 26.450/2026 criaria 2 vagas.",
-    "pendencias": [
-      "Auxílios do TCM-BA"
-    ],
     "evolucao": {
       "estrutura": "3 Classes (A–C) × 6 Níveis",
       "padraoInicial": "Classe A, Nível 1 (R$ 13.193,44)",
@@ -1601,11 +1523,7 @@
       "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15160/8534.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "autorizado",
     "notas": "Ingresso fixo R$ 13.220,99; com mestrado R$ 17.187,29 (+ auxílio-alimentação). Lei 8.534/2026 art. 3º também reajustou o auxílio-alimentação em 4,72% (valor não localizado em fonte primária).",
-    "pendencias": [
-      "Valor do auxílio-alimentação 2026 (Lei 8.534/2026, art. 3º) em fonte primária"
-    ],
     "evolucao": {
       "estrutura": "4 classes + Especial: A (I–V), B (I–V), C (I–V), D (I–III) e Classe Especial — 19 posições, ~2% por referência",
       "padraoInicial": "Classe A, Referência I (R$ 13.220,99)",
@@ -1657,11 +1575,7 @@
       "url": "https://www.al.to.leg.br/arquivos/lei_5037-2026_80688.PDF",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "homologado",
-    "notas": "Topo F5 R$ 51.443,20 pela tabela, mas são 29 avanços de 2 anos. Concurso FGV 2022 válido até 10/02/2027.",
-    "pendencias": [
-      "Auxílio-alimentação R$ 2.440,30 (Ato 104/2026) só em notícia"
-    ],
+    "notas": "Topo F5 R$ 51.443,20 pela tabela, mas são 29 avanços de 2 anos.",
     "evolucao": {
       "estrutura": "6 classes (A–F) × 5 padrões = 30 posições, ~5% entre padrões",
       "padraoInicial": "Classe A, Padrão 1 (R$ 12.497,94)",
@@ -1732,9 +1646,7 @@
       "url": "https://ioepa.com.br/pages/2026/06/10/2026.06.10.DOE_4.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "homologado",
-    "notas": "FGV 2024, validade prorrogada.",
-    "pendencias": [],
+    "notas": "",
     "evolucao": {
       "estrutura": "5 Classes (A–E) × 4 Referências (01–04) = 20 posições (A-01 a E-04)",
       "padraoInicial": "Classe A, Referência 01 (R$ 11.522,80 fixo)",
@@ -1794,11 +1706,7 @@
       "url": "https://www.tcesc.tc.br/sites/default/files/2026-07/Valor_Subsidio_Remuneracao_2026.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "em_andamento",
-    "notas": "5 vagas + CR. Objetiva em 24/05/2026, discursiva em 09/08/2026, resultado final previsto em 02/02/2027.",
-    "pendencias": [
-      "Confirmar valor exato de 20% do último nível na tabela oficial"
-    ],
+    "notas": "",
     "evolucao": {
       "estrutura": "4 Níveis (13–16) × 9 Referências (A–I) = 36 posições (+1,6% entre referências)",
       "padraoInicial": "Nível 13, Referência A (R$ 11.220,60)",
@@ -1861,11 +1769,7 @@
       "url": "https://www.tce.ba.gov.br/institucional/transparencia/gestao-de-pessoas?catid=43%3Atransparencia&id=2416%3Atabela-de-vencimentos&view=article",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
     "notas": "Tabela do portal defasada (2023); valores atuais calculados pelas leis de revisão. A remuneração real depende fortemente da Parcela Variável (~67%).",
-    "pendencias": [
-      "Confirmar tabela 2026 publicada pelo TCE-BA (portal mostra base 2023)"
-    ],
     "evolucao": {
       "estrutura": "3 classes (A, B, C) × 6 referências = 18 posições",
       "padraoInicial": "Classe A, Referência 1 (R$ 11.731,07, calculado)",
@@ -1946,12 +1850,7 @@
       "url": "https://www.tcerj.tc.br/portalnovo/pagina/estrutura_remuneratoria",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "previsto",
     "notas": "Tabela oficial de 15/05/2026: vencimento-base 3ª Cat. (2000) R$ 9.896,63 + GCE (até 100%) R$ 9.896,63 = R$ 19.793,26 no teto (topo 1ª Cat. 2800: R$ 13.855,28 + R$ 13.855,28 = R$ 27.710,56), fora auxílios e AQF.",
-    "pendencias": [
-      "Interstício entre índices/categorias (Lei 4.787/2006, arts. 6º ss.) não lido",
-      "Percentual de mestrado do AQF (Res. 251/2006)"
-    ],
     "evolucao": {
       "estrutura": "3 Categorias (3ª, 2ª, 1ª) × 3 índices cada (2000–2800)",
       "padraoInicial": "3ª Categoria, índice 2000 (R$ 9.896,63 + GCE até 100%)",
@@ -2015,11 +1914,7 @@
       "url": "https://www.tce.ce.gov.br/pessoal/estrutura-remuneratoria",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
     "notas": "Jornada de 30h (6h/dia) com GDP 6h; opção de 8h eleva a GDP para R$ 4.335,68. Com mestrado: R$ 11.028,63 + auxílio-alimentação R$ 902.",
-    "pendencias": [
-      "Conferir no DOE o valor atualizado da GDP (2019: R$ 1.051 / R$ 3.153)"
-    ],
     "evolucao": {
       "estrutura": "23 referências (1 a 23), ~7% entre referências",
       "padraoInicial": "Referência 1 (R$ 7.605,90 + GDP)",
@@ -2062,11 +1957,7 @@
       "url": "https://sapl.al.al.leg.br/norma/4176",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
     "notas": "Valores calculados: tabela oficial de fev/2025 × 1,0426. O perfil (mestrado) chegaria à Classe D (R$ 14.891,13), ainda abaixo de R$ 20 mil.",
-    "pendencias": [
-      "Confirmar se a Classe D por mestrado pode ser concedida já no estágio probatório"
-    ],
     "evolucao": {
       "estrutura": "4 classes (A–D) × 7 níveis de tempo de serviço (ACE-1 a ACE-28), 10% entre classes",
       "padraoInicial": "Classe A, Nível 1 — ACE-1 (R$ 9.353,29)",
@@ -2119,11 +2010,7 @@
       "url": "https://app.tce.ap.gov.br/storage/portal/transparencia/arquivo/909/TABELA-DE-REMUNERA%C3%87AO-SERVIDORES-APOS-A-VIGENCIA-DA-LEI-3137.2024.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "autorizado",
     "notas": "Analista de Controle Externo (TI) pelo Anexo VIII da Lei 3.137/2024 (ingressantes após a lei). Auditor de Controle Externo: A1 R$ 8.659,12 e D35 R$ 16.165,30 na mesma tabela.",
-    "pendencias": [
-      "Valores dos auxílios alimentação e saúde (art. 56)"
-    ],
     "evolucao": {
       "estrutura": "4 classes (A–D) × 35 níveis, 1% por nível e ~10% por classe",
       "padraoInicial": "Classe A, Nível 1 (R$ 8.226,17)",
@@ -2176,11 +2063,7 @@
       "url": "https://sistemas.semas.pa.gov.br/legislacao/normas/view/907897",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
     "notas": "Fixo = 2,3 × VB (VB + 80% + 50%). Com GD máxima, ingresso ≈ R$ 16.721,09.",
-    "pendencias": [
-      "Confirmar ato do TCM-PA aplicando os 6% de 2026 (art. 59 da Lei 9.493)"
-    ],
     "evolucao": {
       "estrutura": "3 classes (A, B, Especial) × 5 padrões = 15 posições",
       "padraoInicial": "Classe A, Padrão 1 (VB R$ 3.624,75; fixo R$ 8.336,93)",
@@ -2237,11 +2120,7 @@
       "url": "https://app.al.ac.leg.br/legisla-e/legislacao/visualizar/9718",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "homologado",
     "notas": "Com mestrado e auxílio-alimentação: R$ 12.311,12. RGA estadual de 5,08% (jun/2026) não tem aplicação confirmada ao TCE-AC.",
-    "pendencias": [
-      "Confirmar se a RGA de 5,08% (jun/2026) foi aplicada aos servidores do TCE-AC"
-    ],
     "evolucao": {
       "estrutura": "4 classes: A, B, C (5 referências cada) e Especial (4) = 19 posições",
       "padraoInicial": "Classe A, Referência 1 (R$ 7.509,27)",
@@ -2302,11 +2181,7 @@
       "url": "https://aleselegis.al.se.leg.br/Arquivo/Documents/legislacao/html/l99232026.html",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "previsto",
     "notas": "Corrigido: faltavam os +6% de 2024 (Lei 9.344/2023) e de 2025 (Lei 9.596/2025). Ref. 01 = R$ 7.667,31; com mestrado (Ref. 03) R$ 8.614,99.",
-    "pendencias": [
-      "Auxílios alimentação (R$ 2.031,56) e saúde só em notícia"
-    ],
     "evolucao": {
       "estrutura": "20 referências (Ref. 01 a 20), 6% entre referências",
       "padraoInicial": "Referência 01 (R$ 7.667,31)",
@@ -2354,11 +2229,7 @@
       "url": "https://sapl3.al.pb.leg.br/media/sapl/public/normajuridica/2026/18747/lei_14.389.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "previsto",
-    "notas": "Sem cargo efetivo de TI. Ingresso fixo de R$ 21.863,51 (VB + representação + GCEX), acima de R$ 20 mil. Previsto para 2027.",
-    "pendencias": [
-      "Confirmar o valor da GCEX 2026 (R$ 10.150,47) em ato oficial (calculado de 8.759,08)"
-    ],
+    "notas": "Sem cargo efetivo de TI. Ingresso fixo de R$ 21.863,51 (VB + representação + GCEX), acima de R$ 20 mil.",
     "evolucao": {
       "estrutura": "30 níveis (níveis 1–3 com o mesmo valor)",
       "padraoInicial": "Nível 1 (VB+Rep R$ 11.713,04 + GCEX)",
@@ -2401,11 +2272,7 @@
       "url": "https://sigesp.tce.mt.gov.br/aplictransparencia/tce/?ug=128#/pessoal/servidores",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
     "notas": "Tabela oficial dez/2026: A-1 R$ 20.233,17 e D-6 R$ 43.843,73 (sujeito ao teto); confirma a estimativa anterior. Passa de R$ 20 mil já no ingresso. Com mestrado, a Classe D (D-1 R$ 29.690,42) fica acessível por promoção horizontal após avaliação de desempenho. Especialidade de TI não confirmada; último concurso em 2011.",
-    "pendencias": [
-      "Confirmar especialidade de TI"
-    ],
     "evolucao": {
       "estrutura": "4 Classes (A–D, por titulação/capacitação) × 6 Referências (por tempo/avaliação)",
       "padraoInicial": "Classe A, Referência 1 — R$ 20.233,17",
@@ -2470,11 +2337,7 @@
       "url": "https://egesp.tcmgo.tc.br/portaltransparencia/gestao_pessoas/detalhamento_folha",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
     "notas": "Tabela consolidada não publicada no portal (página vazia); A1 calculado pelo fator uniforme Anexo II → folha oficial (2,0405 em C1, C5, C6 e C7). Com mestrado e alimentação: R$ 14.136,36.",
-    "pendencias": [
-      "Confirmar valores da Classe D e do A1 em tabela oficial (nenhum servidor D/A na amostra da folha)"
-    ],
     "evolucao": {
       "estrutura": "4 classes: A (3 padrões), B (5), C (7) e D (7) = 22 posições",
       "padraoInicial": "Classe A, Padrão 1 (R$ 11.309,09, calculado)",
@@ -2553,9 +2416,7 @@
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15293.htm",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "em_andamento",
     "notas": "Tabela vigente desde 01/07/2026 (A-1: R$ 16.040,88; C-13: R$ 24.085,22). Em 17/12/2026 o Congresso rejeitou o Veto 45/2025, restaurando para promulgação parcelas futuras de +8% em jul/2027 (~R$ 17.324 inicial / ~R$ 26.012 topo) e +8% em jul/2028 (~R$ 18.710 inicial / ~R$ 28.093 topo).",
-    "pendencias": [],
     "evolucao": {
       "estrutura": "3 classes, 13 padrões: Classe A (1–5), Classe B (6–10) e Classe C (11–13)",
       "padraoInicial": "Classe A, Padrão 1",
@@ -2626,11 +2487,7 @@
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15373.htm",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "em_andamento",
     "notas": "Lei 15.373/2026 (1ª parcela +8% em 01/07/2026). Em 17/12/2026 o Congresso rejeitou o Veto 17/2026 (dispositivos 17.26.01 e 17.26.02 vão à promulgação), restaurando as parcelas de +8% em 01/07/2027 (~17.324,16) e +8% em 01/07/2028 (~18.710,09). Gratificações de Perícia/Projeto (35% sobre vencimento) exigem designação.",
-    "pendencias": [
-      "Auxílio-alimentação 2026 em fonte oficial"
-    ],
     "evolucao": {
       "estrutura": "3 classes, 13 padrões: Classe A (1–3), Classe B (4–8) e Classe C (9–13)",
       "padraoInicial": "Classe A, Padrão 1",
@@ -2683,9 +2540,7 @@
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15372.htm",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
     "notas": "Topo fixo com piso legal de 30 pts da GDADPU = R$ 11.386,08 (VB R$ 9.543,48 + GDADPU R$ 1.842,60). Com 100 pts de GDADPU (parcela variável +70 pts): inicial R$ 8.896,85 e topo R$ 15.685,48.",
-    "pendencias": [],
     "evolucao": {
       "estrutura": "4 classes, 20 padrões: Classe A (1–5), Classe B (6–11), Classe C (12–17) e Classe Especial (18–20)",
       "padraoInicial": "Classe A, Padrão 1 (piso fixo c/ 30 pts GDADPU)",
@@ -2743,11 +2598,7 @@
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/anexo/anexo1a100-lei15141.htm",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "autorizado",
-    "notas": "Cargo renomeado de Analista para Auditor pela Lei 15.141/2025. Portaria MGI 5.508, de 03/07/2026, autorizou concurso com 170 vagas (100 Auditor, 50 Técnico, 20 Procurador); prazo legal de 6 meses para edital até 03/01/2027. Em 17/12/2026 edital ainda não saiu (área de TI a confirmar).",
-    "pendencias": [
-      "Confirmar se o edital autorizado (Portaria MGI 5.508/2026, prazo até 03/01/2027) abrirá área de TI"
-    ],
+    "notas": "Cargo renomeado de Analista para Auditor pela Lei 15.141/2025.",
     "evolucao": {
       "estrutura": "4 classes, 20 padrões: Classe A (I–V), Classe B (I–V), Classe C (I–V) e Classe Especial (I–V)",
       "padraoInicial": "Classe A, Padrão I",
@@ -2799,12 +2650,7 @@
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/anexo/anexo1a100-lei15141.htm",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "homologado",
-    "notas": "Carreira nova de Inspetor Federal do Mercado de Capitais (Lei 15.141/2025, Anexo XCVI). Portal oficial da CVM (gov.br/cvm) confirma prorrogação da validade do concurso 2024 (FGV, 10 vagas TI) até novembro de 2028. Auxílio-alimentação Executivo Federal: 1.192,00 (confirmar aplicação).",
-    "pendencias": [
-      "Posicionamento de ingresso no Anexo XIII",
-      "Confirmar auxílios específicos"
-    ],
+    "notas": "Carreira nova de Inspetor Federal do Mercado de Capitais (Lei 15.141/2025, Anexo XCVI). Auxílio-alimentação Executivo Federal: 1.192,00 (confirmar aplicação).",
     "evolucao": {
       "estrutura": "4 classes, 20 padrões: Classe A (I–V), Classe B (I–V), Classe C (I–V) e Classe Especial (I–V)",
       "padraoInicial": "Classe A, Padrão I",
@@ -2856,11 +2702,7 @@
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/anexo/anexo1a100-lei15141.htm",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "homologado",
-    "notas": "Qualquer graduação. Edital 1/2025 (Cebraspe, 30 vagas TI), válido até 01/10/2027. Portaria 8.623 (10/12/2026) nomeou mais 40; Decreto 13.208 (15/12/2026) autorizou mais 35.",
-    "pendencias": [
-      "Confirmar auxílios específicos"
-    ],
+    "notas": "Qualquer graduação.",
     "evolucao": {
       "estrutura": "4 classes, 20 padrões: Classe A (I–V), Classe B (I–V), Classe C (I–V) e Classe Especial (I–V)",
       "padraoInicial": "Classe A, Padrão I",
@@ -2927,9 +2769,7 @@
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/anexos/anl11890-01-10a.htm",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "previsto",
-    "notas": "Edital 1/2024 (FGV, 13 vagas TI) venceu em 27/09/2026. Pedido de 120 vagas enviado ao MGI em maio/2026, sem autorização.",
-    "pendencias": [],
+    "notas": "",
     "evolucao": {
       "estrutura": "4 classes, 20 padrões: Classe A (I–V), Classe B (I–V), Classe C (I–V) e Classe Especial (I–V)",
       "padraoInicial": "Classe A, Padrão I",
@@ -2987,11 +2827,7 @@
       "url": "https://www.bndes.gov.br/wps/portal/site/home/acesso-a-informacao/acesso-informacao-empregados-publicos",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "homologado",
-    "notas": "ACT 2026–2028 assinado e NPCS atualizado na data-base set/2026 (vigente até 31/08/2027 — portal bndes.gov.br atualizado em 18/11/2026). Valor registrado (R$ 21.869,76 + alimentação/refeição R$ 2.999,83 = R$ 24.869,59) refere-se ao piso pós-ACT anterior; reajuste de set/2026 eleva ainda mais acima de R$ 20 mil. BNDES confirmou não ter feito novo concurso em 2025/2026 (Seleção 2024 segue vigente).",
-    "pendencias": [
-      "Ler o PDF do NPCS data-base set/2026 (bndes.gov.br) para o valor após reajustes 2025/2026 e verificar prorrogação em jan/2027"
-    ],
+    "notas": "ACT 2026–2028 assinado e NPCS atualizado na data-base set/2026 (vigente até 31/08/2027 — portal bndes.gov.br atualizado em 18/11/2026). Valor registrado (R$ 21.869,76 + alimentação/refeição R$ 2.999,83 = R$ 24.869,59) refere-se ao piso pós-ACT anterior; reajuste de set/2026 eleva ainda mais acima de R$ 20 mil.",
     "evolucao": {
       "estrutura": "Cargo único de Analista: 25 níveis × 4 steps (A–D) = 100 posições",
       "padraoInicial": "Nível 1, Step A (R$ 24.175,11)",
@@ -3045,11 +2881,7 @@
       "url": "https://www.finep.gov.br/documents/20117/1214466/25_05_2026_Todasastabelas-vigencia_01__09_2025.pdf/04d035e3-b44e-3fa9-0d2f-6565cd544e6d",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "homologado",
-    "notas": "ATUALIZADO pela tabela oficial PCE 01/09/2025 (finep.gov.br): Analista J-1 subiu de 16.776,59 (edital 2023) -> 17.555,02 (set/2024, +4,64%) -> 18.552,15 (set/2025, +5,68%). Agora passa de R$ 20 mil mesmo SEM mestrado somando alimentação/refeição (21.024,75), e com mestrado (piso do edital 1.553,39) já passa de 20 mil antes dos auxílios (20.105,54; total 22.578,14). Concurso 2023 prorrogado até 21/05/2028 (Edital 11/2026, DOU 15/05/2026).",
-    "pendencias": [
-      "Confirmar se houve reajuste de set/2026 e se a gratificação de mestrado (1.553,39 no edital) foi reajustada nos ACTs 2024/2025"
-    ],
+    "notas": "ATUALIZADO pela tabela oficial PCE 01/09/2025 (finep.gov.br): Analista J-1 subiu de 16.776,59 (edital 2023) -> 17.555,02 (set/2024, +4,64%) -> 18.552,15 (set/2025, +5,68%). Agora passa de R$ 20 mil mesmo SEM mestrado somando alimentação/refeição (21.024,75), e com mestrado (piso do edital 1.553,39) já passa de 20 mil antes dos auxílios (20.105,54; total 22.578,14).",
     "evolucao": {
       "estrutura": "PCE Analista: classes J (7 interníveis), P (8), S (8), M (5) = 28 posições",
       "padraoInicial": "J-1 (R$ 18.552,15)",
@@ -3113,12 +2945,7 @@
       "url": "https://petrobras.com.br/documents/d/f3a44542-113e-11ee-be56-0242ac120002/minuta-act-2025-2027ajustada-final-limpa?download=true",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
     "notas": "Vale-ceia de R$ 1.006,91 em dezembro, AMS (70/30) e PLR. Último concurso nível superior em 2021 (Cebraspe). Em 24/11/2026 a diretoria afirmou não haver previsão de concurso.",
-    "pendencias": [
-      "RMNR reajustada em set/2026",
-      "PLR e eventual adicional de título"
-    ],
     "evolucao": {
       "estrutura": "PCR nível superior: níveis 806A a 832B (27 níveis × colunas A/B); categorias Júnior 806A–810B, Pleno 811A–817B, Sênior 818A–824B, Master 825A–832B",
       "padraoInicial": "806A — SB R$ 8.647,34; RMNR adm. Área 1 R$ 15.200,52 (até 31/08/2026)",
@@ -3195,9 +3022,7 @@
       "url": "https://bancariosdf.com.br/documents/63/MINUTA_ACT_-_BRB_-_2026_2028.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
     "notas": "CP-34/2024 (IADES): cadastro de TI zerado com 40 nomeações no 1º semestre de 2026. O BRB não publica a tabela dos 48 padrões (no portal só remete à remuneração individual no Portal da Transparência do DF); o ACT fixa apenas o piso. Ingresso R$ 11.284,95 + alimentação R$ 2.439,80 ≈ R$ 13,7 mil, abaixo de R$ 20 mil.",
-    "pendencias": [],
     "evolucao": {
       "estrutura": "PCCR BRB (2012, revisão 2015): carreira tecnológica com 3 classes × 16 padrões = 48 padrões",
       "padraoInicial": "Padrão 1 — R$ 11.284,95 (piso mantido na data-base set/2026)",
@@ -3277,11 +3102,7 @@
       "url": "https://www.dataprev.gov.br/sites/default/files/arquivos/tabela_salarial_analista_de_ti_2026.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "em_andamento",
-    "notas": "Edital 001/2026 (FGV): 212 vagas, prova em 11/10/2026, resultado previsto em 14/01/2027. Tabela oficial (mai/2026): ingresso R$ 10.685,44 (nível 430 + adicional de atividade) e topo do cargo R$ 24.821,10 (nível 461 + adicional). Topo acima de R$ 20 mil, mas só com promoções por mérito ao longo de décadas. Benefícios do edital: ticket R$ 1.357,20, pré-escolar até R$ 1.758,35, reembolso de saúde, Prevdata, PLR e GVR.",
-    "pendencias": [
-      "Título no ACT e homologação"
-    ],
+    "notas": "Tabela oficial (mai/2026): ingresso R$ 10.685,44 (nível 430 + adicional de atividade) e topo do cargo R$ 24.821,10 (nível 461 + adicional). Topo acima de R$ 20 mil, mas só com promoções por mérito ao longo de décadas. Benefícios do edital: ticket R$ 1.357,20, pré-escolar até R$ 1.758,35, reembolso de saúde, Prevdata, PLR e GVR.",
     "evolucao": {
       "estrutura": "PCS 2008 — Analista de TI: níveis 430 a 461 em 3 módulos sobrepostos (M1 430–449, M2 436–454, M3 444–461); 32 níveis, interstício de 3% entre níveis",
       "padraoInicial": "Nível 430 — R$ 9.423,30 + adicional de atividade R$ 1.262,14 = R$ 10.685,44",
@@ -3329,11 +3150,7 @@
       "url": "https://www.transparencia.serpro.gov.br/acesso-a-informacao/servidores/carreiras/documentos/1-pgcs-tabela-salarial-01-analista-8-horas.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "homologado",
-    "notas": "PENDÊNCIA RESOLVIDA: FAQ oficial do concurso 2023 confirma que a gratificação de 15% incide por fora sobre o nominal da tabela PGCS (antes de mai/2026: 9.121,02 + 1.368,15 = 10.489,17; em mai/2026 com +5,11%: 9.587,10 + 1.438,07 = 11.025,17). Topo PGCS 122-8B: 24.705,50. Concurso 2023 prorrogado até 16/11/2027 (Edital 13). Longe de R$ 20 mil no ingresso.",
-    "pendencias": [
-      "Confirmar valor facial do tíquete-alimentação (24/mês + 24 em dez)"
-    ],
+    "notas": "FAQ oficial do concurso 2023 confirma que a gratificação de 15% incide por fora sobre o nominal da tabela PGCS (antes de mai/2026: 9.121,02 + 1.368,15 = 10.489,17; em mai/2026 com +5,11%: 9.587,10 + 1.438,07 = 11.025,17). Topo PGCS 122-8B: 24.705,50. Longe de R$ 20 mil no ingresso.",
     "evolucao": {
       "estrutura": "PGCS Analista 8h: níveis 101-8 a 122-8, degraus A/B (44 posições), em Classes I–III",
       "padraoInicial": "101-8 A — R$ 9.587,10 (+15% gratificação = R$ 11.025,17)",
@@ -3391,11 +3208,7 @@
       "url": "https://www.bnb.gov.br/imprensa/noticias/-/asset_publisher/QGdgGhxvRtMv/content/banco-do-nordeste-confirma-realiza%C3%A7%C3%A3o-de-concurso-p%C3%BAblico-para-provimento-de-500-vagas/44540",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
     "notas": "90 vagas de TI autorizadas em 12/2023, mas o edital de 2024 saiu apenas para Analista Bancário (nível médio). Valores de dez/2023 sem tabela oficial atualizada; benefícios não lidos.",
-    "pendencias": [
-      "Benefícios do BNB"
-    ],
     "evolucao": {
       "estrutura": "Plano de Carreira e Remuneração (PCR): plano de cargos (carreiras técnicas de nível superior) + plano de funções; cargo com 18 níveis (Sindicato dos Bancários do CE, 2024, citando o banco)",
       "padraoInicial": "Especialista Técnico 1 — R$ 6.556,92; após 3 meses R$ 10.099,82 (valores de dez/2023)",
@@ -3478,9 +3291,7 @@
       "url": "https://banestes.com.br/publicacoes_legais/editais_concurso/2027/concurso2027-banestes-2026_12_03.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "em_andamento",
-    "notas": "Edital 01/2027 (FCC, nível superior): cadastro de 475 vagas de TI (440 Desenvolvimento, 20 Segurança, 15 Suporte/Infra); inscrições até 11/12/2026, prova em 21/02/2027. O Edital 01/2026 é o de nível médio. Ingresso R$ 6.393,38 + refeição R$ 1.283,04 + cesta R$ 1.045,64, muito abaixo de R$ 20 mil.",
-    "pendencias": [],
+    "notas": "Ingresso R$ 6.393,38 + refeição R$ 1.283,04 + cesta R$ 1.045,64, muito abaixo de R$ 20 mil.",
     "evolucao": {
       "estrutura": "PCS Banestes 2026 (adesão até 01/05/2026): tabela de progressão por níveis, só por mérito; tabela não publicada pelo banco",
       "padraoInicial": "Edital 01/2027: R$ 5.114,70 + 25% = R$ 6.393,38",
@@ -3549,9 +3360,7 @@
       "url": "https://cdn.cebraspe.org.br/concursos/banrisul_25/arquivos/Ed_1_2025_Banrisul_Abertura_atualizado_ate_ret_4.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "homologado",
-    "notas": "Lido no Edital 1/2025 Cebraspe (100 vagas TI, 30h CLT, graduação em TI ou qualquer área + pós 360h em TI): R$ 5.012,25 + R$ 835,38 (1/6 semestral) + R$ 1.284,24 cesta + R$ 1.110,12 refeição = R$ 8.241,99 (+ PLR). Banrisul não publica a tabela do PCFS. Muito abaixo de R$ 20 mil.",
-    "pendencias": [],
+    "notas": "Lido no Edital 1/2025 Cebraspe: R$ 5.012,25 + R$ 835,38 (1/6 semestral) + R$ 1.284,24 cesta + R$ 1.110,12 refeição = R$ 8.241,99 (+ PLR). Banrisul não publica a tabela do PCFS. Muito abaixo de R$ 20 mil.",
     "evolucao": {
       "estrutura": "PCFS Banrisul 2023 (obrigatório para novos empregados de TI): trilha analista júnior/pleno/sênior; tabela não publicada",
       "padraoInicial": "Técnico em TI II — R$ 5.012,25 (edital mar/2025)",
@@ -3626,9 +3435,7 @@
       "url": "https://www.bancoamazonia.com.br/o-banco/concurso-publico",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "homologado",
-    "notas": "Edital 2024 válido até 06/01/2027 (20 vagas + 100 CR de TI, lotação em Belém). Auxílios do edital: refeição R$ 1.060,88, cesta R$ 835,99, creche R$ 549,29. Tabela do PCS 2026 (TI) não publicada pelo banco.",
-    "pendencias": [],
+    "notas": "Auxílios do edital: refeição R$ 1.060,88, cesta R$ 835,99, creche R$ 549,29. Tabela do PCS 2026 (TI) não publicada pelo banco.",
     "evolucao": {
       "estrutura": "PCS/1994 (Técnico Científico, 12 níveis TC1–TC12) para quem ingressou pelo edital 2024; PCS 2026 por adesão cria carreira própria de TI com 30 níveis",
       "padraoInicial": "PCS/94 TC: R$ 3.942,81 (edital 2024). PCS 2026 TI: R$ 11.832,44 segundo estudo do DIEESE para os sindicatos (não oficial)",
@@ -3689,9 +3496,7 @@
       "url": "https://bancariospa.org.br/wp3/wp-content/uploads/2026/10/BB-I-ACT-Geral-2026-2028.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
     "notas": "Edital 2022/001 (DOU 23/12/2022, 30h CLT, nível médio, 2.000 vagas TI + 1.000 CR): inicial R$ 3.622,23 + alimentação/refeição R$ 1.014,42 + cesta R$ 799,38. O BB não publica a tabela de VP (A-1 a A-12) nem o VR das funções de TI. Muito abaixo de R$ 20 mil no cargo efetivo.",
-    "pendencias": [],
     "evolucao": {
       "estrutura": "PCR BB (2011): Escriturário na tabela de antiguidade A-1 a A-12 + tabela de mérito; trilha de funções de TI (Assessor III/II/I TI → Especialista ou Gerente)",
       "padraoInicial": "A-1 R$ 4.189,05 (até 90 dias) → A-2 R$ 4.314,69 (nota do BB, jan/2026; reajuste de 4,60% em set/2026 sem valor oficial divulgado)",
@@ -3766,9 +3571,7 @@
       "url": "https://www.in.gov.br/en/web/dou/-/edital-n-01/2024/nm-de-21de-fevereiro-de-2024-544276734",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
     "notas": "Edital de nível superior 1/2025/NS trouxe apenas Arquiteto, Engenheiros e Médico do Trabalho. Concurso de 2024 venceu em 06/08/2026. A tabela ESU é publicada só na intranet (RH115); não há fonte oficial aberta para a ref. 248. Muito abaixo de R$ 20 mil no cargo efetivo.",
-    "pendencias": [],
     "evolucao": {
       "estrutura": "PCS/98 — Estrutura Salarial Unificada (ESU 2008), carreira administrativa: referências 201 a 248 (48 referências), normativo RH115 Anexo VIII",
       "padraoInicial": "Ref. 201 — R$ 3.762,00 no Edital 01/2024/NM; valores de set/2025 e set/2026 não publicados",
@@ -3833,12 +3636,7 @@
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15352.htm",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "autorizado",
-    "notas": "Passa de R$ 20 mil apenas na classe B padrão II (R$ 20.349,93, mínimo 6 anos pela regra de 1 ano/padrão + 5 anos de experiência na promoção A->B). Em 2024 houve TI na Anvisa (Área 4, 3 vagas), ANM (15 vagas TI + 2 Cargo 21) e Anatel (Ciência de Dados, 15 vagas, qualquer graduação). ANPD autorizada (50 vagas + 150 CR, Cebraspe, prazo-limite do edital 24/12/2026, 4 especialidades não nomeadas no TR 111/2026). Curso de formação obrigatório.",
-    "pendencias": [
-      "Nome das 4 especialidades no edital da ANPD (prazo 24/12/2026)",
-      "Pedidos de 2027 (ANTT citou TI no Voto DG 22/2026)"
-    ],
+    "notas": "Passa de R$ 20 mil apenas na classe B padrão II (R$ 20.349,93, mínimo 6 anos pela regra de 1 ano/padrão + 5 anos de experiência na promoção A->B). Em 2024 houve TI na Anvisa (Área 4, 3 vagas), ANM (15 vagas TI + 2 Cargo 21) e Anatel (Ciência de Dados, 15 vagas, qualquer graduação). Curso de formação obrigatório.",
     "evolucao": {
       "estrutura": "4 classes, 20 padrões: Classe A (I–V), Classe B (I–V), Classe C (I–V) e Classe Especial (I–V)",
       "padraoInicial": "Classe A, Padrão I",
@@ -3896,11 +3694,7 @@
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13326.htm",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "previsto",
-    "notas": "Passa de R$ 20 mil apenas na classe B padrão V (R$ 20.211,66; B-IV é R$ 19.693,10), cerca de 9 anos no mínimo. Pedidos de 2026 de Anatel (60 vagas) e Anac (107 vagas) aguardam autorização do MGI.",
-    "pendencias": [
-      "Fonte primária dos pedidos de 2027 de Anatel e Anac"
-    ],
+    "notas": "Passa de R$ 20 mil apenas na classe B padrão V (R$ 20.211,66; B-IV é R$ 19.693,10), cerca de 9 anos no mínimo.",
     "evolucao": {
       "estrutura": "4 classes, 20 padrões: Classe A (I–V), Classe B (I–V), Classe C (I–V) e Classe Especial (I–V)",
       "padraoInicial": "Classe A, Padrão I",
@@ -3949,9 +3743,7 @@
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15367.htm",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "autorizado",
-    "notas": "Tabela Lei 15.367/2026 (efeitos 01/04/2026). Bônus de eficiência (Lei 13.464/2017): 0% nos primeiros 12 meses, 50% de 12–24m, 75% de 24–36m, 100% depois (fora da soma de ingresso). Portaria MGI 5.505/2026 autorizou 30 vagas de Auditor-Fiscal + 116 Analista; em 07/12/2026 a RFB formalizou contratação da FGV (conteúdos provisórios divulgados em 27/11/2026; prazo-limite do edital: 03/01/2027).",
-    "pendencias": [],
+    "notas": "Tabela Lei 15.367/2026 (efeitos 01/04/2026). Bônus de eficiência (Lei 13.464/2017): 0% nos primeiros 12 meses, 50% de 12–24m, 75% de 24–36m, 100% depois (fora da soma de ingresso).",
     "evolucao": {
       "estrutura": "3 classes, 9 padrões: Segunda (I–III), Primeira (I–III) e Especial (I–III) — carreira curta, não alongada para 20 padrões",
       "padraoInicial": "Segunda Classe, Padrão I",
@@ -3998,9 +3790,7 @@
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15367.htm",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "autorizado",
-    "notas": "Tabela Lei 15.367/2026 (efeitos 01/04/2026). Bônus de eficiência na proporção de 0,6 do auditor (0% nos primeiros 12 meses). Portaria MGI 5.505/2026 autorizou 116 vagas (edital até 03/01/2027).",
-    "pendencias": [],
+    "notas": "Tabela Lei 15.367/2026 (efeitos 01/04/2026). Bônus de eficiência na proporção de 0,6 do auditor (0% nos primeiros 12 meses).",
     "evolucao": {
       "estrutura": "3 classes, 9 padrões: Segunda (I–III), Primeira (I–III) e Especial (I–III)",
       "padraoInicial": "Segunda Classe, Padrão I",
@@ -4059,9 +3849,7 @@
       "url": "https://www.al.sp.gov.br/repositorio/legislacao/lei.complementar/2008/compilacao-lei.complementar-1059-18.09.2008.html",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "em_andamento",
     "notas": "Corrigido o desmembramento pela lei: o edital somava os R$ 21.177,10 (4.300 quotas fixas + 2.700 quotas do Prêmio de Produtividade). Pela LC 1.059/2008 + Portaria DGEP-10/2026, a parte estritamente fixa vai de R$ 13.008,79 (Nível I) a R$ 18.151,80 (Nível VI), somada ao Prêmio (até R$ 8.168,31–10.891,08) e à PR (até R$ 14.521,44, limitada ao teto).",
-    "pendencias": [],
     "evolucao": {
       "estrutura": "6 Níveis (Nível I: 4.300 quotas até Nível VI: 6.000 quotas)",
       "padraoInicial": "Nível I (4.300 quotas fixas = R$ 13.008,79)",
@@ -4110,9 +3898,7 @@
       "url": "https://www.rj.gov.br/gesperj/sites/default/files/Caderno%20de%20Remunera%C3%A7%C3%A3o%20-%20junho%20-%202025_0.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "em_andamento",
     "notas": "Separado o vencimento-base estritamente fixo (R$ 5.387,39 a R$ 7.456,59) do Prêmio de Produtividade Fiscal de caráter permanente (R$ 22.043,55 a R$ 30.521,84 em 2025; projetado pela UFIR-RJ 2026 em ~R$ 23.016,09 a ~R$ 31.868,43, totalizando ~R$ 28,4k inicial a ~R$ 39,3k na 1ª Categoria).",
-    "pendencias": [],
     "evolucao": {
       "estrutura": "3 Categorias (3ª, 2ª e 1ª Categorias — diferença de 15% entre categorias; quadros de 700, 500 e 400 cargos)",
       "padraoInicial": "3ª Categoria (VB R$ 5.387,39 + PPF ≈ R$ 23.016,09)",
@@ -4160,9 +3946,7 @@
       "url": "https://leis.alesc.sc.gov.br/ato-normativo/52884",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "em_andamento",
     "notas": "Salário subiu fortemente frente ao antigo edital de 2018 (R$ 25,3k): pela LC 781/2021, o Nível I é 75% do teto do TJSC (R$ 31.384,12) e o Nível IV é 100% (R$ 41.845,49), mais R$ 3.751,87 de indenização fiscal. ADI STF 7258 pendente.",
-    "pendencias": [],
     "evolucao": {
       "estrutura": "4 Níveis escalonados sobre o teto estadual: I (75%), II (86%), III (93%) e IV (100%)",
       "padraoInicial": "Nível I (75% do teto = R$ 31.384,12)",
@@ -4221,11 +4005,7 @@
       "url": "https://imagens.seplag.ce.gov.br/PDF/20260506/do20260506p01.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "em_andamento",
     "notas": "Tabela oficial (Decreto 37.318/2026, desde 01/05/2026), coluna Auditor-Fiscal 40h: 1A 16.251,18; 1E 17.946,80; 2A 18.370,40; 3A 21.152,45; 4A 24.804,60; 4E 27.755,04 (jan/2026: 1A 15.621,22). O Edital 01/2026 (FCC, 100 vagas + 200 CR) traz VB de R$ 16.136,64, valor que no mesmo Anexo IV aparece na coluna Adjunto/Assistente; a divergência precisa ser confirmada. Com mestrado (30%): R$ 21.126,53 fixo no ingresso (cálculo). PDF até 54,76% do 4E = R$ 15.198,66 (cálculo, variável).",
-    "pendencias": [
-      "Confirmar qual coluna do Anexo IV do Decreto 37.318/2026 se aplica ao AFFE (R$ 16.251,18) frente ao valor do Edital 01/2026 (R$ 16.136,64)"
-    ],
     "evolucao": {
       "estrutura": "4 Classes (1ª a 4ª) × 5 Referências (A–E) = 20 posições (art. 56 LC 371/2025)",
       "padraoInicial": "1ª Classe, Referência A — R$ 16.251,18 (c/ mestrado 30% = R$ 21.126,53, cálculo)",
@@ -4273,11 +4053,7 @@
       "url": "http://app1.sefaz.mt.gov.br/Sistema/legislacao/LeiComplEstadual.nsf/eca9f2ec783dc2ec03256733004e1a08/50b56c52a66901d204256b2600538e31?OpenDocument=",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "suspenso",
-    "notas": "Confirmado em edital oficial (DOE 19/12/2025, 30 vagas, 40h, qualquer graduação; concurso posteriormente suspenso em 2026): remuneração inicial de R$ 32.971,87. LC 596/2017 confirma Verba Indenizatória mensal de R$ 3.000 a R$ 7.000 vinculada a metas de receita (variável fora da soma fixa).",
-    "pendencias": [
-      "Acompanhar retomada do Edital 001/2025 SEFAZ-MT (suspenso em 2026)"
-    ],
+    "notas": "Remuneração inicial de R$ 32.971,87 confirmada no edital oficial (DOE 19/12/2025). LC 596/2017 confirma Verba Indenizatória mensal de R$ 3.000 a R$ 7.000 vinculada a metas de receita (variável fora da soma fixa).",
     "evolucao": {
       "estrutura": "3 Classes horizontais (A, B, C — Classe D extinta pela LC 363/2009) × 5 Níveis verticais (1–5) = 15 posições",
       "padraoInicial": "Classe A, Nível 1",
@@ -4350,11 +4126,7 @@
       "url": "https://aacpdappls.net.ms.gov.br/appls/legislacao/serc/legato.nsf/23b657614c182061042579c80053770d/0b944d1b425752e404256b68004c7e7b?OpenDocument=",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
     "notas": "O Anexo IV de 2016 (B-535 R$ 14.494,78; H-561 R$ 27.446,16) foi superado pela Lei 5.781/2021 (art. 2º), que incorporou 81,80% da produtividade coletiva e 42,90% da setorial/individual (base fev–abr/2021) ao VB, sem publicar valor nominal. VB 2026 (cálculo): B-535 R$ 31.667,91 a H-561 R$ 54.223,17 (2,10% entre referências e 4,20% entre classes; o topo passa do teto e sofre abate). Produtividade e participação: valores do trimestre ago–out/2025, informados pelo órgão. Nos 3 primeiros meses só se recebe o VB. Em dez/2026 tramita na ALEMS o PL 180/2026 (reestruturação do Grupo TAF), ainda não aprovado.",
-    "pendencias": [
-      "Conferir a tabela 2026 do Grupo TAF no Portal da Transparência MS ou no DOE-MS"
-    ],
     "evolucao": {
       "estrutura": "7 classes (B–H) × 3 referências = 21 referências (B-535 a H-561)",
       "padraoInicial": "B-535 — R$ 31.667,91",
@@ -4401,11 +4173,7 @@
       "url": "https://www.diario.pi.gov.br/doe/files/diarios/anexo/c656ef87-0b00-4458-b548-e41216a72d36/DOEPI_80_2026.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "em_andamento",
     "notas": "Mantido R$ 27.625,52 no ingresso (Edital 01/2025 de mar/2025, antes das Leis 8.666/2025 +5,35% e 8.941/2026 +5,60%, pois o edital não separa vencimento de gratificação). No topo, a Portaria PIAUIPREV 0656/2026 (DOE-PI 80/2026) comprova vencimento Especial B = R$ 37.710,71 em jan/2026 → R$ 39.822,51 em abr/2026 (Ref. C ainda maior, limitada ao teto estadual).",
-    "pendencias": [
-      "Confirmar tabela publicada pós-Lei 8.941/2026 (+5,6%) e valor do decreto da indenização de transporte"
-    ],
     "evolucao": {
       "estrutura": "4 Classes (I, II, III e Especial) × 3 Referências (A, B, C) = 12 posições (DOE-PI 69/2026)",
       "padraoInicial": "Classe I, Referência A (Edital mar/2025 R$ 27.625,52 pré-reajustes 2025/2026)",
@@ -4452,11 +4220,7 @@
       "url": "https://legisla.casacivil.go.gov.br/pesquisa_legislacao/113673/lei-24178",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
     "notas": "Art. 31 da Lei 13.266/1998 fixa subsídio em parcela única (63% em A-01 a 100% em Especial-05). Art. 30, X (redação da Lei 24.595, de 04/11/2026) confirma parcela indenizatória até R$ 3.600,00. Valor A-01 de 29.780,10 ainda vem de compilação de jul/2026 (edital trouxe 28.563,30).",
-    "pendencias": [
-      "Confirmar tabela atualizada de A-1 no diário oficial de GO"
-    ],
     "evolucao": {
       "estrutura": "3 Classes, 9 posições (63% a 100%): A (01–02), B (01–02) e Especial (01–05)",
       "padraoInicial": "Classe A, Padrão 01 (63%)",
@@ -4519,11 +4283,7 @@
       "url": "https://sapl.al.am.leg.br/media/sapl/public/normajuridica/2022/12104/5994.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
     "notas": "Lido na lei (SAPL/ALEAM) e no DOE-SEFAZ: parte fixa em reais é só o vencimento de R$ 136,00. Toda a RPAF é por quotas cujo valor muda mensalmente (R$ 16,4437 em mar/2026; R$ 21,0002 em out/2026). Ingresso 5ª/I: 1.500 + 300 quotas = R$ 37.800,36 em out/2026; topo 1ª/V: 6.631 quotas = R$ 139.252,33, acima do teto constitucional (abate-teto).",
-    "pendencias": [
-      "Valor da quota de nov/dez 2026 (portaria mensal GSEFAZ não localizada)"
-    ],
     "evolucao": {
       "estrutura": "5 classes (5ª a 1ª) × 5 padrões (I a V) = 25 posições (Lei 5.994/2022)",
       "padraoInicial": "5ª classe, padrão I (VB R$ 136 + 1.500 quotas garantidas + até 300 de desempenho)",
@@ -4570,11 +4330,7 @@
       "url": "https://diofe.portal.ap.gov.br/",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
     "notas": "GFA6 fixado em R$ 41.845,40 (Lei 2.965/2023, parcelas até fev/2025); a Lei 3.100/2024 impõe 10% entre níveis. Valores derivados: GFA1 25.982,70; GFA2 28.580,97; GFA3 31.439,07; GFA4 34.582,98; GFA5 38.041,27. GDPF de 5% (GFA1) a 30% (GFA6 = R$ 12.553,62). Nomeações de 2026 na Classe Inicial GFA1.",
-    "pendencias": [
-      "Ler Anexo III oficial da Lei 3.100/2024 com valores nominais e o interstício de promoção entre classes (Lei 982/2006 art. 18 §2º)"
-    ],
     "evolucao": {
       "estrutura": "3 classes (Inicial, Intermediária e Especial) × 2 níveis = GFA1 a GFA6",
       "padraoInicial": "GFA1 Classe Inicial — R$ 25.982,70",
@@ -4617,11 +4373,7 @@
       "url": "https://diariooficial.to.gov.br/",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
     "notas": "Tabela desde mai/2026: 1ª Classe I 25.839,83 / XII 33.795,72; 2ª Classe I 27.199,81; 3ª Classe I 28.631,38; 4ª Classe I 32.350,38 / XII 42.321,31 (acima do teto estadual, sofre abate). Tabela anterior (Lei 4.671/2025): 24.869,90 a 40.732,73.",
-    "pendencias": [
-      "Confirmar se a promoção pode ocorrer a partir de qualquer padrão (art. 24–27 Lei 1.609/2005) e o abate-teto no topo"
-    ],
     "evolucao": {
       "estrutura": "4 classes (1ª a 4ª, sendo a 4ª a superior) × 12 padrões (I–XII)",
       "padraoInicial": "1ª Classe Padrão I — R$ 25.839,83",
@@ -4675,11 +4427,7 @@
       "url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/3939/lei_no_9.945_de_16_de_junho_de_2026.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "em_andamento",
     "notas": "Reestruturada pela Lei AL 9.945/2026 (efeitos 01/10/2026), unificando AFRE e AFCA em AFTE: VB fixo vai de R$ 3.000 a R$ 10.000, somado ao PPF permanente (65%→100% do LR, projetado em ~R$ 21,3k a ~R$ 32,8k) e a R$ 10k–12k/mês de indenizações de transporte e alimentação.",
-    "pendencias": [
-      "Regulamentação da indenização de transporte/alimentação"
-    ],
     "evolucao": {
       "estrutura": "Classe única, 8 Padrões (Padrão I = R$ 3.000 até Padrão VIII = R$ 10.000 de VB; PPF 65% a 100% do LR)",
       "padraoInicial": "Padrão I (VB R$ 3.000 + PPF 65% LR ≈ R$ 24,3k)",
@@ -4732,9 +4480,7 @@
       "url": "https://transparencia.pb.gov.br/upload/SADDES202637630A_95491254.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
     "notas": "TABELA OFICIAL 2026 COMPLETA: AFTE Classe A Nível I recebe R$ 25.171,78 fixo + R$ 3.040,75 indenização de transporte = R$ 28.212,53 (+ R$ 3.146,47 variável = R$ 31.359,01 total oficial na tabela; topo E-VII = R$ 44.141,25). Passa de R$ 20 mil só no fixo.",
-    "pendencias": [],
     "evolucao": {
       "estrutura": "5 classes (A–E, por capacitação) × 7 níveis (I–VII, por tempo)",
       "padraoInicial": "Classe A Nível I — fixo R$ 25.171,78",
@@ -4788,11 +4534,7 @@
       "url": "https://webdisk.diariooficial.rn.gov.br/Jornal/12025-12-09.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "em_andamento",
     "notas": "Cálculo conferido: 13.283,64 + 9.762,05 (50% da UPV, art. 87) = 23.045,69 em fev/2026; × 1,0426 (RGA abr/2026) = 24.027,44. AFRE-5: (19.405,86 + 50 × 285,19) × 1,0426 = 35.099,50. Fixo AFRE-1: VB + periculosidade = 31.235,67; topo AFRE-5 = 45.629,36 (passa do teto).",
-    "pendencias": [
-      "Confirmar valor unitário da UPV 2026 (R$ 294,64) no ato oficial"
-    ],
     "evolucao": {
       "estrutura": "5 classes (AFRE-1 a AFRE-5)",
       "padraoInicial": "AFRE-1 — VB R$ 24.027,44 + periculosidade R$ 7.208,23",
@@ -4855,11 +4597,7 @@
       "url": "https://economia.df.gov.br/documents/d/seec/007-auditoria-tributaria-1-pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
     "notas": "Tabela oficial SEEC jan/2026 (última parcela de 8% da Lei 7.351/2023): 2ª Classe I 23.597,07 / II 24.635,34 / III 25.719,30 / IV 26.850,94; 1ª Classe I 29.213,81 / II 30.499,23 / III 31.841,20 / IV 33.242,21. Sem reajuste posterior localizado em 2026. Com perfil: 23.597,07 + GTIT 560,00 + auxílio-alimentação 640,00 = 24.797,07.",
-    "pendencias": [
-      "Verificar se houve lei distrital de reajuste com efeitos em 2027 para a Auditoria Tributária"
-    ],
     "evolucao": {
       "estrutura": "2 classes (Segunda e Primeira) × 4 padrões (I–IV) = 8 posições",
       "padraoInicial": "2ª Classe Padrão I — R$ 23.597,07",
@@ -4921,11 +4659,7 @@
       "url": "https://www3.al.es.gov.br/Arquivo/Documents/legislacao/html/LEI127882026.html",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
     "notas": "Subsídio jul/2026: AFRE ref. 1 = 23.207,80; AFRE III ref. 15 = 37.969,80 (22.315,19 e 36.509,42 da Lei 12.589/2025 × 1,04). Valores intermediários por referência não lidos em tabela oficial. Total padrão: 23.207,80 + 800,00 = 24.007,80.",
-    "pendencias": [
-      "Ler tabela SEGER/ES com os 60 valores de referência pós-Lei 12.788/2026"
-    ],
     "evolucao": {
       "estrutura": "4 níveis (AFRE, AFRE I, II e III) × 15 referências",
       "padraoInicial": "AFRE referência 1 — R$ 23.207,80",
@@ -4991,11 +4725,7 @@
       "url": "https://app.al.ac.leg.br/legisla-e/legislacao/visualizar/6518/pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
     "notas": "Cálculo conferido: 18.527,88 × 1,0542 × 1,0508 = 20.524,32 (igual ao Edital 2023). Com as 4 parcelas não cumulativas de 5,08% (última em jun/2026): VB I-1 = 23.501,01. Escalonamento de 3,22% entre as 15 posições → Especial-3 = 36.625,24 (cálculo). Com perfil: 23.501,01 + titulação 15% (3.525,15) = 27.026,16. Lei 4.817/2026: parcela de valorização de 5% a cada 5 anos (até 35%, indenizatória).",
-    "pendencias": [
-      "Confirmar tabela oficial AC pós-jun/2026 (Portal Transparência AC) e percentual da indenização por atividades especiais"
-    ],
     "evolucao": {
       "estrutura": "5 classes (I, II, III, IV e Especial) × 3 referências = 15 posições (3,22% entre posições)",
       "padraoInicial": "Classe I Referência 1 — R$ 23.501,01",
@@ -5052,11 +4782,7 @@
       "url": "https://legis.alepe.pe.gov.br/",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "homologado",
     "notas": "VB ref. 1: 17.689,59 (jun/2024), 19.370,10 (jun/2025) e 20.629,16 (jun/2026), \"mantidos os atuais interstícios\". Topo ref. 16 = 20.629,16 × 1,81818 (razão 16/1 da tabela anterior) = 37.507,54 (cálculo) + 5% de risco de vida = 39.382,92.",
-    "pendencias": [
-      "Confirmar o percentual vigente da Gratificação de Risco de Vida e o valor da GRG em 2026"
-    ],
     "evolucao": {
       "estrutura": "2 classes: AFTE I (referências 1–8) e AFTE II (9–16)",
       "padraoInicial": "AFTE I referência 1 — VB R$ 20.629,16",
@@ -5124,12 +4850,7 @@
       "url": "https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_12121",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
     "notas": "Lido na lei: ingresso na Classe C, Ref. 7 (art. 14 parágrafo único). Tabela AFRE vigente desde 01/07/2026 (Lei 12.121/2023): C-7 R$ 20.058,05; C-8 R$ 20.659,79; C-9 R$ 21.279,59; ESP-10 R$ 22.556,36; ESP-11 R$ 23.233,04 (3% entre referências, 6% entre classes, art. 23). Com mestrado: AQ de 15% = R$ 3.008,71 no ingresso. A quota da produtividade vale 8,22 UFR-MA, mas o valor da UFR-MA em 2026 não foi localizado em fonte oficial.",
-    "pendencias": [
-      "Valor da UFR-MA 2026 (SEFAZ-MA) para calcular a quota da Gratificação de Aumento de Produtividade",
-      "Reler o art. 20 da Lei 9.664/2012 (interstício da progressão por tempo)"
-    ],
     "evolucao": {
       "estrutura": "2 classes (C e Especial) com 5 referências (C-7 a ESP-11)",
       "padraoInicial": "Classe C, Ref. 7 (R$ 20.058,05)",
@@ -5191,11 +4912,7 @@
       "url": "https://www.administracao.pr.gov.br/sites/default/arquivos_restritos/files/documento/2026-01/tabelas_de_remuneracoes_vigentes_em_janeiro_2026-1.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "homologado",
     "notas": "",
-    "pendencias": [
-      "Confirmar AF-A de ago/2026 e valor das quotas de produtividade no diário oficial do PR"
-    ],
     "evolucao": {
       "estrutura": "9 Classes (AF-A a AF-I)",
       "padraoInicial": "Classe AF-A (R$ 17.801,66; R$ 16.953,96 na tabela SEAP jan/2026)",
@@ -5243,12 +4960,7 @@
       "url": "https://aleselegis.al.se.leg.br/Arquivo/Documents/legislacao/html_impressao/C2832016.html",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
     "notas": "Lido na lei consolidada da ALESE: Anexo I vai de R$ 16.016,47 (Ref. 1) a R$ 31.415,74 (Ref. 14). A consolidação remete ao reajuste de 4,26% da LC 450, de 01/04/2026, sobre o vencimento básico do Auditor Fiscal Tributário. Os valores de ingresso (R$ 16.698,77) e topo (R$ 32.754,05) são cálculo sobre o Anexo I. Jornada de 30h.",
-    "pendencias": [
-      "Ler o texto da LC 450/2026 (data de efeito e tabela publicada)",
-      "Valor da gratificação REV"
-    ],
     "evolucao": {
       "estrutura": "Classe única com 14 referências (LC 421/2024, art. 8º)",
       "padraoInicial": "Ref. 1 (R$ 16.698,77 calculado; R$ 16.016,47 antes da LC 450)",
@@ -5305,11 +5017,7 @@
       "url": "https://www.ioepa.com.br/",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
     "notas": "Tabela oficial desde abr/2026: A-I VB 9.810,67 + G.E. 7.848,54 = 17.659,21 (fixo abaixo de R$ 20 mil); C-IV VB 12.681,39 + G.E. 10.145,11 = 22.826,51. A produtividade em quotas varia e fica fora da soma.",
-    "pendencias": [
-      "Ler o número de quotas e o valor da UPF-PA 2026 para estimar a produtividade"
-    ],
     "evolucao": {
       "estrutura": "3 classes (A, B e C) × 4 referências (I–IV); 2% entre referências e 4% entre classes",
       "padraoInicial": "Classe A Referência I — R$ 17.659,21",
@@ -5358,11 +5066,7 @@
       "url": "https://tesouro.fazenda.rs.gov.br/upload/arquivos/202610/07113320-cargos-venc-gov3032-092026.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
     "notas": "Tabela oficial do Tesouro RS (set/2026): remuneração inicial R$ 41.716,42 e final R$ 41.845,49 (= teto), somando VB + PPE. VB Classe A R$ 11.596,46 (TR do contrato com a FCC, fev/2026, lido em notícia); a PPE implícita em set/2026 é R$ 30.119,96 (cálculo). Topo fixo Classe E = 113% do VB A = R$ 13.104,00 (cálculo, LC 13.887/2011 art. 82). O fixo fica abaixo de R$ 20 mil; o total com PPE passa e encosta no teto.",
-    "pendencias": [
-      "Confirmar o VB isolado da Classe A em lei ou tabela oficial (a relação do Tesouro só traz VB + PPE)"
-    ],
     "evolucao": {
       "estrutura": "5 classes (A–E), sem referências; VB escalonado 100/104/107/110/113",
       "padraoInicial": "Classe A — VB R$ 11.596,46 (remuneração oficial set/2026 com PPE: R$ 41.716,42)",
@@ -5410,11 +5114,7 @@
       "url": "https://www.mg.gov.br/system/files/media/planejamento/documento_detalhado/2026/grupo-13_-atualizacao-54-2026.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
     "notas": "Lido na tabela oficial SEPLAG: AFRE I-A R$ 6.297,88 a II-J R$ 11.204,81 (não existe Nível III). GEPI: limite de 33.000 pontos/trimestre. Pelo PL 5.234/2026 o ponto passa a 0,03447% do I-A (R$ 2,1709), até cerca de R$ 23.879,67/mês (11.000 pontos/mês), com teto de 4× o maior vencimento. Na regra ainda vigente (Dec. 46.283/2013) o ponto é 0,02216% com reajuste anual pela arrecadação; o valor em reais não foi localizado.",
-    "pendencias": [
-      "Sanção do PL 5.234/2026 (novo valor do ponto da GEPI)"
-    ],
     "evolucao": {
       "estrutura": "2 níveis (I e II) × 10 graus (A a J)",
       "padraoInicial": "Nível I, Grau A (R$ 6.297,88)",
@@ -5462,11 +5162,7 @@
       "url": "https://tab-remu.cge-rr.net.br/",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
     "notas": "Tabela oficial CGE-RR (base pré-RGA 2025): C1N1 2.964,39; C1N5 3.603,25; C2N1 3.783,43; C2N6 4.828,70; C3N1 5.070,13; C3N6 6.470,90; Esp N1 6.794,46; Esp N3 7.490,88. Resposta e-SIC de fev/2026 cita Nível I R$ 3.112,61 (= 2.964,39 × 1,05), confirmando que a tabela não inclui a RGA 2025. Ingresso 2026 = R$ 3.314,93 e topo = R$ 8.376,67 (cálculo × 1,05 × 1,065). Parcelas futuras de revisão a partir de 2027 não incluídas. O ponto da GEP é corrigido pelos reajustes e pela variação real da receita (art. 35 §4º); não dá para calcular com a UFERR 2026 (R$ 540,57). Também há 12% do valor arrecadado em ação fiscal, convertido em pontos (§10).",
-    "pendencias": [
-      "Ler as leis da RGA 2025 (5%) e 2026 (6,5%) no DOE-RR e o valor atual em reais do ponto da GEP"
-    ],
     "evolucao": {
       "estrutura": "4 níveis com 20 padrões: Nível 1 (I-V), Nível 2 (I-VI), Nível 3 (I-VI) e Especial (I-III); 5% entre padrões e entre níveis (art. 31 e Anexo Único LC 127/2007)",
       "padraoInicial": "Nível 1, Padrão I — R$ 3.314,93 (cálculo 2026)",
@@ -5524,11 +5220,7 @@
       "url": "https://www.legislabahia.ba.gov.br/documentos/lei-no-14725-de-28-de-maio-de-2024",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "previsto",
     "notas": "Lido na lei: 8 classes, de R$ 2.791,29 (C1) a R$ 3.434,87 (C8). O ponto da GAF passou a 4,25% em 01/11/2025 e a 4,5% em 01/05/2026, com limite de 115 pontos (até 120 em algumas atividades). GAF máxima: C1 R$ 14.444,93; C8 R$ 17.775,45. PDF máximo (38,4%): C1 R$ 6.618,71; C8 R$ 8.144,76. A Classe 2 de R$ 2.875,03 publicada por cursinhos não confere com o Anexo XIV oficial (R$ 2.805,24).",
-    "pendencias": [
-      "Percentual e base da CET (Lei 6.932/1996) para o Auditor Fiscal"
-    ],
     "evolucao": {
       "estrutura": "8 classes (1 a 8)",
       "padraoInicial": "Classe 1 (R$ 2.791,29)",
@@ -5581,9 +5273,7 @@
       "url": "https://www.sefin.ro.gov.br/portalsefin/anexos/L02-1052-PCCS-FISCO-CARREIRA-TRIBUTACAO-Consolid.-ate-LO-6034_25-.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "situacaoConcurso": "sem_previsao",
     "notas": "Lido na lei: salário-base de R$ 482,79 (Ref. 1) a R$ 752,91 (Ref. 12). A GAT é praticamente toda a remuneração: índice 0,90 na Ref. 1, 1,00 na Ref. 2, +0,05 por referência até 1,50 na Ref. 12. Máximo de R$ 35.486,04 na Ref. 1 e R$ 59.143,39 na Ref. 12, que passa do teto. O estorno de 95% foi revogado em 2023. O Prêmio de Produtividade (art. 39-C) é só para Analista Tributário e Auxiliar.",
-    "pendencias": [],
     "evolucao": {
       "estrutura": "12 referências, sem classes (promoção revogada em 2022)",
       "padraoInicial": "Referência 1 (salário-base R$ 482,79; índice GAT 0,90)",
@@ -5631,7 +5321,6 @@
         "entraNoTotalPadrao": true
       }
     ],
-    "situacaoConcurso": "sem_previsao",
     "fonte": {
       "grau": "lei",
       "descricao": "Anexo IIIa Res. CNJ 102 TJPR (vig. 11/09/2025) reajustado por 4,39% da Lei PR 23.389/2026 — valores 2026 calculados; tabela 2026 do BI do TJPR não lida",
@@ -5639,11 +5328,6 @@
       "dataLeitura": "2026-12-17"
     },
     "notas": "Analista de Sistemas (AES-1): vencimento 10.959,69 + representação 80% (8.767,75) = 19.727,44 (topo AES-12: 27.307,31). Decreto Judiciário 47/2025 fixou auxílio-alimentação em R$ 2.500,00 (já totalizando R$ 22.227,44 — acima de R$ 20 mil!), reajustado novamente pelo Decreto Judiciário 316, de 02/07/2026 (valor exato de jul/2026 pendente de leitura).",
-    "pendencias": [
-      "Ler o Anexo IIIa 2026 no BI do TJPR (publico.bi.tjpr.jus.br) para confirmar os centavos",
-      "Ler valor atualizado da GIQF-T (Dec. Judiciário 583/2025)",
-      "Confirmar novo valor do auxílio-alimentação após o Decreto Judiciário 316/2026"
-    ],
     "evolucao": {
       "estrutura": "Analista Judiciário — Analista de Sistemas, padrões AES-1 a AES-12",
       "padraoInicial": "AES-1",
@@ -5690,15 +5374,13 @@
       "ressalva": "AQ art. 37-B LC 1.111/2010 (redação LC 1.441/2026): doutor 20%, mestre 15%, especialização 10%, graduação 7,5%; não cumulativos."
     },
     "auxilios": [],
-    "situacaoConcurso": "homologado",
     "fonte": {
       "grau": "lei",
       "descricao": "Portal da Transparência TJSP — Anexo III-A Res. CNJ 102 (01/03/2026)",
       "url": "https://www.tjsp.jus.br/Download/Portal/CanaisComunicacao/Transparencia/ResCNJ102_Default/Anexo03a/rescnj215anexo03a202604.pdf",
       "dataLeitura": "2026-12-17"
     },
-    "notas": "Edital 10/02/2025 (Vunesp, 50 vagas Capital) trazia 8.108,80; tabela oficial de 01/03/2026 elevou o inicial para 9.098,67 (topo 7R-CE: 11.883,52). Bem abaixo de R$ 20 mil.",
-    "pendencias": [],
+    "notas": "Tabela oficial de 01/03/2026 elevou o inicial para 9.098,67 (o edital de 10/02/2025 trazia 8.108,80; topo 7R-CE: 11.883,52). Bem abaixo de R$ 20 mil.",
     "evolucao": {
       "estrutura": "Analista Judiciário (Analista de Sistemas) — graus A a R (18 graus)",
       "padraoInicial": "7A-CE (9.098,67)",
@@ -5748,17 +5430,13 @@
       "ressalva": "AQ art. 21 Lei 9.748/2022: mestrado 12,5% sobre vencimento+GAJ+APJ, não cumulativo. Lei 11.084/2025 criou também AQ por experiência (não somado)."
     },
     "auxilios": [],
-    "situacaoConcurso": "homologado",
     "fonte": {
       "grau": "lei",
       "descricao": "Lei RJ 9.748/2022 e Anexo III-A Res. CNJ 102 TJRJ (vig. 01/01/2024)",
       "url": "https://portaltj.tjrj.jus.br/transparencia/anexos-resolucoes-cnj/anexos-iii-resolucoes-cnj",
       "dataLeitura": "2026-12-17"
     },
-    "notas": "11 especialidades de TI (Sistemas, Infraestrutura, Segurança, IA, Dados, Negócios, Projetos, Gestão TIC). Homologado em 12/06/2026 (Aviso TJ 198/2026), convocações ativas em dez/2026. Bem abaixo de R$ 20 mil.",
-    "pendencias": [
-      "Confirmar se houve revisão 2026 no TJRJ após a saída do RRF (06/05/2026)"
-    ],
+    "notas": "11 especialidades de TI (Sistemas, Infraestrutura, Segurança, IA, Dados, Negócios, Projetos, Gestão TIC). Bem abaixo de R$ 20 mil.",
     "evolucao": {
       "estrutura": "4 classes (A–D), 16 padrões",
       "padraoInicial": "A1 (3.121,28 × 3)",
@@ -5794,17 +5472,13 @@
       "ressalva": "Lei 15.737/2021 e Lei 16.390/2025 não instituíram adicional de qualificação (pleito sindical pendente)."
     },
     "auxilios": [],
-    "situacaoConcurso": "homologado",
     "fonte": {
       "grau": "lei",
       "descricao": "Lei RS 16.390/2025, Anexo VI (texto integral lido em compilação estadual)",
       "url": "https://www.tjrs.jus.br/novo/servicos-administrativos/gestao-de-pessoas/avaliacao-de-desempenho/promocao-e-progressao-quadro-de-cargos-de-provimento-efetivo-do-poder-judiciario-do-estado-do-rio-grande-do-sul/",
       "dataLeitura": "2026-12-17"
     },
-    "notas": "Padrão A1 a C9 (14.596,28). Concurso homologado em 05/04/2024, validade até 04/04/2028. Abaixo de R$ 20 mil.",
-    "pendencias": [
-      "Conferir Anexo VI da Lei 16.390/2025 no DOE/ALRS (lido em compilação)"
-    ],
+    "notas": "Padrão A1 a C9 (14.596,28). Abaixo de R$ 20 mil.",
     "evolucao": {
       "estrutura": "Classe única, padrões A1 a A10",
       "padraoInicial": "A1 (12.142,00)",
@@ -5840,7 +5514,6 @@
       "ressalva": "Subsídio; titulação muda a classe (A a D). Mapeamento exato mestrado→classe para TI não confirmado."
     },
     "auxilios": [],
-    "situacaoConcurso": "sem_previsao",
     "fonte": {
       "grau": "lei",
       "descricao": "Tabela oficial TJMT jan/2024 com 4,83% (Lei 12.793/2025, inferido dos valores do PL 1.398/2025) e RGA 5,4% (notícia TJMT 30/01/2026) — valores 2026 calculados, tabela 2026 não lida",
@@ -5848,10 +5521,6 @@
       "dataLeitura": "2026-12-17"
     },
     "notas": "Tabela de jan/2024: A-I = 9.842,26, D-XI = 31.007,70. Mesmo com reajustes de 2025/2026 fica bem abaixo de R$ 20 mil no ingresso.",
-    "pendencias": [
-      "Ler a tabela de subsídio 2026 do TJMT (pós-RGA 5,4%) para confirmar os centavos",
-      "Confirmar a classe de enquadramento com mestrado para Analista de TI"
-    ],
     "evolucao": {
       "estrutura": "Classes A–D (por titulação) × níveis I–XI",
       "padraoInicial": "A-I",
@@ -5898,7 +5567,6 @@
       "ressalva": "GIF art. 24 Lei 17.663/2012: mestre 20%, doutor 30%, especialista 10% sobre o vencimento, cumuláveis entre níveis diferentes; mais 2% a cada 120h de treinamento (limite 10%, renovação quinquenal), não somado."
     },
     "auxilios": [],
-    "situacaoConcurso": "homologado",
     "fonte": {
       "grau": "lei",
       "descricao": "Lei GO 24.193/2026, Anexo II (Área Especializada), e Lei 17.663/2012 compilada",
@@ -5906,7 +5574,6 @@
       "dataLeitura": "2026-12-17"
     },
     "notas": "Vencimento básico inicial bem abaixo do corte de R$ 20 mil.",
-    "pendencias": [],
     "evolucao": {
       "estrutura": "Classes A–F × níveis 1–3 (18 posições)",
       "padraoInicial": "A-1 (5.683,78)",
@@ -5947,7 +5614,6 @@
       "ressalva": "AQ (art. 26 Lei 5.891 c/ Res. GPGJ 2.809/2026, DO 27/10/2026): mestrado 12% + capacitação 6% cumuláveis, teto 15% do vencimento. Capacitação não somada."
     },
     "auxilios": [],
-    "situacaoConcurso": "sem_previsao",
     "fonte": {
       "grau": "lei",
       "descricao": "Portal da Transparência MPRJ — Estrutura Remuneratória dos Servidores (planilha oficial, padrões A1–C15 do Analista, base Lei 5.891/2011; arquivo atualizado em 15/05/2026, rodapé 'última atualização 05/02/2024', sem reajuste posterior)",
@@ -5955,9 +5621,6 @@
       "dataLeitura": "2026-12-17"
     },
     "notas": "Tabela oficial: A1 R$ 9.534,57 → C15 R$ 22.342,68. O reajuste de 7,5% citado na proposta orçamentária 2026 não virou lei até dez/2026. AQ regulamentado pela Res. GPGJ 2.809/2026 (DOe-MPRJ 28/10/2026): mestrado 12%, teto 15%, sobre o vencimento. Res. GPGJ 2.621/2024 disciplina a especialização em TI. Remuneração de ingresso bem abaixo de R$ 20 mil.",
-    "pendencias": [
-      "Acompanhar reajuste de 7,5% previsto no orçamento 2026 (sem lei até dez/2026)"
-    ],
     "evolucao": {
       "estrutura": "Classes A (padrões 1–5), B (6–10) e C (11–15)",
       "padraoInicial": "A1 — R$ 9.534,57",
@@ -5993,7 +5656,6 @@
       "ressalva": "Sem adicional em dinheiro: pós-graduação dá +3 padrões por curso (Res. PGJ 50/2009 art. 17; máx. 2 cursos, só 1 lato sensu, limitado ao último padrão da classe). Mestrado no ingresso: MP-48 → MP-51 (R$ 8.836,11, cálculo)."
     },
     "auxilios": [],
-    "situacaoConcurso": "sem_previsao",
     "fonte": {
       "grau": "lei",
       "descricao": "Portal da Transparência MPMG — Tabela de Vencimentos mai/2026 (Analista inicial R$ 8.026,32, Lei 25.807/2026) + Lei 13.436/1999 texto atualizado ALMG (índices MP-48 = 4,5078 e MP-98 = 24,5627; multiplicador MP-91–98 R$ 1.650,96). Topo = cálculo índice × multiplicador.",
@@ -6001,7 +5663,6 @@
       "dataLeitura": "2026-12-17"
     },
     "notas": "Ingresso oficial R$ 8.026,32 (35h), bem abaixo do corte de R$ 20 mil. Topo MP-98 ≈ R$ 40.552,04 (cálculo pela lei), alcançável só com duas promoções verticais, que dependem de vaga em processo classificatório anual. Revisão 2026 ainda não fixada em lei (a de 2025 saiu em 31/03/2026).",
-    "pendencias": [],
     "evolucao": {
       "estrutura": "Analista (35h): Classe C MP-48 a MP-66, Classe B MP-67 a MP-85, Classe A MP-86 a MP-98 (Lei 16.180/2006, Anexo I)",
       "padraoInicial": "MP-48 — R$ 8.026,32",
@@ -6037,7 +5698,6 @@
       "ressalva": "Sem adicional de qualificação; mestrado vale 800 pontos no merecimento (Prov. 45/2026). A GANS 25% não se aplica a Analista."
     },
     "auxilios": [],
-    "situacaoConcurso": "sem_previsao",
     "fonte": {
       "grau": "lei",
       "descricao": "Portal da Transparência MPRS — Estrutura Remuneratória Provimento Efetivo",
@@ -6045,9 +5705,6 @@
       "dataLeitura": "2026-12-17"
     },
     "notas": "Classe A = 9.226,03; topo Classe L = 18.003,99 (abaixo de R$ 20 mil em toda a tabela básica).",
-    "pendencias": [
-      "Acompanhar PL do novo PCCS do MPRS (18 classes, até R$ 21.497,71) e RGA RS 2027"
-    ],
     "evolucao": {
       "estrutura": "Classes normais A–I (J–L só para reclassificados, art. 9º §2º)",
       "padraoInicial": "A (9.226,03)",
@@ -6100,7 +5757,6 @@
         "entraNoTotalPadrao": false
       }
     ],
-    "situacaoConcurso": "homologado",
     "fonte": {
       "grau": "lei",
       "descricao": "Lei Mun. SP nº 15.510/2011 consolidada + Anexo I, Lei 15.972/2014 e Tabela Oficial CLIC PMSP Maio/2026",
@@ -6108,9 +5764,6 @@
       "dataLeitura": "2026-12-17"
     },
     "notas": "Corrigido pela tabela oficial CLIC PMSP mai/2026: o valor R$ 26 mil do edital incluía produtividade (NPI + NPII). O vencimento-base estritamente fixo é R$ 2.584,71 (QPAT-1) a R$ 4.277,79 (QPAT-9), enquanto a GPF (NPI+NPII) soma ~R$ 18,7k–19,5k no ingresso até ~R$ 23,3k–24,3k no topo.",
-    "pendencias": [
-      "Ler decomposição fixa/variável da tabela QPAT maio/2026 (Lei 18.463/2026) e valores de auxílios"
-    ],
     "evolucao": {
       "estrutura": "3 Níveis, 9 Referências: Nível I (QPAT-1 a 5), Nível II (QPAT-6 a 8) e Nível III (QPAT-9)",
       "padraoInicial": "Nível I, Categoria 1 (QPAT-1: VB R$ 2.584,71 + GPF ~R$ 18,7k–19,5k)",
@@ -6163,7 +5816,6 @@
       "ressalva": "A tabela oficial de jan/2026 e a Lei 6.064/2016 não preveem adicional de titulação para o Fiscal de Rendas."
     },
     "auxilios": [],
-    "situacaoConcurso": "homologado",
     "fonte": {
       "grau": "lei",
       "descricao": "Portal da Transparência Rio — Tabelas de Remuneração jan/2026 (Fiscal de Rendas; Decreto Rio 57.447/2025, Resolução SMF 3.115/2020)",
@@ -6171,7 +5823,6 @@
       "dataLeitura": "2026-12-17"
     },
     "notas": "Salário FIXO baixo (VB 2.020,98) e remuneração de mercado vinda da GPF (variável por pontos). Total da tabela oficial no ingresso: R$ 28.729,99 (VB + GPF 720 pts + complementar 140 pts).",
-    "pendencias": [],
     "evolucao": {
       "estrutura": "4 categorias por tempo de serviço: C (0–5 anos), B (5–8), A (8–10), Especial (+10)",
       "padraoInicial": "Categoria C — R$ 2.020,98",
@@ -6217,7 +5868,6 @@
       "ressalva": "Mestrado não gera adicional em %: dá 1 nível de progressão por escolaridade (cerca de +5%), com teto de 4 níveis por escolaridade na carreira."
     },
     "auxilios": [],
-    "situacaoConcurso": "homologado",
     "fonte": {
       "grau": "lei",
       "descricao": "PBH — Tabela da Lei 12.148, de 29/09/2026 (Tributação 40h, 16 níveis, vigência 01/05/2026)",
@@ -6225,9 +5875,6 @@
       "dataLeitura": "2026-12-17"
     },
     "notas": "VB inicial fixo de R$ 25.184,86 já supera R$ 20 mil. Tabela de 2026: N2 26.444,11; N3 27.766,31; N4 29.154,63; N5 30.612,36; N6 32.142,98; N7 33.750,12; N8 35.437,63; N9 37.209,51; N10 39.069,99; N11 41.023,49; N12 43.074,66; N13 45.228,39; N14 47.489,81; N15 49.864,31; N16 52.357,52.",
-    "pendencias": [
-      "Confirmar o teto de pontos da GAAF e o intervalo exato da progressão por merecimento da Tributação (Lei 7.645/1999 compilada)"
-    ],
     "evolucao": {
       "estrutura": "16 níveis horizontais (Lei 11.914/2025 ampliou de 15 para 16); passo de cerca de 5% entre níveis",
       "padraoInicial": "Nível 1 — R$ 25.184,86",
@@ -6278,7 +5925,6 @@
       "ressalva": "A Gratificação por Titulação está prevista (Lei 3.550/2008, citada no edital oficial de 2020), mas os percentuais não foram lidos em fonte oficial."
     },
     "auxilios": [],
-    "situacaoConcurso": "homologado",
     "fonte": {
       "grau": "lei",
       "descricao": "Folha de Pagamento/Transparência Aracaju — Lei 6.360/2026 (Anexo III, Auditor de Tributos Municipais, letras A–P)",
@@ -6286,9 +5932,6 @@
       "dataLeitura": "2026-12-17"
     },
     "notas": "Letras de 2026: A 14.091,27; B 14.514,01; C 14.949,43; D 15.397,91; E 15.859,85; F 16.335,64; G 16.825,71; H 17.330,48; I 17.850,40; J 18.385,91; K 18.937,49; L 19.505,61; M 20.090,78; N 20.693,50; O 21.314,31; P 21.953,74. Jornada de 30h.",
-    "pendencias": [
-      "Ler o texto oficial da LC 139/2014 (progressão, dedicação exclusiva) e da Lei 3.550/2008 (percentual de mestrado)"
-    ],
     "evolucao": {
       "estrutura": "16 letras (A a P)",
       "padraoInicial": "Letra A — R$ 14.091,27",
@@ -6329,7 +5972,6 @@
       "ressalva": "A Lei 6.033/2016 não prevê adicional de titulação; prevê só licença para pós-graduação."
     },
     "auxilios": [],
-    "situacaoConcurso": "sem_previsao",
     "fonte": {
       "grau": "lei",
       "descricao": "DOM São Luís nº 068/XLVI — Lei 7.840, de 23/03/2026 (Anexo V, AFTM-1 a AFTM-10); também no portal da Prefeitura",
@@ -6337,7 +5979,6 @@
       "dataLeitura": "2026-12-17"
     },
     "notas": "Padrões de 2026: 11.690,73; 12.373,47; 13.096,08; 13.860,88; 14.670,39; 15.527,12; 16.433,91; 17.393,64; 18.409,44; 19.504,10. Total fixo (VB + AFT): R$ 23.381,46 no ingresso e R$ 39.008,20 no topo.",
-    "pendencias": [],
     "evolucao": {
       "estrutura": "10 padrões (AFTM-1 a AFTM-10)",
       "padraoInicial": "AFTM-1 — R$ 11.690,73 (+ AFT 100%)",
@@ -6396,7 +6037,6 @@
         "entraNoTotalPadrao": false
       }
     ],
-    "situacaoConcurso": "sem_previsao",
     "fonte": {
       "grau": "lei",
       "descricao": "Portal oficial TJSC — Tabela de Vencimentos Maio/2026 (Res. TJ 17/2026)",
@@ -6404,9 +6044,6 @@
       "dataLeitura": "2026-12-17"
     },
     "notas": "Vencimento inicial 10.844,35 + alimentação 2.552,61 = 13.396,96. Somando GATIC condicional (3.795,52) e Assistência Médico-Social (2.552,61) chega a 19.745,09 (próximo de R$ 20 mil). Topo ANS 5-J: 25.286,94.",
-    "pendencias": [
-      "Confirmar requisitos de concessão da GATIC (35%) e da Assistência Médico-Social no TJSC"
-    ],
     "evolucao": {
       "estrutura": "ANS níveis 1–5 × referências A–J (LC 90/1993 c/ LC 874/2025)",
       "padraoInicial": "ANS 1-A (10.844,35)",
@@ -6464,7 +6101,6 @@
       "ressalva": "Anexo II da LC 342/2022: especialização 15%, mestrado 35%, doutorado 45%, não cumulativos, sobre o VB da referência. Devido após 24 meses de exercício ou o fim do estágio probatório (art. 24, §2º)."
     },
     "auxilios": [],
-    "situacaoConcurso": "homologado",
     "fonte": {
       "grau": "lei",
       "descricao": "DOM Fortaleza 12/09/2025 (Decreto 16.470/2025), LC 52/2007 compilada (LC 342/2022) e LC 458/2026",
@@ -6472,9 +6108,6 @@
       "dataLeitura": "2026-12-17"
     },
     "notas": "Mai/2025 (Decreto 16.470/2025, lido): I-A 13.522,50; IV-A 17.140,12; VI-E 20.889,94. Jan/2026: +4,76% pela LC 458/2026 (cálculo: I-A 14.166,17; VI-E 21.884,30). Com mestrado (ITA 35%), o fixo do ingresso chega a cerca de R$ 19.124, por cálculo, depois de 24 meses.",
-    "pendencias": [
-      "Localizar o decreto com as tabelas de 2026 (LC 458/2026) e o valor do ponto da RAV (Decreto 16.578/2026)"
-    ],
     "evolucao": {
       "estrutura": "6 classes (I a VI) × 5 referências (A a E) = 30 posições",
       "padraoInicial": "Classe I-A — R$ 13.522,50 (mai/2025) / R$ 14.166,17 (2026, cálculo)",
@@ -6525,7 +6158,6 @@
       "ressalva": "Títulos (mestrado) não dão adicional em %: pontuam no crescimento vertical (80% da nota) e no horizontal (Lei 16.199/2023, arts. 14–19 e 27)."
     },
     "auxilios": [],
-    "situacaoConcurso": "sem_previsao",
     "fonte": {
       "grau": "lei",
       "descricao": "Portaria SMGP 1112, de 06/07/2026 — tabelas salariais (Lei 16.768/2026), em PDF hospedado em CDN cloudfront (hospedagem em domínio curitiba.pr.gov.br não confirmada); Lei 16.199/2023 compilada",
@@ -6533,9 +6165,6 @@
       "dataLeitura": "2026-12-17"
     },
     "notas": "Jan/2026 (Portaria SMGP 4/2026): I-I = 12.934,93. Jul/2026: I-I 14.117,18, I-XXXVI 37.111,37, IV-I 21.470,47, IV-XXXVI 56.441,76. Com a produtividade interfederativa (0,30 × VB) regulamentada, o ingresso iria a cerca de R$ 18.352 (cálculo).",
-    "pendencias": [
-      "Confirmar a Portaria SMGP 1112/2026 em domínio oficial de Curitiba e a regulamentação da produtividade interfederativa (art. 25, V)"
-    ],
     "evolucao": {
       "estrutura": "4 níveis (I a IV; padrões 4079, 4080, 4081, 4081-A) × 36 referências (I a XXXVI)",
       "padraoInicial": "Nível I, Ref. I — R$ 14.117,18",
@@ -6607,7 +6236,6 @@
         "fonteGrau": "edital"
       }
     ],
-    "situacaoConcurso": "em_andamento",
     "fonte": {
       "grau": "lei",
       "descricao": "LC SP 1.410/2024 (texto oficial ALESP): Anexo IV com vencimentos das refs. 1–20 do ATC e art. 14 (interstícios); LC 1.118/2010 compilada (art. 13 §2º: ref. 3 após estágio; art. 22: GP sobre o vencimento do servidor). GP vigente lida no Edital 04/2025 (DOE 01/09/2025); topo = cálculo (ref. 20 × (1 + 117,89%)). Portal de transparência do MPSP atrás de verificação Cloudflare — não acessado.",
@@ -6615,9 +6243,6 @@
       "dataLeitura": "2026-12-17"
     },
     "notas": "PASSA DE R$ 20 MIL NO TOTAL: fixo R$ 18.705,85 + auxílio-alimentação R$ 1.450,00 = R$ 20.155,85 (até R$ 22.961,72 com auxílio-saúde de R$ 2.805,87; transporte R$ 17,80/dia). Topo (CÁLCULO): ref. 20 R$ 12.691,55 + GP 117,89% R$ 14.962,07 = R$ 27.653,62 — percentual da GP inferido do edital (não há tabela 2026 publicada acessível). Quadro demonstrativo MPSP 2025 informava R$ 18.249,99 antes do reajuste adicional de 2,5% (jul/2025). Revisão da data-base 2026 não localizada. Requisito: ATC-1.17 exige graduação em Engenharia da Computação.",
-    "pendencias": [
-      "Confirmar percentual vigente da GP e eventual revisão 2026 (portal MPSP atrás de Cloudflare)"
-    ],
     "evolucao": {
       "estrutura": "ATC Nível I: classes A (refs. 1–5), B (6–10), C (11–15) e D (16–20)",
       "padraoInicial": "Classe A, Ref. 1 — vencimento R$ 8.585,00 + GP R$ 10.120,85 = R$ 18.705,85",
@@ -6657,17 +6282,13 @@
       "ressalva": "Adicional de Especialização (Lei 18.978/2024): mestrado 14% do vencimento-base."
     },
     "auxilios": [],
-    "situacaoConcurso": "em_andamento",
     "fonte": {
       "grau": "lei",
       "descricao": "Leis CE 19.608/2025 e 19.665/2026 (ALECE); E4 calculado (tabela 2026 em imagem)",
       "url": "https://www2.al.ce.gov.br/legislativo/legislacao5/leis2026/19665.htm",
       "dataLeitura": "2026-12-17"
     },
-    "notas": "4 vagas imediatas (2 TI Infraestrutura + 2 TI Sistemas) + CR, graduação na área de Informática, 40h. Bem abaixo de R$ 20 mil.",
-    "pendencias": [
-      "Ler a tabela consolidada 2026 do TJCE para confirmar E4"
-    ],
+    "notas": "Graduação na área de Informática, 40h. Bem abaixo de R$ 20 mil.",
     "evolucao": {
       "estrutura": "Classes A(4) B(5) C(6) D(8) E(4) = 27 referências",
       "padraoInicial": "A1 (8.829,24)",
@@ -6722,7 +6343,6 @@
       "ressalva": "AQ cumulativo até 15% do VB (Lei DF 7.766/2025): mestrado 10% + cursos de capacitação (aperfeiçoamento 180h / aprimoramento 80h / atualização 40h) atingem o teto de 15% (+R$ 3.192,96 no ingresso; +R$ 5.885,32 no topo)."
     },
     "auxilios": [],
-    "situacaoConcurso": "sem_previsao",
     "fonte": {
       "grau": "lei",
       "descricao": "Lei Distrital nº 7.858/2026 (Anexo I, SINJ-DF), Lei DF nº 4.342/2009 consolidada e Lei DF nº 7.766/2025 (AQ)",
@@ -6730,7 +6350,6 @@
       "dataLeitura": "2026-12-17"
     },
     "notas": "PASSA DE R$ 20 MIL SÓ NO CARGO (LEGISLATIVO DISTRITAL): já pela Lei 7.515/2024 o Consultor Técnico-Legislativo entrava em R$ 21.183,52 (topo 69-E: R$ 39.045,86), e a Lei 7.858/2026 reajustou tabelas e majorou a GAL a partir de abr/2026 (CSV em dados.cl.df.gov.br). Na mesma Casa, Analista Legislativo iniciava em R$ 14.207,61 antes da Lei 7.858/2026.",
-    "pendencias": [],
     "evolucao": {
       "estrutura": "4 classes × 6 padrões = 24 padrões: A (46–51), B (52–57), C (58–63) e Especial (64-E–69-E)",
       "padraoInicial": "Classe A, Padrão 46",
@@ -6784,7 +6403,6 @@
       "ressalva": "AQ em valor nominal (LC SP 1.402/2024 + LC 1.431/2025, vig. 01/03/2025): mestrado R$ 1.282,00, cumulável até 3 níveis distintos de escolaridade (não incorporável aos proventos)."
     },
     "auxilios": [],
-    "situacaoConcurso": "sem_previsao",
     "fonte": {
       "grau": "lei",
       "descricao": "Tabela oficial de Vencimentos ALESP (01/03/2025, LC 1.431/2025), LC SP 1.402/2024 e Resolução ALESP 942/2024",
@@ -6792,7 +6410,6 @@
       "dataLeitura": "2026-12-17"
     },
     "notas": "Fixo no ingresso: R$ 15.418,51 (abaixo de R$ 20 mil). Com a G.E.D. no teto (Nível I = R$ 7.955,79, variável/condicionada), atinge R$ 23.374,30 (fora auxílios).",
-    "pendencias": [],
     "evolucao": {
       "estrutura": "Classe única com 20 níveis (Nível 01 a Nível 20)",
       "padraoInicial": "Nível 01 (VB R$ 7.955,79 + GL + GR)",
@@ -6831,7 +6448,6 @@
       "ressalva": "AQ da Lei Estadual RJ 5.769/2010 (Portal Transparência ALERJ): valores fixos de R$ 252,43 (esp.), R$ 504,86 (mestrado) e R$ 1.009,71 (doutorado)."
     },
     "auxilios": [],
-    "situacaoConcurso": "em_andamento",
     "fonte": {
       "grau": "lei",
       "descricao": "Resolução ALERJ nº 590/1994, Portal Transparência ALERJ (Tabela e AQ Lei RJ 5.769/2010) e Edital ALERJ 01/2025",
@@ -6839,7 +6455,6 @@
       "dataLeitura": "2026-12-17"
     },
     "notas": "Lido no Anexo II do Edital FGV 01/2025 (40h, R$ 12.591,66): não abriu especialidade específica de TI; graduados em TI podem concorrer em Administração Geral (qualquer área). Abaixo de R$ 20 mil.",
-    "pendencias": [],
     "evolucao": {
       "estrutura": "5 Níveis (I–V) por índices (1.000 a 2.500, passos de 100); ingresso NS no Nível IV (índices 1.700 a 2.200) e promoção ao Nível V (2.100 a 2.500)",
       "padraoInicial": "Nível IV, Índice 1.700",
@@ -6881,7 +6496,6 @@
       "ressalva": "Gratificação Adicional de Aperfeiçoamento Profissional (Lei GO 16.834/2009, redação Lei GO 24.209/2026, vig. 01/04/2026): pós 25%, mestrado elevado para 35% (+R$ 3.703,96 no ingresso; +R$ 7.075,74 no topo), doutorado 40%, incorporável à aposentadoria."
     },
     "auxilios": [],
-    "situacaoConcurso": "em_andamento",
     "fonte": {
       "grau": "lei",
       "descricao": "Casa Civil GO — Leis Estaduais nº 24.237/2026, nº 24.191/2026 e nº 24.209/2026 + Res. ALEGO 1.917 e 1.918/2026",
@@ -6889,7 +6503,6 @@
       "dataLeitura": "2026-12-17"
     },
     "notas": "Jornada de 6h/dia. Com 30% de mestrado (R$ 3.045,10) vai a R$ 13.195,43 — abaixo de R$ 20 mil.",
-    "pendencias": [],
     "evolucao": {
       "estrutura": "Matriz 5 Níveis verticais (A–E) × 10 Graus horizontais (1–10) = 50 posições (Lei GO 24.237/2026)",
       "padraoInicial": "Nível A, Grau 1",
@@ -6952,7 +6565,6 @@
         "fonteGrau": "lei"
       }
     ],
-    "situacaoConcurso": "homologado",
     "fonte": {
       "grau": "lei",
       "descricao": "Portal da Transparência ALEP (atualizado em 08/12/2026), Lei PR nº 18.135/2014, Lei PR nº 22.009/2024 e ACE nº 693/2024",
@@ -6960,7 +6572,6 @@
       "dataLeitura": "2026-12-17"
     },
     "notas": "Bem abaixo do critério de R$ 20 mil.",
-    "pendencias": [],
     "evolucao": {
       "estrutura": "3 Classes × 7 Níveis = 21 referências (ANL3-1 a ANL1-7)",
       "padraoInicial": "Classe III, Nível 1 (ANL3-1: VB R$ 7.844,22 + VR 80%)",
@@ -7007,7 +6618,6 @@
         "entraNoTotalPadrao": false
       }
     ],
-    "situacaoConcurso": "sem_previsao",
     "fonte": {
       "grau": "lei",
       "descricao": "Portal TJPE — Tabela PCCV 2026 Padrões (Lei 19.242/2026)",
@@ -7015,7 +6625,6 @@
       "dataLeitura": "2026-12-17"
     },
     "notas": "Total no ingresso com alimentação: R$ 8.993,73 (bem abaixo de R$ 20 mil).",
-    "pendencias": [],
     "evolucao": {
       "estrutura": "Classes C-I a C-V, padrões P00 a P21",
       "padraoInicial": "P00 (8.039,08)",
@@ -7067,7 +6676,6 @@
       "ressalva": "Mestrado não dá adicional em %: vale 30 pontos de qualificação para cumprir um requisito de progressão (Anexo III da Lei 18.217/2016)."
     },
     "auxilios": [],
-    "situacaoConcurso": "sem_previsao",
     "fonte": {
       "grau": "lei",
       "descricao": "DOM Recife nº 58, de 11/05/2023 — Lei 19.060/2023 (Anexo XXII, ATM1 a ATM19); Lei 18.217/2016 e Lei 19.401/2025",
@@ -7075,9 +6683,6 @@
       "dataLeitura": "2026-12-17"
     },
     "notas": "Tabela abr/2023: ATM1 6.992,66; ATM8 10.172,08; ATM14 12.800,00; ATM19 15.501,61. VB fixo bem abaixo de R$ 20 mil; a remuneração depende das parcelas variáveis (GPF, GSMF e IEFC).",
-    "pendencias": [
-      "Ler a Lei 19.210/2024 (possível reajuste do ATM em 2024) e consolidar a tabela ATM de 2025/2026"
-    ],
     "evolucao": {
       "estrutura": "19 níveis (ATM1 a ATM19)",
       "padraoInicial": "ATM1 — R$ 6.992,66 (abr/2023)",
@@ -7130,7 +6735,6 @@
         "entraNoTotalPadrao": true
       }
     ],
-    "situacaoConcurso": "em_andamento",
     "fonte": {
       "grau": "lei",
       "descricao": "Portal da Transparência POA — Composição Remuneratória Efetivos 2025 (padrões AF e ER, refs. A–F) + Lei 14.706, de 04/12/2026 (DOPA extra)",
@@ -7138,9 +6742,6 @@
       "dataLeitura": "2026-12-17"
     },
     "notas": "Tabela 2025 (lida): A 7.354,31; B 7.695,38; C 8.052,27; D 8.425,70; E 8.816,47; F 9.225,34. Dez/2026 (cálculo +1,54%): A 7.467,57 e F 9.367,42; com RDE: 14.935,14 e 18.734,84. A Lei 14.706/2026 exclui servidores reajustados pelo art. 24 da LC 875/2020; não se verificou se o AF está nesse grupo.",
-    "pendencias": [
-      "Confirmar a tabela do padrão AF após a Lei 14.706/2026 e se o art. 24 da LC 875/2020 alcança o AF"
-    ],
     "evolucao": {
       "estrutura": "Padrão AF com 6 referências (A a F); cada referência ≈ +4,64% sobre a anterior",
       "padraoInicial": "Ref. A — R$ 7.354,31 (2025) / R$ 7.467,57 (dez/2026, cálculo)",
@@ -7186,7 +6787,6 @@
       "tipo": "nenhum"
     },
     "auxilios": [],
-    "situacaoConcurso": "sem_previsao",
     "fonte": {
       "grau": "lei",
       "descricao": "Portal da Transparência de Salvador — Tabelas Salariais vigentes a partir de 01/05/2026, \"Fisco\" (FISCO.pdf, atualizado em 23/04/2026): Auditor Fiscal 40h R$ 1.989,23; confere com a Lei 9.949/2026 (Anexo III). A tabela publicada não traz a GAC.",
@@ -7194,9 +6794,6 @@
       "dataLeitura": "2026-12-17"
     },
     "notas": "VB 2024: 1.820,04 (Lei 9.808/2024). VB 2026: 1.989,23 (Lei 9.949/2026, art. 4º +4,26%, efeitos 01/05/2026; tabela oficial da Transparência). A remuneração depende da GAC (fixa por referência A–V) e da produtividade fiscal. A última tabela oficial da GAC lida é a da Lei 8.863/2015, Anexo V (40h, mai/2015: A R$ 206,25 a V R$ 4.396,41). O DOM nº 9.228 (13/03/2026) tem verificação anti-robô e não foi aberto; a Transparência não publica a GAC.",
-    "pendencias": [
-      "Localizar a tabela da GAC do Grupo Fisco 2025/2026 e a regra da Gratificação de Produtividade Fiscal"
-    ],
     "evolucao": {
       "estrutura": "Vencimento único + Gratificação por Avanço de Competência em 22 referências (A a V)",
       "padraoInicial": "Referência A",
@@ -7237,7 +6834,6 @@
         "entraNoTotalPadrao": true
       }
     ],
-    "situacaoConcurso": "homologado",
     "fonte": {
       "grau": "lei",
       "descricao": "Lei Estadual ES nº 12.784/2026, Anexo IV — tabela de subsídio a partir de 01/04/2026; LC 525/2009 arts. 9–14",
@@ -7245,7 +6841,6 @@
       "dataLeitura": "2026-12-17"
     },
     "notas": "Referência de agência reguladora estadual: R$ 7.822,76 no total — muito abaixo do piso federal de R$ 20 mil.",
-    "pendencias": [],
     "evolucao": {
       "estrutura": "4 classes (I a IV) × 15 referências",
       "padraoInicial": "Classe I, Ref. 1 — R$ 8.151,60",
@@ -7296,7 +6891,6 @@
       "ressalva": "Sem adicional em %: pós-graduação (inclusive mestrado) ou 300h de cursos promovem de classe (A→B→C→D), com efeito imediato e mínimo de 24 meses por classe."
     },
     "auxilios": [],
-    "situacaoConcurso": "em_andamento",
     "fonte": {
       "grau": "lei",
       "descricao": "Processo administrativo SIGED 00000.0.154206/2026 (Secretaria Municipal de Economia, Ofício 366/GAB/SMECONOMIA/2026), anexo ao PLC 21/2026 na Câmara de Cuiabá: \"vencimento-base D9 (R$ 22.449,07 a valores de hoje)\" e \"D5 (R$ 15.333,02)\", obtido pela proporção do Anexo II da LC 139/2006 (redação LC 448/2018). Demais posições = cálculo pela mesma proporção. Regras: LC 139/2006 compilada e LC 615/2026 (Gazeta Municipal nº 1.488, 10/11/2026).",
@@ -7304,9 +6898,6 @@
       "dataLeitura": "2026-12-17"
     },
     "notas": "Valores vigentes em out/2026 (documento oficial da SM Economia): D9 R$ 22.449,07 e D5 R$ 15.333,02. Por cálculo (fator 1,38883 sobre o Anexo II nominal): A1 5.876,91; B1 6.464,61; C1 7.757,52; D1 10.472,66. O edital FGV 01/2024 informava remuneração inicial \"até R$ 21.980,47\" (VB + produtividade + esforço coletivo, sem a verba indenizatória). A LC 615/2026 limita a verba do art. 31-B ao VB D5 e sujeita a remuneração ao teto a partir de 01/01/2027.",
-    "pendencias": [
-      "Valor da cota de Produtividade Fiscal e de Esforço Coletivo em 2026"
-    ],
     "evolucao": {
       "estrutura": "4 classes (A a D, por títulos) × 9 níveis de referência (1 a 9, por tempo e desempenho)",
       "padraoInicial": "Classe A, Nível 1 — R$ 5.876,91 (cálculo sobre valores oficiais de out/2026)",

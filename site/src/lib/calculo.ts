@@ -1,7 +1,62 @@
-import type { Cargo, Perfil, ResultadoCalculo } from './types';
+import type { Cargo, Concurso, Perfil, ResultadoCalculo, SituacaoConcurso } from './types';
 
 function round2(n: number): number {
   return Math.round(n * 100) / 100;
+}
+
+export const PRIORIDADE_SITUACAO: SituacaoConcurso[] = [
+  'aberto',
+  'em_andamento',
+  'autorizado',
+  'previsto',
+  'suspenso',
+  'homologado',
+  'sem_previsao',
+];
+
+export const SITUACOES_ATIVAS: SituacaoConcurso[] = ['aberto', 'em_andamento', 'autorizado', 'previsto'];
+
+function dataMaisRecente(c: Concurso): string {
+  return [c.inscricaoFim, c.dataProva, c.validadeAte].filter((d): d is string => Boolean(d)).sort().pop() ?? '';
+}
+
+/** Concursos do cargo, do mais prioritário (aberto) ao menos, e do mais recente ao mais antigo na mesma situação. */
+export function concursosDoCargo(cargoId: string, concursos: Concurso[]): Concurso[] {
+  return concursos
+    .filter((c) => c.cargoId === cargoId)
+    .sort((a, b) => {
+      const pa = PRIORIDADE_SITUACAO.indexOf(a.situacao);
+      const pb = PRIORIDADE_SITUACAO.indexOf(b.situacao);
+      if (pa !== pb) return pa - pb;
+      return dataMaisRecente(b).localeCompare(dataMaisRecente(a));
+    });
+}
+
+export function situacaoDoCargo(cargoId: string, concursos: Concurso[]): SituacaoConcurso {
+  return concursosDoCargo(cargoId, concursos)[0]?.situacao ?? 'sem_previsao';
+}
+
+export function hojeISO(): string {
+  const d = new Date();
+  const mm = String(d.getMonth() + 1).padStart(2, '0');
+  const dd = String(d.getDate()).padStart(2, '0');
+  return `${d.getFullYear()}-${mm}-${dd}`;
+}
+
+/** Data de referência para ordenar: a mais próxima ainda futura; se todas passaram, a última passada. */
+export function dataReferenciaConcurso(c: Concurso, hoje = hojeISO()): { data: string; futura: boolean } | null {
+  const datas = [c.inscricaoFim, c.dataProva].filter((d): d is string => Boolean(d)).sort();
+  if (datas.length === 0) return null;
+  const futura = datas.find((d) => d >= hoje);
+  return futura ? { data: futura, futura: true } : { data: datas[datas.length - 1], futura: false };
+}
+
+export function formatData(iso: string | null | undefined): string {
+  if (!iso) return '—';
+  const [a, m, d] = iso.split('-');
+  if (d) return `${d}/${m}/${a}`;
+  if (m) return `${m}/${a}`;
+  return a;
 }
 
 export function calcularAdicional(
@@ -149,7 +204,8 @@ export function calcularAdicional(
 export function calcularCargo(
   cargo: Cargo,
   perfil: Perfil,
-  incluirRessalvas = false
+  incluirRessalvas = false,
+  concursos: Concurso[] = []
 ): ResultadoCalculo {
   const ingresso = cargo.ingresso ?? 0;
   const adicional =
@@ -194,6 +250,7 @@ export function calcularCargo(
     passaNoTotal: cargo.ingresso !== null && totalComAuxilios >= limite,
     ressalvaAdicional: adicional.ressalva,
     adicionalExcluidoPorRegra: adicional.excluidoPorRegra,
+    situacao: situacaoDoCargo(cargo.id, concursos),
   };
 }
 
