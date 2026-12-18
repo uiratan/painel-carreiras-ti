@@ -1,4 +1,5 @@
 import type { Cargo, Concurso, Perfil, ResultadoCalculo, SituacaoConcurso } from './types';
+import { hojeISO } from './frescor';
 
 function round2(n: number): number {
   return Math.round(n * 100) / 100;
@@ -36,12 +37,7 @@ export function situacaoDoCargo(cargoId: string, concursos: Concurso[]): Situaca
   return concursosDoCargo(cargoId, concursos)[0]?.situacao ?? 'sem_previsao';
 }
 
-export function hojeISO(): string {
-  const d = new Date();
-  const mm = String(d.getMonth() + 1).padStart(2, '0');
-  const dd = String(d.getDate()).padStart(2, '0');
-  return `${d.getFullYear()}-${mm}-${dd}`;
-}
+export { hojeISO };
 
 /** Data de referência para ordenar: a mais próxima ainda futura; se todas passaram, a última passada. */
 export function dataReferenciaConcurso(c: Concurso, hoje = hojeISO()): { data: string; futura: boolean } | null {

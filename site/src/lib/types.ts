@@ -149,6 +149,7 @@ export interface Concurso {
   validadeAte: string | null;
   notas: string;
   fonteGrau: GrauFonte;
+  verificadoEm: string;
 }
 
 export interface Pendencia {
@@ -160,6 +161,7 @@ export interface Pendencia {
   tipo: 'fato_futuro' | 'fonte_primaria' | 'nao_lido' | 'variavel';
   prioridade: 'alta' | 'media' | 'baixa';
   resolvida: boolean;
+  verificadoEm: string;
 }
 
 export interface ResultadoCalculo {

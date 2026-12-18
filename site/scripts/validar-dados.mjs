@@ -26,6 +26,17 @@ function duplicados(nome, registros) {
   return vistos;
 }
 
+const HOJE = new Date().toISOString().slice(0, 10);
+
+function verificadoEmValido(nome, r) {
+  const v = r.verificadoEm;
+  if (typeof v !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(v) || Number.isNaN(Date.parse(v))) {
+    erros.push(`${nome}.json: "${r.id}" sem verificadoEm válido (AAAA-MM-DD)`);
+  } else if (v > HOJE) {
+    erros.push(`${nome}.json: "${r.id}" com verificadoEm no futuro (${v})`);
+  }
+}
+
 const cargos = ler('cargos');
 const concursos = ler('concursos');
 const pendencias = ler('pendencias');
@@ -43,9 +54,11 @@ for (const c of cargos) {
 for (const c of concursos) {
   if (typeof c.cargoId !== 'string' || !c.cargoId) erros.push(`concursos.json: concurso "${c.id}" sem cargoId`);
   else if (!idsCargos.has(c.cargoId)) erros.push(`concursos.json: concurso "${c.id}" aponta para cargo inexistente "${c.cargoId}"`);
+  verificadoEmValido('concursos', c);
 }
 
 for (const p of pendencias) {
+  verificadoEmValido('pendencias', p);
   if ('cargoId' in p && !idsCargos.has(p.cargoId)) {
     erros.push(`pendencias.json: pendência "${p.id}" aponta para cargo inexistente "${p.cargoId}"`);
   }

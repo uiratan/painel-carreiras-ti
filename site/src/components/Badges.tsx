@@ -40,6 +40,15 @@ export function SeloRegime({ regime }: { regime: Regime }) {
   return <span className="badge badge-regime">{LABELS_REGIME[regime]}</span>;
 }
 
+export function SeloReconferir({ motivos }: { motivos: string[] }) {
+  if (!motivos.length) return null;
+  return (
+    <span className="badge badge-reconferir" title={motivos.join('\n')}>
+      A reconferir
+    </span>
+  );
+}
+
 export function SeloSituacao({ situacao }: { situacao: SituacaoConcurso }) {
   const isAtivo = SITUACOES_ATIVAS.includes(situacao);
   return (

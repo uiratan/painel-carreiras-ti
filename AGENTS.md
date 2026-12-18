@@ -35,4 +35,23 @@ Ler os arquivos relevantes antes de responder e partir deles, reconferindo valor
 
 ## Manutenção
 
-Ao descobrir valor, regra de carreira, pendência resolvida ou mudança de situação, atualizar na mesma resposta os JSONs correspondentes em `data/` (e `atualizadoEm` em `data/perfil.json`). Mudança de situação vai só em `data/concursos.json`. Depois de alterar `data/` ou `site/`, rodar `npm run build` em `site/`; ele já roda `npm run validar` (ids, `cargoId` e campos removidos de `cargos.json`) antes do tsc e do vite.
+Ao descobrir valor, regra de carreira, pendência resolvida ou mudança de situação, atualizar na mesma resposta os JSONs correspondentes em `data/` (e `atualizadoEm` em `data/perfil.json`). Mudança de situação vai só em `data/concursos.json`. Depois de alterar `data/` ou `site/`, rodar `npm run build` em `site/`; ele já roda `npm run validar` (ids, `cargoId`, `verificadoEm` e campos removidos de `cargos.json`) antes do tsc e do vite.
+
+Todo concurso e toda pendência têm `verificadoEm` (AAAA-MM-DD): a data da última conferência em fonte, mesmo que nada tenha mudado. Nos cargos, o equivalente é `fonte.dataLeitura`. As regras de vencimento ficam em `site/src/lib/frescor.ts` e o painel marca os vencidos com "A reconferir".
+
+## Rotina de atualização
+
+Executada todo dia por uma automação agendada, que abre um PR para revisão (nunca faz merge). Também vale quando a atualização for pedida no chat.
+
+1. Em `site/`, rodar `npm ci` (se faltar `node_modules`) e `npm run frescor`. A lista de vencidos é o ponto de partida.
+2. **Todo dia:**
+   - Conferir os concursos abertos e em andamento e os vencidos da lista: inscrições, retificações, prova, resultado, homologação e nomeações. Seguir o método acima (salário do cargo no edital, fonte de cada valor).
+   - Procurar concursos novos com cargo ou área de TI nas carreiras em escopo: MCP PCI quando disponível e sempre busca na web (tribunais, TCEs, Senado, Câmara, BC, agências, Sefaz).
+   - Atualizar `situacao`, datas e `verificadoEm` em `data/concursos.json`. Concurso novo exige um cargo existente em `data/cargos.json`; se o cargo não existir, criá-lo com tabela e fonte conforme o método.
+3. **Às segundas, além do diário:**
+   - Pendências vencidas de `data/pendencias.json`: resolver (atualizar o dado e remover a pendência) ou atualizar `verificadoEm`.
+   - Leis e tabelas: reajustes, leis novas da carreira e fontes de cargos vencidas (atualizar valores e `fonte.dataLeitura`).
+   - Autorizados e previstos: portarias de autorização, PLOA e anúncios oficiais.
+4. **Quando sair** um novo Anexo IV (CSJT) ou um novo iGovTIC-JUD, rodar o importador correspondente em `scripts/`.
+5. Atualizar `atualizadoEm` em `data/perfil.json` e rodar `npm run build` em `site/`. Não abrir PR com build quebrado.
+6. Descrição do PR: o que mudou (concurso, cargo ou pendência), com a fonte e o grau (lei, edital, notícia, cálculo) de cada valor; o que foi conferido sem mudança; o que continua vencido e por quê. Sem nenhuma mudança além de `verificadoEm`, o PR ainda é aberto com o título "Conferência diária sem mudanças".

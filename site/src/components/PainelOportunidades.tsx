@@ -1,7 +1,8 @@
 import { useMemo } from 'react';
 import type { Concurso, ResultadoCalculo } from '../lib/types';
 import { dataReferenciaConcurso, formatBRL, formatData, hojeISO, SITUACOES_ATIVAS } from '../lib/calculo';
-import { SeloSituacao, SeloTipoTI } from './Badges';
+import { motivosConcurso } from '../lib/frescor';
+import { SeloReconferir, SeloSituacao, SeloTipoTI } from './Badges';
 
 interface Props {
   concursos: Concurso[];
@@ -75,7 +76,8 @@ export function PainelOportunidades({ concursos, resultadosPorCargo, criterioMin
             <h2 className="card-title">Oportunidades ({linhas.length})</h2>
             <p className="card-subtitle">
               Concursos abertos, em andamento, autorizados e previstos, da data mais próxima (fim da inscrição ou prova) para a
-              mais distante; sem data ficam no fim. Clique para abrir o detalhe do cargo.
+              mais distante; sem data ficam no fim. "A reconferir" marca prazo vencido ou conferência antiga (passe o mouse
+              para ver o motivo). Clique para abrir o detalhe do cargo.
             </p>
           </div>
         </div>
@@ -125,7 +127,11 @@ export function PainelOportunidades({ concursos, resultadosPorCargo, criterioMin
                       </div>
                     </td>
                     <td>
-                      <SeloSituacao situacao={conc.situacao} />
+                      <div className="meta-badges">
+                        <SeloSituacao situacao={conc.situacao} />
+                        <SeloReconferir motivos={motivosConcurso(conc, hoje)} />
+                      </div>
+                      <span className="cargo-desc">Conferido em {formatData(conc.verificadoEm)}</span>
                     </td>
                     <td className="data-cell">
                       <div className={ref?.futura && ref.data === conc.inscricaoFim ? 'data-destaque' : undefined}>

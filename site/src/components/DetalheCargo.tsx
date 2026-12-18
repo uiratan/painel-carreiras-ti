@@ -1,7 +1,8 @@
 import { useEffect, useRef } from 'react';
 import type { Concurso, Pendencia, ResultadoCalculo } from '../lib/types';
 import { formatBRL, formatData, LABELS_CARREIRA } from '../lib/calculo';
-import { SeloFonte, SeloPendencia, SeloRegime, SeloSituacao, SeloTipoTI } from './Badges';
+import { motivosCargo, motivosConcurso, motivosPendencia } from '../lib/frescor';
+import { SeloFonte, SeloPendencia, SeloReconferir, SeloRegime, SeloSituacao, SeloTipoTI } from './Badges';
 
 interface Props {
   resultado: ResultadoCalculo;
@@ -236,6 +237,7 @@ export function DetalheCargo({ resultado: r, concursos, pendencias, criterioMini
                     <div className="meta-badges">
                       <SeloSituacao situacao={conc.situacao} />
                       <SeloFonte grau={conc.fonteGrau} />
+                      <SeloReconferir motivos={motivosConcurso(conc)} />
                     </div>
                   </div>
                   <ul className="detail-list">
@@ -269,6 +271,10 @@ export function DetalheCargo({ resultado: r, concursos, pendencias, criterioMini
                         <strong>{formatData(conc.validadeAte)}</strong>
                       </li>
                     )}
+                    <li>
+                      <span>Conferido em</span>
+                      <strong>{formatData(conc.verificadoEm)}</strong>
+                    </li>
                   </ul>
                   {conc.notas && <p className="modal-p muted" style={{ marginTop: 8 }}>{conc.notas}</p>}
                 </div>
@@ -285,9 +291,13 @@ export function DetalheCargo({ resultado: r, concursos, pendencias, criterioMini
                 <article key={p.id} className={`pend-item prio-${p.prioridade}`}>
                   <div className="pend-head">
                     <strong>{p.orgao}</strong>
-                    <SeloPendencia tipo={p.tipo} />
+                    <div className="meta-badges">
+                      <SeloPendencia tipo={p.tipo} />
+                      <SeloReconferir motivos={motivosPendencia(p)} />
+                    </div>
                   </div>
                   <p className="pend-desc">{p.descricao}</p>
+                  <p className="muted">Conferida em {formatData(p.verificadoEm)}</p>
                 </article>
               ))
             )}
@@ -308,7 +318,8 @@ export function DetalheCargo({ resultado: r, concursos, pendencias, criterioMini
                 </p>
               )}
               <p className="modal-p">
-                <SeloFonte grau={c.fonte.grau} /> <strong>Lida em {c.fonte.dataLeitura}:</strong> {c.fonte.descricao}
+                <SeloFonte grau={c.fonte.grau} /> <SeloReconferir motivos={motivosCargo(c)} />{' '}
+                <strong>Lida em {formatData(c.fonte.dataLeitura)}:</strong> {c.fonte.descricao}
                 {c.fonte.url && (
                   <>
                     {' '}

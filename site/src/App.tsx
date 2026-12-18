@@ -11,10 +11,12 @@ import {
   calcularCargo,
   concursosDoCargo,
   formatBRL,
+  formatData,
   LABELS_CARREIRA,
   LABELS_SITUACAO,
   SITUACOES_ATIVAS,
 } from './lib/calculo';
+import { itensVencidos } from './lib/frescor';
 import { CalculadoraPerfil } from './components/CalculadoraPerfil';
 import { GraficoVisaoGeral } from './components/GraficoVisaoGeral';
 import { TabelaCargos, type OrdenacaoCargos } from './components/TabelaCargos';
@@ -145,6 +147,7 @@ export function App() {
 
   const pendAbertas = useMemo(() => pendencias.filter((p) => !p.resolvida), []);
   const qtdOportunidades = useMemo(() => concursos.filter((c) => SITUACOES_ATIVAS.includes(c.situacao)).length, []);
+  const vencidos = useMemo(() => itensVencidos({ cargos, concursos, pendencias }), []);
 
   const resultadoAberto = cargoAberto ? resultadosPorCargo.get(cargoAberto) : undefined;
 
@@ -162,7 +165,18 @@ export function App() {
         <div>
           <h1>Painel de Carreiras TI</h1>
           <p className="header-sub">
-            Fonte única em <code>data/</code> · Atualizado em {perfil.atualizadoEm} · Carreiras policial e administrativa fora do escopo
+            Fonte única em <code>data/</code> · Atualizado em {formatData(perfil.atualizadoEm)} ·{' '}
+            {vencidos.length ? (
+              <span
+                className="header-alerta"
+                title={vencidos.map((v) => `${v.orgao} · ${v.descricao.slice(0, 60)}: ${v.motivos.join('; ')}`).join('\n')}
+              >
+                {vencidos.length} {vencidos.length === 1 ? 'item' : 'itens'} a reconferir
+              </span>
+            ) : (
+              'Nada vencido'
+            )}{' '}
+            · Carreiras policial e administrativa fora do escopo
           </p>
         </div>
         <nav className="tabs" aria-label="Seções do painel">

@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "validar": "node scripts/validar-dados.mjs",
+    "frescor": "node --experimental-strip-types --no-warnings scripts/checar-frescor.mjs",
     "prebuild": "npm run validar",
     "build": "tsc -b && vite build",
     "preview": "vite preview"

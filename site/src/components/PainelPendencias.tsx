@@ -1,7 +1,8 @@
 import { useMemo, useState } from 'react';
 import type { Cargo, CarreiraId, Pendencia } from '../lib/types';
-import { LABELS_CARREIRA } from '../lib/calculo';
-import { SeloPendencia } from './Badges';
+import { formatData, LABELS_CARREIRA } from '../lib/calculo';
+import { motivosPendencia } from '../lib/frescor';
+import { SeloPendencia, SeloReconferir } from './Badges';
 
 interface Props {
   pendencias: Pendencia[];
@@ -20,6 +21,7 @@ interface Grupo {
 export function PainelPendencias({ pendencias, cargos, onAbrirCargo }: Props) {
   const [carreiraFiltro, setCarreiraFiltro] = useState<string>('todas');
   const [tipoFiltro, setTipoFiltro] = useState<string>('todos');
+  const [soVencidas, setSoVencidas] = useState(false);
 
   const cargosPorId = useMemo(() => new Map(cargos.map((c) => [c.id, c])), [cargos]);
 
@@ -27,6 +29,7 @@ export function PainelPendencias({ pendencias, cargos, onAbrirCargo }: Props) {
     if (p.resolvida) return false;
     if (carreiraFiltro !== 'todas' && p.carreira !== carreiraFiltro) return false;
     if (tipoFiltro !== 'todos' && p.tipo !== tipoFiltro) return false;
+    if (soVencidas && motivosPendencia(p).length === 0) return false;
     return true;
   });
 
@@ -77,6 +80,10 @@ export function PainelPendencias({ pendencias, cargos, onAbrirCargo }: Props) {
             <option value="variavel">Parcela variável</option>
             <option value="nao_lido">Não lido</option>
           </select>
+          <label className={`toggle-chip ${soVencidas ? 'checked' : ''}`}>
+            <input type="checkbox" checked={soVencidas} onChange={(e) => setSoVencidas(e.target.checked)} />
+            Só vencidas
+          </label>
         </div>
       </div>
 
@@ -104,9 +111,13 @@ export function PainelPendencias({ pendencias, cargos, onAbrirCargo }: Props) {
                   <article key={p.id} className={`pend-item prio-${p.prioridade}`}>
                     <div className="pend-head">
                       <strong>{p.orgao}</strong>
-                      <SeloPendencia tipo={p.tipo} />
+                      <div className="meta-badges">
+                        <SeloPendencia tipo={p.tipo} />
+                        <SeloReconferir motivos={motivosPendencia(p)} />
+                      </div>
                     </div>
                     <p className="pend-desc">{p.descricao}</p>
+                    <p className="muted">Conferida em {formatData(p.verificadoEm)}</p>
                   </article>
                 ))}
               </div>

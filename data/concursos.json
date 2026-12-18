@@ -12,7 +12,8 @@
     "dataProva": null,
     "validadeAte": "2027-06",
     "notas": "Concurso de 2022 válido até 06/2027. Novo concurso previsto para 2027.",
-    "fonteGrau": "noticia"
+    "fonteGrau": "noticia",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-camara-2026",
@@ -27,7 +28,8 @@
     "dataProva": "2027-01-17",
     "validadeAte": null,
     "notas": "Edital 1/2026 não inclui TI (66 vagas + 118 CR em outras 11 áreas). Último concurso com Informática Legislativa foi em 2007 (FCC, 20 vagas + 1 PcD).",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tcu-2025",
@@ -42,7 +44,8 @@
     "dataProva": null,
     "validadeAte": "2027-07-28",
     "notas": "Homologado em 28/07/2026, válido até 28/07/2027. Outro concurso de auditor consta do PLOA 2027, área de TI não confirmada.",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-cgu-2026",
@@ -57,7 +60,8 @@
     "dataProva": "2026-12-13",
     "validadeAte": null,
     "notas": "Especialidades Ciência de Dados, Infraestrutura de TI e Desenvolvimento de Sistemas (qualquer graduação). Prova em 13/12/2026; resultado final previsto para 15/04/2027.",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-pju-trt4-trt8-trf3",
@@ -72,7 +76,8 @@
     "dataProva": "2027-01-17",
     "validadeAte": null,
     "notas": "Analista TI só em cadastro de reserva nos TRTs. Prova do TRT-8 em 17/01/2027 (Edital 04/2026 de convocação) e do TRT-4 em 31/01/2027 (Edital 01/2026, DOU 22/10/2026). TRT-23 publicou edital próprio (conc-trt23-2026). TRT-3 autorizou providências preparatórias (RA 204/2026, ato ainda não conferido no DEJT), TRT-5 instituiu comissão organizadora (Portaria GP 959/2026, idem) e TRT-9 criou grupo de trabalho para o concurso de 2027 (Ato 128/2026, DEJT 30/11/2026). Ranking dos 24 TRTs na aba TRTs do painel (data/trts.json).",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-trt23-2026",
@@ -87,7 +92,8 @@
     "dataProva": "2027-05-16",
     "validadeAte": null,
     "notas": "Código 07, Analista Judiciário – Apoio Especializado – Tecnologia da Informação, só cadastro de reserva; remuneração inicial R$ 16.040,88. Edital de abertura publicado no DOU em 16/12/2026; inscrições de 11/01 a 12/02/2027 (ainda não iniciadas em 18/12/2026), prova em Cuiabá e resultado final previsto para 24/11/2027. Fonte: https://www.concursosfcc.com.br/concursos/trt23126/index.html",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-mpu-2025",
@@ -102,7 +108,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Especialidades Desenvolvimento de Sistemas, Suporte e Infraestrutura e Perito em TIC.",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-bc-2026",
@@ -117,7 +124,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "100 vagas de Auditor (+ 50 Técnico e 20 Procurador). Em 17/12/2026 edital ainda não publicado; área de TI a confirmar no edital.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-susep-2025",
@@ -132,7 +140,8 @@
     "dataProva": null,
     "validadeAte": "2027-10-01",
     "notas": "30 vagas de TI e Ciência de Dados. Portaria 8.623 (10/12/2026) nomeou mais 40; Decreto 13.208 (15/12/2026) autorizou mais 35.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-bndes-2024",
@@ -147,7 +156,8 @@
     "dataProva": null,
     "validadeAte": "2027-01-30",
     "notas": "Válido até 30/01/2027, prorrogável uma vez por 2 anos. O BNDES confirmou não ter feito novo concurso em 2025/2026; novo edital em estudo é de nível médio.",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-dataprev-2026",
@@ -162,7 +172,8 @@
     "dataProva": "2026-10-11",
     "validadeAte": null,
     "notas": "212 vagas em 6 perfis de TI. Prova em 11/10/2026; resultado previsto em 14/01/2027.",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-banestes-2026",
@@ -177,7 +188,8 @@
     "dataProva": "2027-02-21",
     "validadeAte": null,
     "notas": "Cadastro de 475 vagas de TI (440 Desenvolvimento de Sistemas, 20 Segurança da Informação, 15 Suporte e Infraestrutura), 30h, lotação em Vitória. Inscrições de 12/11 a 11/12/2026, prova em 21/02/2027. O Edital 01/2026 é o de nível médio.",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-anpd-2026",
@@ -192,7 +204,8 @@
     "dataProva": "2027-04-18",
     "validadeAte": null,
     "notas": "Contrato com Cebraspe assinado em 01/12/2026 (50 vagas imediatas + 150 CR para Especialista em Regulação de Proteção de Dados, provas nas 27 capitais, curso de formação 120h em Brasília). Até 17/12/2026 edital ainda não publicado (previsto para dez/2026; prazo-limite 24/12/2026).",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tcerj-2027",
@@ -207,7 +220,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Regulamento de 03/2025 tinha 2 vagas TI Controle Externo + 5 Organizacional. Contrato IBFC rescindido em 09/2025. Dotação no orçamento 2027 aprovada pelo CSA em 29/07/2026; vagas a rever.",
-    "fonteGrau": "noticia"
+    "fonteGrau": "noticia",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tcesc-2026",
@@ -222,7 +236,8 @@
     "dataProva": "2026-05-24",
     "validadeAte": null,
     "notas": "5 vagas + CR. Objetiva 24/05/2026, discursiva 09/08/2026, resultado final previsto 02/02/2027.",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tcesp-2026",
@@ -237,7 +252,8 @@
     "dataProva": "2026-10-11",
     "validadeAte": null,
     "notas": "Prova em 11/10/2026.",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tcema-2026",
@@ -252,7 +268,8 @@
     "dataProva": "2026-11-29",
     "validadeAte": null,
     "notas": "Prova em 29/11/2026.",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tcees-temp-2026",
@@ -267,7 +284,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Inscrições 16/11 a 18/12/2026, sem prova, resultado jan/2027. 15 vagas C# + 1 infraestrutura + cadastro de reserva em IA. Não é o cargo efetivo.",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tcepe-2025",
@@ -282,7 +300,8 @@
     "dataProva": "2026-08-30",
     "validadeAte": null,
     "notas": "Reaplicação em 30/08/2026. Auditor TI: resultado final em 08/12/2026, só CR, homologação pendente. Analista TI em conc-tcepe-analista-2025.",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-sefazsp-2025",
@@ -297,7 +316,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "50 vagas na área TIC, qualquer graduação, mínimo de 5 anos na Subsecretaria de Gestão Corporativa.",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-sefazsc-2026",
@@ -312,7 +332,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "12 vagas na área Ciências da Computação, diploma da área.",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-sefazrj-2025",
@@ -327,7 +348,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Cargo único, 45 vagas de provimento cumprem estágio na Subsecretaria de Tecnologia; prova com nota mínima em TI.",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-sefazce-2026",
@@ -342,7 +364,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Área Tecnologia da Informação, qualquer graduação.",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-sefazmt-2026",
@@ -357,7 +380,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "30 vagas, 40h, qualquer graduação. Concurso suspenso em 2026.",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tjrj-2025",
@@ -372,7 +396,8 @@
     "dataProva": "2026-02-01",
     "validadeAte": "2028-06-12",
     "notas": "CR para 11 especialidades de TI. Homologado em 12/06/2026 (Aviso TJ 198/2026), convocações ativas em dez/2026.",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tjsp-ti-2025",
@@ -387,7 +412,8 @@
     "dataProva": "2025-05-11",
     "validadeAte": null,
     "notas": "50 vagas na Capital para Analista de Sistemas Judiciário.",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tjrs-ti-2023",
@@ -402,7 +428,8 @@
     "dataProva": "2023-08-20",
     "validadeAte": "2028-04-04",
     "notas": "13 vagas Sistemas + 9 Suporte. Homologado em 05/04/2024, válido até 04/04/2028.",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-rfb-2026",
@@ -417,7 +444,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Portaria MGI 5.505/2026: 30 vagas de Auditor-Fiscal (as 116 de Analista-Tributário estão em conc-rfb-at-2026). Contrato com a FGV formalizado em 07/12/2026; conteúdos provisórios divulgados em 27/11/2026. Edital até 03/01/2027.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-rfb-at-2026",
@@ -432,7 +460,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Portaria MGI 5.505/2026: 116 vagas de Analista-Tributário (as 30 de Auditor-Fiscal estão em conc-rfb-2026). Contrato com a FGV formalizado em 07/12/2026; conteúdos provisórios divulgados em 27/11/2026. Edital até 03/01/2027.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-sefaz-rn-2025",
@@ -447,7 +476,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "50 vagas de Auditor Fiscal de Receitas Estaduais (qualquer graduação, 40h, vencimento básico 13.283,64 + 68,46 UPVs após curso de formação).",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-iss-sp-2023",
@@ -462,7 +492,8 @@
     "dataProva": null,
     "validadeAte": "2028-03-20",
     "notas": "60 vagas (50 Gestão Tributária + 10 Especialização TI). 4 nomeados em TI até 07/12/2026; válido até 20/03/2028.",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-iss-rj-2023",
@@ -477,7 +508,8 @@
     "dataProva": null,
     "validadeAte": "2027-11-29",
     "notas": "50 vagas Fiscal de Rendas (qualquer graduação). Homologado em 29/11/2023 e prorrogado até 29/11/2027.",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-sefaz-pi-2025",
@@ -492,7 +524,8 @@
     "dataProva": "2025-07-20",
     "validadeAte": null,
     "notas": "20 vagas Auditor Fiscal (17 Área Geral + 3 Especialidade Tecnologia da Informação, qualquer graduação). Inicial no edital: R$ 27.625,52 (+ revisão 2026 Lei 8.941/2026).",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-mpsp-atc-2025",
@@ -507,7 +540,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "13 vagas de Analista Técnico-Científico + CR, incluindo Engenheiro da Computação (ATC-1.17). Inicial R$ 18.705,85 + alimentação R$ 1.450 + saúde até R$ 2.805,87.",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tjce-2026",
@@ -522,7 +556,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "4 vagas de TI (2 Infraestrutura + 2 Sistemas) + CR, inicial R$ 8.829,24.",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-alego-2025",
@@ -537,7 +572,8 @@
     "dataProva": "2026-02-08",
     "validadeAte": null,
     "notas": "101 vagas gerais incluindo Analista Legislativo em Sistemas, Infraestrutura e Gerenciamento de Projetos de TI (6h/dia, inicial R$ 10.150,33 + 30% mestrado).",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-alerj-2025",
@@ -552,7 +588,8 @@
     "dataProva": "2026-02-08",
     "validadeAte": null,
     "notas": "101 vagas (78 Especialista Legislativo IV nível superior com inicial R$ 12.591,66).",
-    "fonteGrau": "noticia"
+    "fonteGrau": "noticia",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-iss-poa-2024",
@@ -567,7 +604,8 @@
     "dataProva": "2025-01-26",
     "validadeAte": null,
     "notas": "7 vagas + CR, qualquer graduação. Inicial 30h R$ 7.354,31 (+50% RTI / +100% RDE + GAT + R$ 727,25 alimentação).",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tcepe-analista-2025",
@@ -582,7 +620,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Analista de Controle Externo – TI homologado em 01/09/2026 (mesmo edital do Auditor TI, conc-tcepe-2025).",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tcepr",
@@ -597,7 +636,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Situação herdada do cargo; edital, banca, datas e validade ainda não registrados no levantamento.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tcmrj",
@@ -612,7 +652,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Situação herdada do cargo; edital, banca, datas e validade ainda não registrados no levantamento.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tcdf-2024",
@@ -627,7 +668,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "3 vagas de TI + CR, validade prorrogada. O edital de 2026 (prova em 22/11/2026) é só para Analista Administrativo.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tcepi",
@@ -642,7 +684,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Situação herdada do cargo; edital, banca, datas e validade ainda não registrados no levantamento.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tcers-2025",
@@ -657,7 +700,8 @@
     "dataProva": null,
     "validadeAte": "2028-06-16",
     "notas": "5 vagas de TI. Homologado em 16/06/2026, validade de 2 anos (data final por cálculo).",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tcerr",
@@ -672,7 +716,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Situação herdada do cargo; edital, banca, datas e validade ainda não registrados no levantamento.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tcmsp",
@@ -687,7 +732,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Situação herdada do cargo; edital, banca, datas e validade ainda não registrados no levantamento.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tcern-2026",
@@ -702,7 +748,8 @@
     "dataProva": "2026-04-11",
     "validadeAte": null,
     "notas": "Prova em 11/04/2026, homologado em 11/08/2026, nomeações em 09/2026.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tcems",
@@ -717,7 +764,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Situação herdada do cargo; edital, banca, datas e validade ainda não registrados no levantamento.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tcemg-2025",
@@ -732,7 +780,8 @@
     "dataProva": "2026-01-25",
     "validadeAte": null,
     "notas": "10 vagas. Prova em 25/01/2026, homologado em 05/2026.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tcero",
@@ -747,7 +796,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Situação herdada do cargo; edital, banca, datas e validade ainda não registrados no levantamento.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tceam",
@@ -762,7 +812,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Situação herdada do cargo; edital, banca, datas e validade ainda não registrados no levantamento.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tceto-2022",
@@ -777,7 +828,8 @@
     "dataProva": null,
     "validadeAte": "2027-02-10",
     "notas": "Concurso FGV 2022 válido até 10/02/2027.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tcepa-2024",
@@ -792,7 +844,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Validade prorrogada.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tceap",
@@ -807,7 +860,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Situação herdada do cargo; edital, banca, datas e validade ainda não registrados no levantamento.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tceac",
@@ -822,7 +876,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Situação herdada do cargo; edital, banca, datas e validade ainda não registrados no levantamento.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tcese",
@@ -837,7 +892,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Situação herdada do cargo; edital, banca, datas e validade ainda não registrados no levantamento.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tcepb-2027",
@@ -852,7 +908,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Previsto para 2027. O TCE-PB não tem cargo efetivo de TI.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-cvm-2024",
@@ -867,7 +924,8 @@
     "dataProva": null,
     "validadeAte": "2028-11",
     "notas": "10 vagas de TI. Portal oficial da CVM (gov.br/cvm) confirma a prorrogação da validade até novembro de 2028.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-stn-pedido-2026",
@@ -882,7 +940,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Edital 1/2024 (FGV, 13 vagas TI) venceu em 27/09/2026. Pedido de 120 vagas enviado ao MGI em maio/2026, sem autorização.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-finep-2023",
@@ -897,7 +956,8 @@
     "dataProva": null,
     "validadeAte": "2028-05-21",
     "notas": "Concurso 2023 prorrogado até 21/05/2028 (Edital 11/2026, DOU 15/05/2026).",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-serpro-2023",
@@ -912,7 +972,8 @@
     "dataProva": null,
     "validadeAte": "2027-11-16",
     "notas": "Concurso 2023 prorrogado até 16/11/2027 (Edital 13).",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-banrisul-2025",
@@ -927,7 +988,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "100 vagas de TI, 30h CLT; graduação em TI ou qualquer área + pós-graduação de 360h em TI.",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-basa-2024",
@@ -942,7 +1004,8 @@
     "dataProva": null,
     "validadeAte": "2027-01-06",
     "notas": "20 vagas + 100 CR de TI, lotação em Belém. Válido até 06/01/2027.",
-    "fonteGrau": "edital"
+    "fonteGrau": "edital",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-agencias-adm-2026",
@@ -957,7 +1020,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Pedidos de 2026 de Anatel (60 vagas) e Anac (107 vagas) aguardam autorização do MGI.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-sefazal",
@@ -972,7 +1036,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Situação herdada do cargo; edital, banca, datas e validade ainda não registrados no levantamento.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-sefazpe",
@@ -987,7 +1052,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Situação herdada do cargo; edital, banca, datas e validade ainda não registrados no levantamento.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-sefazpr",
@@ -1002,7 +1068,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Situação herdada do cargo; edital, banca, datas e validade ainda não registrados no levantamento.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-sefazba",
@@ -1017,7 +1084,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Situação herdada do cargo; edital, banca, datas e validade ainda não registrados no levantamento.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-tjgo",
@@ -1032,7 +1100,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Situação herdada do cargo; edital, banca, datas e validade ainda não registrados no levantamento.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-iss-bh",
@@ -1047,7 +1116,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Situação herdada do cargo; edital, banca, datas e validade ainda não registrados no levantamento.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-iss-aracaju",
@@ -1062,7 +1132,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Situação herdada do cargo; edital, banca, datas e validade ainda não registrados no levantamento.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-iss-fortaleza",
@@ -1077,7 +1148,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Situação herdada do cargo; edital, banca, datas e validade ainda não registrados no levantamento.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-alep",
@@ -1092,7 +1164,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Situação herdada do cargo; edital, banca, datas e validade ainda não registrados no levantamento.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-arsp-es",
@@ -1107,7 +1180,8 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Situação herdada do cargo; edital, banca, datas e validade ainda não registrados no levantamento.",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   },
   {
     "id": "conc-iss-cuiaba-2024",
@@ -1122,6 +1196,7 @@
     "dataProva": null,
     "validadeAte": null,
     "notas": "Edital informava remuneração inicial \"até R$ 21.980,47\" (VB + produtividade + esforço coletivo, sem a verba indenizatória).",
-    "fonteGrau": "lei"
+    "fonteGrau": "lei",
+    "verificadoEm": "2026-12-18"
   }
 ]

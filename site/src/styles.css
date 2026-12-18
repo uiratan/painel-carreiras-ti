@@ -344,6 +344,18 @@ body {
   border: 1px solid #c7d2fe;
 }
 
+.badge-reconferir {
+  background: var(--amber-soft);
+  color: var(--amber);
+  border: 1px dashed var(--amber);
+  cursor: help;
+}
+
+.header-alerta {
+  color: var(--amber);
+  font-weight: 600;
+}
+
 .badge-passa {
   background: var(--success-soft);
   color: var(--success);

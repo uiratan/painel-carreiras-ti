@@ -29,7 +29,18 @@ AGENTS.md  método de pesquisa (o perfil fica em data/perfil.json)
 
 A situação do concurso fica só em `concursos.json`. O cargo não guarda situação nem pendências: o painel deriva a situação do concurso mais relevante do cargo (aberto > em andamento > autorizado > previsto > suspenso > homologado; sem concurso, "sem previsão") e junta as pendências pelo `cargoId`.
 
-`npm run validar` (em `site/`) confere ids duplicados, `cargoId` obrigatório e existente em `concursos.json`, `cargoId` existente em `pendencias.json` e a ausência de `situacaoConcurso`/`pendencias` em `cargos.json`. O `npm run build` roda essa validação antes.
+`npm run validar` (em `site/`) confere ids duplicados, `cargoId` obrigatório e existente em `concursos.json`, `cargoId` existente em `pendencias.json`, `verificadoEm` válido em concursos e pendências e a ausência de `situacaoConcurso`/`pendencias` em `cargos.json`. O `npm run build` roda essa validação antes.
+
+### Atualização
+
+Cada concurso e cada pendência guardam `verificadoEm`, a data da última conferência; nos cargos vale `fonte.dataLeitura`. `npm run frescor` (em `site/`; `-- --json` para saída estruturada) lista o que está vencido, pelas regras de `site/src/lib/frescor.ts`:
+
+- concurso "aberto" com inscrição encerrada ou prova já realizada;
+- validade do concurso terminada;
+- conferência mais antiga que 3 dias (aberto), 7 (em andamento) ou 30 (autorizado, previsto, suspenso e pendências);
+- fonte do cargo lida há mais de 180 dias.
+
+O painel mostra no cabeçalho quantos itens estão vencidos e marca cada um com "A reconferir" (o motivo aparece ao passar o mouse). Uma automação agendada do Grok Build roda todo dia a rotina descrita em `AGENTS.md` e abre um PR com as mudanças e as fontes. O workflow `.github/workflows/pages.yml` valida o PR e publica depois do merge.
 
 Campos principais de cada cargo:
 
@@ -42,7 +53,7 @@ Campos principais de cada cargo:
 
 ## Painel
 
-Publicado em **https://uiratan.github.io/painel-carreiras-ti/**. O workflow `.github/workflows/pages.yml` faz o build e publica a cada push na `master`.
+Publicado em **https://uiratan.github.io/painel-carreiras-ti/**. O workflow `.github/workflows/pages.yml` faz o build e publica a cada push na `master`; em pull requests, só roda o build (validação, tipos e vite).
 
 Para rodar localmente:
 
@@ -51,6 +62,7 @@ cd site
 npm install
 npm run dev      # http://localhost:5173
 npm run validar  # integridade referencial de data/
+npm run frescor  # itens vencidos (prazos e conferências antigas)
 npm run build    # validação + checagem de tipos + build de produção em site/dist
 ```
 
