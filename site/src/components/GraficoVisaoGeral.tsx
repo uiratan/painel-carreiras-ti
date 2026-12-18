@@ -98,9 +98,12 @@ export function GraficoVisaoGeral({ resultados, criterioMinimo }: Props) {
   const [mostrarTodos, setMostrarTodos] = useState(false);
   const [modoCarreira, setModoCarreira] = useState<'inicial' | 'carreira'>('inicial');
 
-  const validos = resultados.filter((r) =>
-    modoCarreira === 'carreira' ? r.cargo.ingresso !== null && r.cargo.topo !== null : r.cargo.ingresso !== null
-  );
+  const validos =
+    modoCarreira === 'carreira'
+      ? resultados
+          .filter((r) => r.cargo.ingresso !== null && r.cargo.topo !== null)
+          .sort((a, b) => Math.max(b.cargo.topo!, b.ingresso) - Math.max(a.cargo.topo!, a.ingresso))
+      : resultados.filter((r) => r.cargo.ingresso !== null);
   const exibidos = mostrarTodos ? validos : validos.slice(0, 22);
 
   const data: ChartDatum[] = exibidos.map((r) => {
