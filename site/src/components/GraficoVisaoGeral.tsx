@@ -188,7 +188,7 @@ export function GraficoVisaoGeral({ resultados, criterioMinimo }: Props) {
       ) : (
         <div style={{ width: '100%', height }}>
           <ResponsiveContainer width="100%" height="100%">
-            <BarChart data={data} layout="vertical" margin={{ top: 10, right: 32, left: 10, bottom: 10 }}>
+            <BarChart data={data} layout="vertical" margin={{ top: 24, right: 32, left: 10, bottom: 10 }}>
               <CartesianGrid strokeDasharray="3 3" stroke="#e5e7eb" horizontal={false} />
               <XAxis
                 type="number"

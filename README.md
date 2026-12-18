@@ -4,6 +4,8 @@ Levantamento de concursos públicos com cargo ou área de Tecnologia da Informa�
 
 Cada cargo traz salário inicial, final de carreira, regras de evolução, adicionais de titulação, auxílios e a fonte de cada valor, lida na lei ou tabela oficial vigente sempre que existe.
 
+![Visão geral: indicadores, calculadora do perfil e filtros](docs/img/visao-geral.png)
+
 ## Estrutura
 
 ```
@@ -47,6 +49,28 @@ O painel importa os JSONs pelo alias `@data` (definido em `vite.config.ts` e `ts
 - gráfico comparativo em dois modos: ingresso + perfil + auxílios, e salário inicial → final de carreira;
 - tabela de cargos com o detalhamento de parcelas, evolução na carreira, auxílios e fonte;
 - abas de carreiras/concursos e de pendências.
+
+### Gráfico comparativo
+
+Total mensal bruto no ingresso, separando salário fixo, adicional do perfil e auxílios, com a linha de corte:
+
+![Gráfico de ingresso + perfil + auxílios](docs/img/grafico-ingresso.png)
+
+Salário inicial e final de carreira de cada cargo:
+
+![Gráfico de salário inicial até o final de carreira](docs/img/grafico-carreira.png)
+
+### Detalhe do cargo
+
+Ao clicar numa linha da tabela, o painel abre a lei e a estrutura da carreira, a evolução até o topo, os componentes da remuneração, os auxílios e as pendências do cargo:
+
+![Detalhe de um cargo na tabela](docs/img/detalhe-cargo.png)
+
+### Carreiras e pendências
+
+![Aba de carreiras e concursos](docs/img/carreiras.png)
+
+![Aba de pendências](docs/img/pendencias.png)
 
 ## Método
 
