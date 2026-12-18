@@ -4,21 +4,24 @@ import carreirasRaw from '@data/carreiras.json';
 import cargosRaw from '@data/cargos.json';
 import concursosRaw from '@data/concursos.json';
 import pendenciasRaw from '@data/pendencias.json';
-import type { Cargo, Carreira, CarreiraId, Concurso, Pendencia, Perfil } from './lib/types';
+import trtsRaw from '@data/trts.json';
+import type { Cargo, Carreira, CarreiraId, Concurso, DadosTRTs, Pendencia, Perfil } from './lib/types';
 import { calcularCargo, formatBRL, LABELS_CARREIRA, LABELS_SITUACAO, LABELS_TIPO_TI } from './lib/calculo';
 import { CalculadoraPerfil } from './components/CalculadoraPerfil';
 import { GraficoVisaoGeral } from './components/GraficoVisaoGeral';
 import { TabelaCargos } from './components/TabelaCargos';
 import { PainelPendencias } from './components/PainelPendencias';
 import { PainelCarreiras } from './components/PainelCarreiras';
+import { PainelTRTs } from './components/PainelTRTs';
 
 const perfilPadrao = perfilPadraoRaw as Perfil;
+const trts = trtsRaw as unknown as DadosTRTs;
 const carreiras = carreirasRaw as Carreira[];
 const cargos = cargosRaw as Cargo[];
 const concursos = concursosRaw as Concurso[];
 const pendencias = pendenciasRaw as Pendencia[];
 
-type Aba = 'visao_geral' | 'pendencias' | 'carreiras';
+type Aba = 'visao_geral' | 'pendencias' | 'carreiras' | 'trts';
 type Ordenacao = 'total' | 'perfil' | 'ingresso' | 'topo' | 'orgao';
 
 export function App() {
@@ -130,6 +133,13 @@ export function App() {
             onClick={() => setAba('carreiras')}
           >
             Carreiras e concursos ({concursos.length})
+          </button>
+          <button
+            type="button"
+            className={`tab-btn ${aba === 'trts' ? 'active' : ''}`}
+            onClick={() => setAba('trts')}
+          >
+            TRTs – Analista TI
           </button>
           <button
             type="button"
@@ -334,6 +344,8 @@ export function App() {
           }}
         />
       )}
+
+      {aba === 'trts' && <PainelTRTs dados={trts} />}
 
       {aba === 'pendencias' && <PainelPendencias pendencias={pendencias} />}
     </div>

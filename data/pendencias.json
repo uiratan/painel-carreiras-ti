@@ -448,5 +448,41 @@
     "tipo": "fonte_primaria",
     "prioridade": "media",
     "resolvida": false
+  },
+  {
+    "id": "pend-tribunais-csjt-provimento-2026",
+    "carreira": "tribunais",
+    "orgao": "CSJT (TRTs)",
+    "descricao": "Distribuição das autorizações de provimento da LOA 2026 entre os TRTs sem ato publicado do CSJT (DEJT, DOU ou portal): valores lidos no documento técnico do CSJT hospedado pela Fenajufe e comunicados por ofício em 2/9/2026. Soma 294 de 300; 6 autorizações sem destino declarado.",
+    "tipo": "fonte_primaria",
+    "prioridade": "media",
+    "resolvida": false
+  },
+  {
+    "id": "pend-tribunais-loa2027-pls-trt",
+    "carreira": "tribunais",
+    "orgao": "Justiça do Trabalho",
+    "descricao": "Acompanhar: sanção da LOA 2027 (Anexo V do PLOA: 310 reposições na Justiça do Trabalho) e a nova distribuição do CSJT; sanção dos PLs 5.987/2026 (TRT-7, 31 Analistas sem especialidade) e 5.989/2026 (TRT-4, sem cargos efetivos), aprovados em 16/12/2026; tramitação do PL 5.627/2026 (TRT-10, 45 Analistas de TI) na CCJ do Senado.",
+    "tipo": "fato_futuro",
+    "prioridade": "alta",
+    "resolvida": false
+  },
+  {
+    "id": "pend-tribunais-trt-atos-concurso",
+    "carreira": "tribunais",
+    "orgao": "TRT-3, TRT-5, TRT-22",
+    "descricao": "Conferir no DEJT a RA 204/2026 do TRT-3 (providências preparatórias de concurso) e a Portaria GP 959/2026 do TRT-5 (comissão organizadora), hoje vistas só em reprodução não oficial; TRT-22 sem ato oficial do concurso previsto para 2027.",
+    "tipo": "fonte_primaria",
+    "prioridade": "media",
+    "resolvida": false
+  },
+  {
+    "id": "pend-tribunais-trt-quadro-ti",
+    "carreira": "tribunais",
+    "orgao": "TRTs",
+    "descricao": "Quadro ocupado, cargos vagos e vacâncias de Analista de TI por especialidade só obtidos no TRT-12 e no TRT-18 (TRT-11 com Anexo V de 03/2024). Portais do TRT-13 e TRT-17 bloquearam acesso automatizado; nomeados de TI sem número oficial no TRT-9, TRT-13, TRT-17 e TRT-23.",
+    "tipo": "fonte_primaria",
+    "prioridade": "media",
+    "resolvida": false
   }
 ]

@@ -3,3 +3,6 @@ dist/
 *.tsbuildinfo
 .DS_Store
 *.log
+scripts/.cache-anexo-iv/
+.venv/
+scripts/.cache-igovtic/

@@ -179,3 +179,141 @@ export interface ResultadoCalculo {
   ressalvaAdicional?: string;
   adicionalExcluidoPorRegra: boolean;
 }
+
+export type SeloTRT = 'edital' | 'ato_oficial' | 'transparencia' | 'csjt_cnj' | 'calculo';
+
+export interface FonteTRT {
+  url: string;
+  selo: SeloTRT;
+  descricao?: string;
+  consultadoEm?: string;
+  pagina?: string;
+}
+
+export interface MetricaTRT<T> {
+  valor: T | null;
+  fonte: FonteTRT | null;
+  data?: string | null;
+  periodo?: string | null;
+  detalhe?: string | null;
+}
+
+export interface UltimoConcursoTRT {
+  ano: number | null;
+  edital: string | null;
+  banca: string | null;
+  especialidade: string | null;
+  vagasTI: number | null;
+  cadastroReserva: boolean | null;
+  homologacao: string | null;
+  validadeAte: string | null;
+  prorrogado: boolean | null;
+  situacao: 'vigente' | 'expirado' | 'em_andamento' | null;
+  fonte: FonteTRT | null;
+}
+
+export interface PontoAnexoIV {
+  ref: string;
+  ocupados: number;
+  naoEstaveis: number;
+  vagos: number;
+  total: number;
+  padrao13: number | null;
+  aposentados: number | null;
+  consistente: boolean;
+}
+
+/** Itens de pessoal de TIC do iGovTIC-JUD 2026; respostas nulas indicam item sem resposta válida. */
+export interface TicIgov2026 {
+  item171: string | null;
+  nota171: number | null;
+  item172: string | null;
+  nota172: number | null;
+  item173: string | null;
+  nota173: number | null;
+  notaPergunta17: number | null;
+  fonte: FonteTRT;
+}
+
+/** Números de TIC declarados no Relatório de Gestão; "TIC" soma Analista e Técnico, salvo em analistaTI. */
+export interface TicRelatorioGestao {
+  dataBase?: string | null;
+  vagosTIC?: number | null;
+  quadroTIC?: number | null;
+  servidoresTIC?: number | null;
+  necessarios?: number | null;
+  deficit?: number | null;
+  /** Déficit informado só em percentual do mínimo necessário. */
+  deficitPct?: number | null;
+  analistaTI?: { ocupados?: number | null; vagos?: number | null } | null;
+  saidas?: number | null;
+  forcaTrabalhoTotal?: number | null;
+  forcaTrabalhoMinima?: number | null;
+}
+
+export interface ProvimentoLOA {
+  ano: number;
+  autorizacoes: number | null;
+  motivo?: string;
+  fonte: FonteTRT | null;
+}
+
+export interface CriacaoCargosTI {
+  pl: string;
+  analistaTI: number;
+  tecnicoTI?: number;
+  situacao: string;
+  fonte: FonteTRT | null;
+}
+
+export interface ProximoConcursoTRT {
+  situacao: SituacaoConcurso;
+  descricao: string;
+  concursoId?: string;
+  fonte: FonteTRT | null;
+}
+
+export interface Tribunal {
+  id: string;
+  numero: number;
+  nome: string;
+  uf: string[];
+  sede: string;
+  ultimoConcurso: UltimoConcursoTRT | null;
+  nomeadosTI: MetricaTRT<number>;
+  vacanciasTI: MetricaTRT<number> & { anos?: Record<string, number> };
+  cargosVagosTI: MetricaTRT<number>;
+  quadroOcupadoTI: MetricaTRT<number>;
+  nomeacoesTIPorAno: MetricaTRT<Record<string, number>>;
+  participacaoTINomeacoes: MetricaTRT<number>;
+  proximoConcurso: ProximoConcursoTRT;
+  provimentoLOA: ProvimentoLOA[];
+  ktlFtsJud: MetricaTRT<number> & { exercicio?: number };
+  cargosVagosTotal: MetricaTRT<number>;
+  criacaoCargosTI: CriacaoCargosTI | null;
+  analistasAnexoIV: { serie: PontoAnexoIV[]; fonte: FonteTRT };
+  ticIgov2026?: TicIgov2026;
+  ticRelatorioGestao?: MetricaTRT<TicRelatorioGestao>;
+  notas: string[];
+  lacunas: string[];
+}
+
+export interface ProvimentoCSJT {
+  ano: number;
+  lei: string;
+  totalJT: number;
+  totalTST: number;
+  totalTRTs: number;
+  criterio: string;
+  excluidosPorPL: string[];
+  observacoes: string;
+  fonte: FonteTRT | null;
+  simulacao: { ano: number; totalTRTs: number | null; nota: string; fonte?: FonteTRT | null };
+}
+
+export interface DadosTRTs {
+  atualizadoEm: string;
+  cargo: string;
+  provimentoCSJT: ProvimentoCSJT;
+  tribunais: Tribunal[];
+}

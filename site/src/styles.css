@@ -585,3 +585,72 @@ table.data-table td {
     font-size: 1.3rem;
   }
 }
+
+/* Painel TRTs */
+.metric-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 5px 0;
+  font-size: 0.85rem;
+  border-bottom: 1px dashed var(--surface-muted);
+}
+
+a.badge {
+  text-decoration: none;
+}
+
+.badge-selo-edital {
+  background: var(--success-soft);
+  color: var(--success);
+  border: 1px solid #bbf7d0;
+}
+
+.badge-selo-ato_oficial {
+  background: var(--primary-soft);
+  color: var(--primary);
+  border: 1px solid #bfdbfe;
+}
+
+.badge-selo-transparencia {
+  background: var(--teal-soft);
+  color: var(--teal);
+  border: 1px solid #99f6e4;
+}
+
+.badge-selo-csjt_cnj {
+  background: #eef2ff;
+  color: #3730a3;
+  border: 1px solid #c7d2fe;
+}
+
+.badge-selo-calculo {
+  background: var(--purple-soft);
+  color: var(--purple);
+  border: 1px solid #ddd6fe;
+}
+
+.badge-conf-alta {
+  background: var(--success-soft);
+  color: var(--success);
+}
+
+.badge-conf-media {
+  background: var(--amber-soft);
+  color: var(--amber);
+}
+
+.badge-conf-baixa {
+  background: var(--surface-muted);
+  color: var(--text-muted);
+}
+
+table.data-table.mini-table {
+  font-size: 0.78rem;
+}
+
+table.data-table.mini-table th,
+table.data-table.mini-table td {
+  padding: 4px 6px;
+}
