@@ -12,9 +12,13 @@ import {
 import type { ResultadoCalculo } from '../lib/types';
 import { formatBRL, LABELS_CARREIRA, LABELS_FONTE, LABELS_REGIME } from '../lib/calculo';
 
+type ModoCarreira = 'inicial' | 'carreira';
+
 interface Props {
   resultados: ResultadoCalculo[];
   criterioMinimo: number;
+  modoCarreira: ModoCarreira;
+  onModoCarreira: (modo: ModoCarreira) => void;
 }
 
 interface ChartDatum {
@@ -94,16 +98,12 @@ function CustomTooltip({ active, payload }: { active?: boolean; payload?: Array<
   );
 }
 
-export function GraficoVisaoGeral({ resultados, criterioMinimo }: Props) {
+export function GraficoVisaoGeral({ resultados, criterioMinimo, modoCarreira, onModoCarreira }: Props) {
   const [mostrarTodos, setMostrarTodos] = useState(false);
-  const [modoCarreira, setModoCarreira] = useState<'inicial' | 'carreira'>('inicial');
 
-  const validos =
-    modoCarreira === 'carreira'
-      ? resultados
-          .filter((r) => r.cargo.ingresso !== null && r.cargo.topo !== null)
-          .sort((a, b) => Math.max(b.cargo.topo!, b.ingresso) - Math.max(a.cargo.topo!, a.ingresso))
-      : resultados.filter((r) => r.cargo.ingresso !== null);
+  const validos = resultados.filter((r) =>
+    modoCarreira === 'carreira' ? r.cargo.ingresso !== null && r.cargo.topo !== null : r.cargo.ingresso !== null
+  );
   const exibidos = mostrarTodos ? validos : validos.slice(0, 22);
 
   const data: ChartDatum[] = exibidos.map((r) => {
@@ -163,14 +163,14 @@ export function GraficoVisaoGeral({ resultados, criterioMinimo }: Props) {
           <button
             type="button"
             className={`btn-secondary ${modoCarreira === 'inicial' ? 'btn-active' : ''}`}
-            onClick={() => setModoCarreira('inicial')}
+            onClick={() => onModoCarreira('inicial')}
           >
             Ingresso + auxílios
           </button>
           <button
             type="button"
             className={`btn-secondary ${modoCarreira === 'carreira' ? 'btn-active' : ''}`}
-            onClick={() => setModoCarreira('carreira')}
+            onClick={() => onModoCarreira('carreira')}
           >
             Inicial → Final
           </button>

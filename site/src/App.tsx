@@ -307,7 +307,12 @@ export function App() {
             </div>
           </section>
 
-          <GraficoVisaoGeral resultados={filtrados} criterioMinimo={perfil.criterioMinimo} />
+          <GraficoVisaoGeral
+            resultados={filtrados}
+            criterioMinimo={perfil.criterioMinimo}
+            modoCarreira={ordenacao === 'topo' ? 'carreira' : 'inicial'}
+            onModoCarreira={(modo) => setOrdenacao(modo === 'carreira' ? 'topo' : 'total')}
+          />
 
           <TabelaCargos resultados={filtrados} criterioMinimo={perfil.criterioMinimo} />
 
