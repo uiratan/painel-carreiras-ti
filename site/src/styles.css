@@ -654,3 +654,124 @@ table.data-table.mini-table th,
 table.data-table.mini-table td {
   padding: 4px 6px;
 }
+
+/* Painel Editais */
+.edital-selecao {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.edital-selecao input {
+  margin: 0;
+}
+
+.edital-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.edital-card {
+  margin-bottom: 0;
+}
+
+.edital-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.edital-valor {
+  text-align: right;
+  max-width: 65%;
+}
+
+.edital-bloco {
+  margin-top: 12px;
+}
+
+.edital-bloco h4 {
+  margin: 0 0 6px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+table.comparativo-table th[scope='row'] {
+  text-transform: none;
+  font-size: 0.82rem;
+  color: var(--text);
+  white-space: normal;
+  min-width: 180px;
+  border-bottom: 1px solid var(--surface-muted);
+}
+
+table.comparativo-table td {
+  border-bottom: 1px solid var(--surface-muted);
+  min-width: 220px;
+}
+
+table.matriz-table td {
+  border-bottom: 1px solid var(--surface-muted);
+  padding: 6px 10px;
+}
+
+.matriz-col,
+.matriz-cel {
+  text-align: center;
+}
+
+.matriz-cel.tem {
+  background: var(--primary-soft);
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.texto-alerta {
+  color: var(--danger);
+}
+
+.badge-selo-banca {
+  background: var(--teal-soft);
+  color: var(--teal);
+  border: 1px solid #99f6e4;
+}
+
+.badge-selo-noticia {
+  background: var(--amber-soft);
+  color: var(--amber);
+  border: 1px solid #fde68a;
+}
+
+.badge-classe-comum {
+  background: var(--success-soft);
+  color: var(--success);
+}
+
+.badge-classe-parcial {
+  background: var(--amber-soft);
+  color: var(--amber);
+}
+
+.badge-classe-exclusivo {
+  background: var(--purple-soft);
+  color: var(--purple);
+}
+
+.edital-lista {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.84rem;
+}
+
+.badge-afeta-ti {
+  background: var(--danger-soft);
+  color: var(--danger);
+  margin: 0 4px;
+}

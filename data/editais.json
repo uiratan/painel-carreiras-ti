@@ -1,0 +1,814 @@
+{
+  "atualizadoEm": "2026-12-18",
+  "escopo": "Editais de tribunais para cargos de Tecnologia da Informação. Cada registro corresponde a um edital e a um cargo.",
+  "temasGerais": [
+    {
+      "id": "portugues",
+      "nome": "Língua Portuguesa, inclusive Redação Oficial",
+      "grupo": "Português"
+    },
+    {
+      "id": "mat-rl",
+      "nome": "Matemática e Raciocínio Lógico, com noções de estatística",
+      "grupo": "Raciocínio lógico"
+    },
+    {
+      "id": "res-cnj-400",
+      "nome": "Sustentabilidade no Judiciário (Res. CNJ 400/2021)",
+      "grupo": "Legislação"
+    },
+    {
+      "id": "sustentabilidade-csjt",
+      "nome": "Sustentabilidade na Justiça do Trabalho (Res. CSJT 460/2026)",
+      "grupo": "Legislação"
+    },
+    {
+      "id": "etica-tribunal",
+      "nome": "Código de ética ou de conduta do próprio tribunal",
+      "grupo": "Legislação"
+    },
+    {
+      "id": "regimento",
+      "nome": "Regimento Interno do tribunal",
+      "grupo": "Legislação"
+    },
+    {
+      "id": "assedio-cnj",
+      "nome": "Prevenção do assédio e da discriminação no Judiciário (Res. CNJ 351/2020)",
+      "grupo": "Legislação"
+    },
+    {
+      "id": "assedio-csjt",
+      "nome": "Prevenção da violência, do assédio e da discriminação na JT (Res. CSJT 360/2023)",
+      "grupo": "Legislação"
+    },
+    {
+      "id": "assedio-tribunal",
+      "nome": "Política do próprio tribunal contra assédio e discriminação",
+      "grupo": "Legislação"
+    },
+    {
+      "id": "genero-cnj",
+      "nome": "Perspectiva de gênero e participação feminina (Res. CNJ 492/2023)",
+      "grupo": "Legislação"
+    },
+    {
+      "id": "equidade-csjt",
+      "nome": "Equidade de raça, gênero e diversidade na JT (Res. CSJT 368/2023)",
+      "grupo": "Legislação"
+    },
+    {
+      "id": "tpi-onu",
+      "nome": "Tribunal Penal Internacional (Estatuto de Roma) e Carta da ONU",
+      "grupo": "Direitos Humanos"
+    },
+    {
+      "id": "dh-fundamentos",
+      "nome": "Direitos humanos: evolução histórica, fundamentos, fontes e gerações",
+      "grupo": "Direitos Humanos"
+    },
+    {
+      "id": "dh-tratados-cf",
+      "nome": "Tratados de direitos humanos e CF/88; controle de convencionalidade",
+      "grupo": "Direitos Humanos"
+    },
+    {
+      "id": "dh-dudh-pactos",
+      "nome": "DUDH, PIDCP e PIDESC",
+      "grupo": "Direitos Humanos"
+    },
+    {
+      "id": "dh-convencoes",
+      "nome": "Convenções contra a discriminação racial e contra a mulher",
+      "grupo": "Direitos Humanos"
+    },
+    {
+      "id": "dh-outras-convencoes",
+      "nome": "Convenções sobre criança, patrimônio mundial, biodiversidade e povos indígenas",
+      "grupo": "Direitos Humanos"
+    },
+    {
+      "id": "dh-interamericano",
+      "nome": "Sistema interamericano: Convenção Americana, Comissão e Corte IDH",
+      "grupo": "Direitos Humanos"
+    },
+    {
+      "id": "dh-vulneraveis",
+      "nome": "Direitos humanos em espécie e grupos vulneráveis",
+      "grupo": "Direitos Humanos"
+    },
+    {
+      "id": "pcd-convencao",
+      "nome": "Convenção sobre os Direitos das Pessoas com Deficiência",
+      "grupo": "Pessoas com deficiência"
+    },
+    {
+      "id": "pcd-leis",
+      "nome": "Lei Brasileira de Inclusão (Lei 13.146/2015) e acessibilidade (Lei 10.098/2000, Decreto 5.296/2004)",
+      "grupo": "Pessoas com deficiência"
+    },
+    {
+      "id": "pcd-outras",
+      "nome": "Prioridade de atendimento, símbolo de deficiência auditiva e Lei 7.853/1989",
+      "grupo": "Pessoas com deficiência"
+    },
+    {
+      "id": "gestao-pessoas",
+      "nome": "Gestão de pessoas: comportamento organizacional, competências, desempenho, clima",
+      "grupo": "Gestão de pessoas"
+    }
+  ],
+  "temas": [
+    {
+      "id": "bd-relacional",
+      "nome": "Banco de dados relacional: modelo ER, normalização, SQL (DML/DDL/DCL), transações, PL/SQL",
+      "grupo": "Dados"
+    },
+    {
+      "id": "postgres-oracle",
+      "nome": "PostgreSQL e Oracle",
+      "grupo": "Dados"
+    },
+    {
+      "id": "mysql-nosql",
+      "nome": "MySQL 8, NoSQL, tuning e PL/pgSQL",
+      "grupo": "Dados"
+    },
+    {
+      "id": "dados-bi",
+      "nome": "Ciência de dados, Big Data, DataOps/MLOps, BI e ETL",
+      "grupo": "Dados"
+    },
+    {
+      "id": "ia-ml",
+      "nome": "Inteligência artificial: aprendizado de máquina, IA generativa e LLMs",
+      "grupo": "Dados"
+    },
+    {
+      "id": "processo-sw",
+      "nome": "Processo de software: métodos ágeis, engenharia de requisitos e de software",
+      "grupo": "Desenvolvimento"
+    },
+    {
+      "id": "qualidade-processo",
+      "nome": "CMMI 3.0, ISO/IEC 12207, MPS-SW, UML, BPMN, low-code e IA no desenvolvimento",
+      "grupo": "Desenvolvimento"
+    },
+    {
+      "id": "programacao",
+      "nome": "Fundamentos de linguagens de programação e orientação a objetos (Python, Java)",
+      "grupo": "Desenvolvimento"
+    },
+    {
+      "id": "linguagens-legado",
+      "nome": "Visual Basic, Delphi, PHP, C, C# e .NET",
+      "grupo": "Desenvolvimento"
+    },
+    {
+      "id": "web",
+      "nome": "Desenvolvimento web: HTML, CSS, JavaScript, TypeScript e web services",
+      "grupo": "Desenvolvimento"
+    },
+    {
+      "id": "web-frameworks",
+      "nome": "React, Angular, Vue, Bootstrap, JSP/JSF, ASP.NET Core, XML e XML Schema",
+      "grupo": "Desenvolvimento"
+    },
+    {
+      "id": "arquitetura-sistemas",
+      "nome": "Arquiteturas de sistemas: multicamadas, cliente-servidor, objetos distribuídos",
+      "grupo": "Desenvolvimento"
+    },
+    {
+      "id": "devops-basico",
+      "nome": "DevOps: Maven, Git, CI/CD e testes automatizados",
+      "grupo": "Desenvolvimento"
+    },
+    {
+      "id": "devops-ferramentas",
+      "nome": "Jenkins, CircleCI, GitHub, GitLab CI/CD e Selenium",
+      "grupo": "Desenvolvimento"
+    },
+    {
+      "id": "pdpj-arquitetura",
+      "nome": "Arquitetura PDPJ-Br: Java, Spring Boot/Cloud, microsserviços, API Gateway, JPA/Hibernate, Flyway",
+      "grupo": "PDPJ-Br e CNJ"
+    },
+    {
+      "id": "pdpj-auth",
+      "nome": "PDPJ-Br: Keycloak, SSO e OAuth 2.0 (RFC 6749 e RFC 9700)",
+      "grupo": "PDPJ-Br e CNJ"
+    },
+    {
+      "id": "pdpj-mensageria",
+      "nome": "PDPJ-Br: RabbitMQ, webhooks e eventos negociais",
+      "grupo": "PDPJ-Br e CNJ"
+    },
+    {
+      "id": "containers",
+      "nome": "Docker, Kubernetes e Rancher",
+      "grupo": "Infraestrutura"
+    },
+    {
+      "id": "cnj-pdpj-nucleo",
+      "nome": "Normativos PDPJ-Br: Res. CNJ 522/2023 e 396/2021; Portarias CNJ 252/2020, 253/2020, 131/2021 e 162/2021",
+      "grupo": "PDPJ-Br e CNJ"
+    },
+    {
+      "id": "cnj-moreq",
+      "nome": "MoReq-Jus 2ª ed., Res. CNJ 574/2024 e 443/2022",
+      "grupo": "PDPJ-Br e CNJ"
+    },
+    {
+      "id": "cnj-335",
+      "nome": "Res. CNJ 335/2020 (institui a PDPJ-Br)",
+      "grupo": "PDPJ-Br e CNJ"
+    },
+    {
+      "id": "cnj-pje",
+      "nome": "PJe (Res. CNJ 185/2013), MNI e acessibilidade digital (eMAG, WCAG)",
+      "grupo": "PDPJ-Br e CNJ"
+    },
+    {
+      "id": "cnj-entic",
+      "nome": "ENTIC-JUD (Res. CNJ 370/2021) e contratações de TIC (Res. CNJ 468/2022)",
+      "grupo": "PDPJ-Br e CNJ"
+    },
+    {
+      "id": "governanca",
+      "nome": "PMBOK 8ª ed., ITIL 5 e COBIT 2019",
+      "grupo": "Governança"
+    },
+    {
+      "id": "governanca-local",
+      "nome": "Governança de TI do próprio tribunal (PDTIC ou PGTI)",
+      "grupo": "Governança"
+    },
+    {
+      "id": "so-teoria",
+      "nome": "Sistemas operacionais: processos, threads, memória e E/S",
+      "grupo": "Infraestrutura"
+    },
+    {
+      "id": "linux",
+      "nome": "Linux (Red Hat e Oracle Linux): instalação e administração",
+      "grupo": "Infraestrutura"
+    },
+    {
+      "id": "windows",
+      "nome": "Windows e Windows Server, Active Directory, PowerShell e WSUS",
+      "grupo": "Infraestrutura"
+    },
+    {
+      "id": "virtualizacao",
+      "nome": "Virtualização de servidores: hipervisores, alta disponibilidade e migração",
+      "grupo": "Infraestrutura"
+    },
+    {
+      "id": "nuvem",
+      "nome": "Computação em nuvem: IaaS, PaaS, SaaS e serverless",
+      "grupo": "Infraestrutura"
+    },
+    {
+      "id": "backup-dr",
+      "nome": "Backup, recuperação de desastres e continuidade (3-2-1, imutável, RPO/RTO)",
+      "grupo": "Infraestrutura"
+    },
+    {
+      "id": "redes-fundamentos",
+      "nome": "Redes: meios de transmissão, comutação, tipos de rede e interconexão",
+      "grupo": "Redes"
+    },
+    {
+      "id": "tcpip",
+      "nome": "Arquitetura TCP/IP: IPv4/IPv6, endereçamento e protocolos de aplicação",
+      "grupo": "Redes"
+    },
+    {
+      "id": "cabeamento-l2",
+      "nome": "Cabeamento (NBR 14565), fibras, IEEE 802.1Q/802.1X/802.3, STP e 802.11",
+      "grupo": "Redes"
+    },
+    {
+      "id": "servicos-rede",
+      "nome": "Serviços de rede: e-mail, DNS, DHCP, proxy, JBoss/WildFly, Apache e IIS",
+      "grupo": "Redes"
+    },
+    {
+      "id": "gerencia-redes",
+      "nome": "Gerência de redes: SNMP, QoS, Zabbix, ELK, Grafana, Prometheus e Fluentd",
+      "grupo": "Redes"
+    },
+    {
+      "id": "seg-normas",
+      "nome": "ISO/IEC 27001 e 27002 e LGPD",
+      "grupo": "Segurança"
+    },
+    {
+      "id": "iso27701",
+      "nome": "ISO/IEC 27701:2026",
+      "grupo": "Segurança"
+    },
+    {
+      "id": "seg-aplicacoes",
+      "nome": "Segurança de aplicações: OWASP Top 10 e desenvolvimento seguro",
+      "grupo": "Segurança"
+    },
+    {
+      "id": "seg-redes",
+      "nome": "Firewall, WAF, IDS/IPS, VPN, ZTNA, redes sem fio e ataques (DoS/DDoS, malware)",
+      "grupo": "Segurança"
+    },
+    {
+      "id": "cripto",
+      "nome": "Criptografia, certificados e assinaturas digitais, hashes, controle de acesso e TLS",
+      "grupo": "Segurança"
+    },
+    {
+      "id": "siem-cis",
+      "nome": "SIEM, CIS Controls e tratamento de incidentes",
+      "grupo": "Segurança"
+    },
+    {
+      "id": "direito",
+      "nome": "Direito Constitucional e Administrativo (inclui Lei 14.133/2021) dentro dos conhecimentos específicos",
+      "grupo": "Direito"
+    },
+    {
+      "id": "ingles",
+      "nome": "Inglês técnico",
+      "grupo": "Idioma"
+    }
+  ],
+  "editais": [
+    {
+      "id": "trt-4-2026-analista-ti",
+      "tribunal": "TRT-4",
+      "tribunalNome": "Tribunal Regional do Trabalho da 4ª Região",
+      "tribunalId": "trt-4",
+      "ramo": "trabalho",
+      "uf": [
+        "RS"
+      ],
+      "banca": "FCC",
+      "edital": "Edital nº 01/2026",
+      "publicacao": "2026-10-22",
+      "fonte": {
+        "url": "https://www.concursosfcc.com.br/concursos/trt4r125/trt4r125_edital_de_abertura_21_10_26__1___1__publicar.pdf",
+        "selo": "edital",
+        "descricao": "Edital de abertura no site da FCC, também publicado no DOU-3 de 22/10/2026, p. 126. O texto foi lido em cópia idêntica do mesmo PDF.",
+        "consultadoEm": "2026-12-18"
+      },
+      "retificacoes": [],
+      "cargo": {
+        "codigo": "14",
+        "nome": "Analista Judiciário – Área Apoio Especializado – Especialidade Tecnologia da Informação",
+        "requisito": "Curso superior em Informática, ou qualquer curso superior acrescido de pós-graduação na área de Informática.",
+        "vagas": "Cadastro de reserva",
+        "remuneracaoInicial": 16040.88,
+        "taxa": 110,
+        "lotacao": "Qualquer unidade do TRT-4; o tribunal pode consultar a preferência do nomeado (item 19.4.1)."
+      },
+      "cronograma": {
+        "inscricaoInicio": "2026-10-26",
+        "inscricaoFim": "2026-11-25",
+        "prova": "2027-01-31",
+        "turno": "tarde",
+        "cidades": [
+          "Porto Alegre/RS"
+        ]
+      },
+      "prova": {
+        "gerais": {
+          "questoes": 30,
+          "peso": 1
+        },
+        "especificos": {
+          "questoes": 30,
+          "peso": 2
+        },
+        "duracaoMin": 240,
+        "notaMinima": 6,
+        "notaMinimaCotas": 4.8,
+        "discursiva": {
+          "tipo": "Redação",
+          "linhas": "20 a 30",
+          "tema": "Não especificado no edital",
+          "limiteCorrecaoAC": 400
+        },
+        "desempate": [
+          "Estatuto da Pessoa Idosa (art. 27, parágrafo único)",
+          "Mais acertos em Conhecimentos Específicos",
+          "Mais acertos em Língua Portuguesa",
+          "Maior nota na redação",
+          "Maior idade",
+          "Exercício da função de jurado"
+        ]
+      },
+      "cotas": {
+        "pcd": 10,
+        "negros": 25,
+        "indigenas": 3,
+        "quilombolas": 2,
+        "trans": 2
+      },
+      "validadeAnos": 2,
+      "prorrogavel": true,
+      "aproveitamento": true,
+      "inscritos": {
+        "valor": 2222,
+        "data": "2026-12-14",
+        "fonte": {
+          "url": null,
+          "selo": "noticia",
+          "descricao": "Balanço de inscritos por cargo divulgado pelo TRT-4 em 14/12/2026, lido só em notícia; documento oficial não localizado.",
+          "consultadoEm": "2026-12-18"
+        }
+      },
+      "conteudo": {
+        "gerais": [
+          "portugues",
+          "mat-rl",
+          "res-cnj-400",
+          "etica-tribunal",
+          "regimento",
+          "assedio-cnj",
+          "assedio-csjt",
+          "genero-cnj",
+          "equidade-csjt",
+          "tpi-onu",
+          "dh-fundamentos",
+          "dh-tratados-cf",
+          "dh-dudh-pactos",
+          "dh-convencoes",
+          "dh-outras-convencoes",
+          "dh-interamericano",
+          "dh-vulneraveis",
+          "pcd-convencao"
+        ],
+        "especificos": [
+          "processo-sw",
+          "qualidade-processo",
+          "governanca",
+          "programacao",
+          "linguagens-legado",
+          "bd-relacional",
+          "postgres-oracle",
+          "web",
+          "web-frameworks",
+          "ia-ml",
+          "arquitetura-sistemas",
+          "devops-basico",
+          "devops-ferramentas",
+          "pdpj-arquitetura",
+          "pdpj-auth",
+          "pdpj-mensageria",
+          "containers",
+          "so-teoria",
+          "linux",
+          "windows",
+          "redes-fundamentos",
+          "tcpip",
+          "cabeamento-l2",
+          "servicos-rede",
+          "gerencia-redes",
+          "seg-normas",
+          "iso27701",
+          "seg-aplicacoes",
+          "seg-redes",
+          "cripto",
+          "cnj-pdpj-nucleo",
+          "cnj-moreq",
+          "governanca-local",
+          "ingles"
+        ]
+      },
+      "notas": [
+        "Programa de TI mais amplo dos três, com ênfase em desenvolvimento de software (inclui SOA e linguagens legadas).",
+        "Uma questão específica vale o dobro de uma geral: 30 questões em cada prova, com pesos 1 e 2 (cálculo).",
+        "Único dos três com cota para pessoas trans (2%).",
+        "No concurso de 2022, o cargo de Analista de TI nomeou 9 pessoas numa lista de 225 classificados (data/trts.json)."
+      ]
+    },
+    {
+      "id": "trt-8-2026-analista-ti",
+      "tribunal": "TRT-8",
+      "tribunalNome": "Tribunal Regional do Trabalho da 8ª Região",
+      "tribunalId": "trt-8",
+      "ramo": "trabalho",
+      "uf": [
+        "PA",
+        "AP"
+      ],
+      "banca": "FCC",
+      "edital": "Edital nº 01/2026",
+      "publicacao": "2026-10-02",
+      "fonte": {
+        "url": "https://jcconcursos.com.br/media/uploads/anexos/concurso-trt-8-edital-1-2026.pdf",
+        "selo": "edital",
+        "descricao": "Edital de abertura publicado no DOU de 02/10/2026. Texto lido em cópia do PDF hospedada pelo JC Concursos; o original está no site da FCC (concurso TRT8R126).",
+        "consultadoEm": "2026-12-18"
+      },
+      "retificacoes": [
+        {
+          "numero": "Edital nº 2/2026",
+          "data": "2026-10-08",
+          "resumo": "Só os cargos 01, 02, 21 e 24 escolhem cidade; as vagas dos demais cargos, inclusive TI, serão providas exclusivamente em Belém/PA.",
+          "afetaTI": true,
+          "fonte": {
+            "url": "https://dhg1h5j42swfq.cloudfront.net/2026/10/08104452/edital_n0_2__de_7_de_outubro_de_2026_-_edital_n0_2__de_7_de_outubro_de_2026_-_dou_-_imprensa_nacional-1.pdf",
+            "selo": "ato_oficial",
+            "descricao": "DOU-3 de 08/10/2026, p. 191 (cópia em PDF da página do DOU).",
+            "consultadoEm": "2026-12-18"
+          }
+        },
+        {
+          "numero": "Edital nº 3/2026",
+          "data": "2026-10-29",
+          "resumo": "Requisito de Técnico em Enfermagem, ordem de convocação de PcD (5ª, 11ª, 21ª vaga...), referências da Res. CNJ 657/2025 nas discursivas e TAF.",
+          "afetaTI": false,
+          "fonte": {
+            "url": null,
+            "selo": "noticia",
+            "descricao": "Publicado no DOU de 29/10/2026; conteúdo lido só em notícia.",
+            "consultadoEm": "2026-12-18"
+          }
+        },
+        {
+          "numero": "Edital nº 5/2026",
+          "data": "2026-12-10",
+          "resumo": "Troca a Res. CFP 07/2003 pela Res. CFP 06/2019 no programa de Analista – Psicologia.",
+          "afetaTI": false,
+          "fonte": {
+            "url": "https://uploads.noticiasconcursos.com.br/2026/12/Edital-no-05-TRT-8.pdf",
+            "selo": "ato_oficial",
+            "descricao": "Edital de retificação assinado pelo presidente do TRT-8 (cópia em PDF).",
+            "consultadoEm": "2026-12-18"
+          }
+        }
+      ],
+      "cargo": {
+        "codigo": "04",
+        "nome": "Analista Judiciário – Área Apoio Especializado – Especialidade Tecnologia da Informação",
+        "requisito": "Curso superior, inclusive tecnólogo, na área de Tecnologia da Informação, ou qualquer curso superior acrescido de pós-graduação na área de Informática.",
+        "vagas": "Cadastro de reserva",
+        "remuneracaoInicial": 16040.88,
+        "taxa": 110,
+        "lotacao": "Exclusivamente em Belém/PA, na sede do tribunal (Edital nº 2/2026)."
+      },
+      "cronograma": {
+        "inscricaoInicio": "2026-10-05",
+        "inscricaoFim": "2026-11-05",
+        "prova": "2027-01-17",
+        "turno": "manhã",
+        "cidades": [
+          "Belém/PA",
+          "Marabá/PA",
+          "Santarém/PA",
+          "Macapá/AP"
+        ]
+      },
+      "prova": {
+        "gerais": {
+          "questoes": 20,
+          "peso": 1
+        },
+        "especificos": {
+          "questoes": 40,
+          "peso": 2
+        },
+        "duracaoMin": 270,
+        "notaMinima": 6,
+        "notaMinimaCotas": 4.8,
+        "discursiva": {
+          "tipo": "Redação",
+          "linhas": "20 a 30",
+          "tema": "Não especificado no edital",
+          "limiteCorrecaoAC": 320
+        },
+        "desempate": [
+          "Estatuto da Pessoa Idosa (art. 27, parágrafo único)",
+          "Mais acertos em Conhecimentos Específicos",
+          "Mais acertos em Língua Portuguesa",
+          "Maior nota na redação",
+          "Demais critérios do item 15.4"
+        ]
+      },
+      "cotas": {
+        "pcd": 10,
+        "negros": 25,
+        "indigenas": 3,
+        "quilombolas": 2,
+        "trans": null
+      },
+      "validadeAnos": 2,
+      "prorrogavel": true,
+      "aproveitamento": true,
+      "inscritos": {
+        "valor": 1699,
+        "data": "2026-12-09",
+        "fonte": {
+          "url": "https://dhg1h5j42swfq.cloudfront.net/2026/12/10114305/estatistica_geral-1.pdf",
+          "selo": "banca",
+          "descricao": "Estatística de candidatos por opção da FCC (TRT8R126), de 09/12/2026, em cópia do PDF.",
+          "consultadoEm": "2026-12-18"
+        }
+      },
+      "conteudo": {
+        "gerais": [
+          "portugues",
+          "mat-rl",
+          "res-cnj-400",
+          "etica-tribunal",
+          "regimento",
+          "assedio-cnj",
+          "assedio-csjt",
+          "assedio-tribunal",
+          "genero-cnj",
+          "equidade-csjt",
+          "tpi-onu",
+          "dh-fundamentos",
+          "dh-tratados-cf",
+          "dh-dudh-pactos",
+          "pcd-leis",
+          "pcd-outras"
+        ],
+        "especificos": [
+          "direito",
+          "processo-sw",
+          "governanca",
+          "programacao",
+          "bd-relacional",
+          "postgres-oracle",
+          "mysql-nosql",
+          "web",
+          "arquitetura-sistemas",
+          "devops-basico",
+          "pdpj-arquitetura",
+          "pdpj-auth",
+          "pdpj-mensageria",
+          "containers",
+          "dados-bi",
+          "ia-ml",
+          "so-teoria",
+          "linux",
+          "windows",
+          "redes-fundamentos",
+          "tcpip",
+          "cabeamento-l2",
+          "servicos-rede",
+          "gerencia-redes",
+          "nuvem",
+          "seg-normas",
+          "iso27701",
+          "seg-aplicacoes",
+          "seg-redes",
+          "cripto",
+          "cnj-pdpj-nucleo",
+          "cnj-335",
+          "ingles"
+        ]
+      },
+      "notas": [
+        "As 40 questões específicas incluem Direito Constitucional e Administrativo (com a Lei 14.133/2021).",
+        "Com 20 questões gerais de peso 1 e 40 específicas de peso 2, uma questão geral vale o mesmo que uma específica (cálculo).",
+        "Programa misto: desenvolvimento, dados e BI, nuvem e infraestrutura.",
+        "Lotação de TI só em Belém."
+      ]
+    },
+    {
+      "id": "trt-23-2026-analista-ti",
+      "tribunal": "TRT-23",
+      "tribunalNome": "Tribunal Regional do Trabalho da 23ª Região",
+      "tribunalId": "trt-23",
+      "ramo": "trabalho",
+      "uf": [
+        "MT"
+      ],
+      "banca": "FCC",
+      "edital": "Edital nº 01/2026",
+      "publicacao": "2026-12-16",
+      "fonte": {
+        "url": "https://www.concursosfcc.com.br/concursos/trt23126/index.html",
+        "selo": "edital",
+        "descricao": "Página oficial da FCC com o Edital 01/2026 (DOU de 16/12/2026). O texto foi lido em cópia do PDF hospedada pelo JC Concursos e conferido na página da FCC.",
+        "consultadoEm": "2026-12-18"
+      },
+      "retificacoes": [],
+      "cargo": {
+        "codigo": "07",
+        "nome": "Analista Judiciário – Área Apoio Especializado – Especialidade Tecnologia da Informação",
+        "requisito": "Curso superior em Informática, ou qualquer curso superior acrescido de pós-graduação na área de Informática.",
+        "vagas": "Cadastro de reserva",
+        "remuneracaoInicial": 16040.88,
+        "taxa": 120,
+        "lotacao": "Qualquer unidade do TRT-23; o tribunal pode consultar a preferência do nomeado."
+      },
+      "cronograma": {
+        "inscricaoInicio": "2027-01-11",
+        "inscricaoFim": "2027-02-12",
+        "prova": "2027-05-16",
+        "turno": "tarde",
+        "cidades": [
+          "Cuiabá/MT"
+        ]
+      },
+      "prova": {
+        "gerais": {
+          "questoes": 20,
+          "peso": 1
+        },
+        "especificos": {
+          "questoes": 40,
+          "peso": 3
+        },
+        "duracaoMin": 270,
+        "notaMinima": 6,
+        "notaMinimaCotas": 4.8,
+        "discursiva": {
+          "tipo": "Redação",
+          "linhas": "20 a 30",
+          "tema": "Conhecimentos Específicos (item 12.3)",
+          "limiteCorrecaoAC": 20
+        },
+        "desempate": [
+          "Estatuto da Pessoa Idosa (art. 27, parágrafo único)",
+          "Mais acertos em Conhecimentos Específicos",
+          "Mais acertos em Língua Portuguesa",
+          "Maior nota na redação",
+          "Demais critérios do item 14.3"
+        ]
+      },
+      "cotas": {
+        "pcd": 10,
+        "negros": 25,
+        "indigenas": 3,
+        "quilombolas": 2,
+        "trans": null
+      },
+      "validadeAnos": 2,
+      "prorrogavel": true,
+      "aproveitamento": true,
+      "inscritos": null,
+      "conteudo": {
+        "gerais": [
+          "portugues",
+          "mat-rl",
+          "res-cnj-400",
+          "sustentabilidade-csjt",
+          "etica-tribunal",
+          "regimento",
+          "assedio-cnj",
+          "assedio-csjt",
+          "assedio-tribunal",
+          "genero-cnj",
+          "equidade-csjt",
+          "dh-tratados-cf",
+          "dh-dudh-pactos",
+          "dh-convencoes",
+          "pcd-convencao",
+          "pcd-leis",
+          "gestao-pessoas"
+        ],
+        "especificos": [
+          "bd-relacional",
+          "postgres-oracle",
+          "nuvem",
+          "devops-basico",
+          "devops-ferramentas",
+          "pdpj-arquitetura",
+          "pdpj-auth",
+          "pdpj-mensageria",
+          "containers",
+          "so-teoria",
+          "linux",
+          "windows",
+          "virtualizacao",
+          "redes-fundamentos",
+          "tcpip",
+          "cabeamento-l2",
+          "servicos-rede",
+          "gerencia-redes",
+          "backup-dr",
+          "seg-normas",
+          "seg-aplicacoes",
+          "seg-redes",
+          "cripto",
+          "siem-cis",
+          "cnj-pdpj-nucleo",
+          "cnj-moreq",
+          "cnj-pje",
+          "cnj-entic",
+          "governanca-local",
+          "ingles"
+        ]
+      },
+      "notas": [
+        "Só as 20 primeiras redações da ampla concorrência são corrigidas (mais todos os cotistas habilitados); os demais são eliminados (item 13.2.1).",
+        "Com peso 3, as específicas respondem por 3/4 da nota objetiva; uma questão específica vale 1,5 geral (cálculo).",
+        "Programa voltado a infraestrutura: não há blocos de engenharia de software, governança (PMBOK/ITIL/COBIT) nem linguagens, fora o Java da PDPJ-Br.",
+        "Redação com tema de conhecimentos específicos."
+      ]
+    }
+  ]
+}

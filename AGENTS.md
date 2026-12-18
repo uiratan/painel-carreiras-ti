@@ -28,6 +28,7 @@ Os JSONs em `data/` são a fonte única do levantamento e alimentam o painel em 
 - `data/cargos.json`: cargos, tabelas, componentes fixos e variáveis (fora da soma), regras de adicional, auxílios, evolução na carreira e selo de fonte (`lei`, `edital`, `compilacao`, `noticia`).
 - `data/concursos.json`: concursos abertos, em andamento, autorizados, previstos e vigentes.
 - `data/pendencias.json`: somente pendências abertas de verificação em fonte primária, parcelas variáveis e fatos futuros.
+- `data/editais.json`: editais de tribunais para cargos de TI (cronograma, estrutura da prova, regras, retificações, inscritos e temas de conteúdo), base da aba de comparativo de editais.
 
 Ler os arquivos relevantes antes de responder e partir deles, reconferindo valores e situações que possam ter mudado.
 

@@ -5,7 +5,8 @@ import cargosRaw from '@data/cargos.json';
 import concursosRaw from '@data/concursos.json';
 import pendenciasRaw from '@data/pendencias.json';
 import trtsRaw from '@data/trts.json';
-import type { Cargo, Carreira, CarreiraId, Concurso, DadosTRTs, Pendencia, Perfil } from './lib/types';
+import editaisRaw from '@data/editais.json';
+import type { Cargo, Carreira, CarreiraId, Concurso, DadosEditais, DadosTRTs, Pendencia, Perfil } from './lib/types';
 import { calcularCargo, formatBRL, LABELS_CARREIRA, LABELS_SITUACAO, LABELS_TIPO_TI } from './lib/calculo';
 import { CalculadoraPerfil } from './components/CalculadoraPerfil';
 import { GraficoVisaoGeral } from './components/GraficoVisaoGeral';
@@ -13,15 +14,17 @@ import { TabelaCargos } from './components/TabelaCargos';
 import { PainelPendencias } from './components/PainelPendencias';
 import { PainelCarreiras } from './components/PainelCarreiras';
 import { PainelTRTs } from './components/PainelTRTs';
+import { PainelEditais } from './components/PainelEditais';
 
 const perfilPadrao = perfilPadraoRaw as Perfil;
 const trts = trtsRaw as unknown as DadosTRTs;
+const editais = editaisRaw as unknown as DadosEditais;
 const carreiras = carreirasRaw as Carreira[];
 const cargos = cargosRaw as Cargo[];
 const concursos = concursosRaw as Concurso[];
 const pendencias = pendenciasRaw as Pendencia[];
 
-type Aba = 'visao_geral' | 'pendencias' | 'carreiras' | 'trts';
+type Aba = 'visao_geral' | 'pendencias' | 'carreiras' | 'trts' | 'editais';
 type Ordenacao = 'total' | 'perfil' | 'ingresso' | 'topo' | 'orgao';
 
 export function App() {
@@ -140,6 +143,13 @@ export function App() {
             onClick={() => setAba('trts')}
           >
             TRTs – Analista TI
+          </button>
+          <button
+            type="button"
+            className={`tab-btn ${aba === 'editais' ? 'active' : ''}`}
+            onClick={() => setAba('editais')}
+          >
+            Editais de tribunais ({editais.editais.length})
           </button>
           <button
             type="button"
@@ -346,6 +356,8 @@ export function App() {
       )}
 
       {aba === 'trts' && <PainelTRTs dados={trts} />}
+
+      {aba === 'editais' && <PainelEditais dados={editais} trts={trts} />}
 
       {aba === 'pendencias' && <PainelPendencias pendencias={pendencias} />}
     </div>

@@ -317,3 +317,96 @@ export interface DadosTRTs {
   provimentoCSJT: ProvimentoCSJT;
   tribunais: Tribunal[];
 }
+
+export type SeloEdital = 'edital' | 'ato_oficial' | 'banca' | 'noticia' | 'calculo';
+
+export interface FonteEdital {
+  url: string | null;
+  selo: SeloEdital;
+  descricao?: string;
+  consultadoEm?: string;
+}
+
+export interface TemaEdital {
+  id: string;
+  nome: string;
+  grupo: string;
+}
+
+export interface RetificacaoEdital {
+  numero: string;
+  data: string;
+  resumo: string;
+  afetaTI: boolean;
+  fonte: FonteEdital | null;
+}
+
+export interface ProvaParte {
+  questoes: number;
+  peso: number;
+}
+
+export interface Edital {
+  id: string;
+  tribunal: string;
+  tribunalNome: string;
+  tribunalId: string | null;
+  ramo: string;
+  uf: string[];
+  banca: string;
+  edital: string;
+  publicacao: string;
+  fonte: FonteEdital;
+  retificacoes: RetificacaoEdital[];
+  cargo: {
+    codigo: string;
+    nome: string;
+    requisito: string;
+    vagas: string;
+    remuneracaoInicial: number;
+    taxa: number;
+    lotacao: string;
+  };
+  cronograma: {
+    inscricaoInicio: string;
+    inscricaoFim: string;
+    prova: string | null;
+    turno: string | null;
+    cidades: string[];
+  };
+  prova: {
+    gerais: ProvaParte;
+    especificos: ProvaParte;
+    duracaoMin: number;
+    notaMinima: number;
+    notaMinimaCotas: number;
+    discursiva: {
+      tipo: string;
+      linhas: string;
+      tema: string;
+      limiteCorrecaoAC: number | null;
+    };
+    desempate: string[];
+  };
+  cotas: {
+    pcd: number | null;
+    negros: number | null;
+    indigenas: number | null;
+    quilombolas: number | null;
+    trans: number | null;
+  };
+  validadeAnos: number;
+  prorrogavel: boolean;
+  aproveitamento: boolean;
+  inscritos: { valor: number; data: string; fonte: FonteEdital | null } | null;
+  conteudo: { gerais: string[]; especificos: string[] };
+  notas: string[];
+}
+
+export interface DadosEditais {
+  atualizadoEm: string;
+  escopo: string;
+  temasGerais: TemaEdital[];
+  temas: TemaEdital[];
+  editais: Edital[];
+}
