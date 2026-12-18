@@ -1,0 +1,25 @@
+{
+  "atualizadoEm": "2026-12-17",
+  "foco": "Tecnologia da Informação",
+  "criterioMinimo": 20000,
+  "mestrado": true,
+  "doutorado": false,
+  "especializacoes": 0,
+  "horasQualificacao": 300,
+  "cursos60h": 5,
+  "cursos120h": 3,
+  "certificacoes": 0,
+  "filhos0a6": 0,
+  "carreirasInteresse": [
+    "fiscal",
+    "controle",
+    "tribunais",
+    "legislativa",
+    "financeira",
+    "agencias"
+  ],
+  "carreirasDescartadas": [
+    "policial",
+    "administrativa"
+  ]
+}

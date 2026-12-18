@@ -1,0 +1,67 @@
+[
+  {
+    "id": "legislativa",
+    "nome": "Legislativa",
+    "resumo": "Senado Federal e Câmara dos Deputados têm tabelas próprias e especialidade de TI no cargo de Analista Legislativo. Assembleias estaduais e câmaras municipais ainda não foram levantadas.",
+    "leisGerais": [
+      "Lei 12.300/2010 e Lei 15.350/2026 (Senado)",
+      "Lei 15.349/2026, Lei 12.256/2010, Lei 11.335/2006 e Resolução CD 8/2023 (Câmara)"
+    ],
+    "notas": "Senado e Câmara pagam vencimento mais gratificações e Adicional de Especialização. Na Câmara não há vaga de TI no concurso aberto (Edital 1/2026); o último concurso de Informática Legislativa foi em 2007."
+  },
+  {
+    "id": "controle",
+    "nome": "Controle",
+    "resumo": "Fiscaliza o gasto público: TCU e Tribunais de Contas estaduais e municipais (controle externo) e CGU/controladorias (controle interno).",
+    "leisGerais": [
+      "Lei 10.356/2001, Lei 14.832/2024 e Lei 15.351/2026 (TCU)",
+      "Lei 11.890/2008 e Lei 15.141/2025 (CGU)",
+      "Uma lei estadual ou municipal por TCE/TCM"
+    ],
+    "notas": "TCU e vários TCEs pagam vencimento mais gratificações e adicional de qualificação. A CGU paga subsídio sem adicional de título. Nos TCEs, passam de R$ 20 mil no ingresso: PE, PI, PR, RS, SP, MA, TCDF e TCM-RJ (TCE-RJ depende de confirmação da gratificação de 100%; RR, SC, MG e TCM-SP passam somando verbas/gratificações). Atenção: TCE-RN exclui mestrado obtido antes do ingresso."
+  },
+  {
+    "id": "tribunais",
+    "nome": "Tribunais",
+    "resumo": "Judiciário da União (tabela única para STF, STJ, TST, TSE, STM, TRFs, TRTs, TREs, TJDFT e conselhos), Ministério Público da União e Defensoria Pública da União. Judiciários e MPs estaduais têm lei própria por estado.",
+    "leisGerais": [
+      "Lei 11.416/2006 e Lei 15.292/2025 (Judiciário da União)",
+      "Lei 13.316/2016 e Lei 15.373/2026 (MPU)",
+      "Lei 14.377/2022 e Lei 15.372/2026 (DPU)"
+    ],
+    "notas": "No Judiciário da União, o AQ usa múltiplos do valor de referência (R$ 771,55 em jul/2026) após posse e requerimento, levando o cargo perto de R$ 20 mil e acima com alimentação. No MPU, a Lei 15.373/2026 sancionou 8% em jul/2026 e vetou 2027 e 2028 (Veto 17/2026 na pauta de 17/12/2026). Na DPU não há resolução criando especialidade de TI e todo o plano fica abaixo de R$ 20 mil."
+  },
+  {
+    "id": "financeira",
+    "nome": "Financeira e bancária",
+    "resumo": "Órgãos federais de regulação financeira e tesouro em regime estatutário por subsídio (Banco Central, CVM, Susep, Tesouro Nacional) e empresas estatais/bancos públicos em regime CLT (BNDES, Finep, Petrobras, Serpro, Dataprev, BB, Caixa e bancos regionais).",
+    "leisGerais": [
+      "Lei 9.650/1998 e Lei 15.141/2025 (Banco Central)",
+      "Lei 11.890/2008 e Lei 15.141/2025 (CVM, Susep, STN)",
+      "Editais e Acordos Coletivos de Trabalho (estatais e bancos)"
+    ],
+    "notas": "Banco Central, CVM, Susep e STN pagam subsídio de R$ 20.000,00 desde 01/04/2026, sem adicional de título (R$ 21.192,00 com alimentação). Nas estatais CLT, só o BNDES passa de R$ 20 mil na base; Finep passa com mestrado aceito + vales; BB e Caixa só oferecem TI em nível médio."
+  },
+  {
+    "id": "agencias",
+    "nome": "Agências reguladoras",
+    "resumo": "Carreira federal de regulação com tabela única de subsídio em parcela única para Especialista em Regulação e Analista Administrativo (Anatel, Ancine, Aneel, ANP, ANS, Antaq, ANTT, Anvisa, Anac e ANPD; mesma faixa em leis próprias para ANA e ANM).",
+    "leisGerais": [
+      "Lei 10.871/2004, Lei 13.326/2016, Lei 15.141/2025 e Lei 15.352/2026",
+      "Lei 10.768/2003 (ANA)",
+      "Lei 13.575/2017 e Lei 11.046/2004 (ANM)"
+    ],
+    "notas": "A lei não cria cargo específico de TI; a especialidade sai no edital de cada agência (ex.: Anvisa 2024, ANM 2024, Anatel 2024 Ciência de Dados). Sem adicional de título (mestrado conta apenas para promoção à Classe Especial). Especialista entra em R$ 17.726,42 e passa de R$ 20 mil na classe B padrão II (R$ 20.349,93, mínimo 6 anos). Analista entra em R$ 16.254,27 e passa em B-V (R$ 20.211,66, cerca de 9 anos). Auxílio-alimentação federal de R$ 1.192,00 (Portaria MGI 2.756/2026)."
+  },
+  {
+    "id": "fiscal",
+    "nome": "Fiscal",
+    "resumo": "Três esferas com leis próprias: Receita Federal, secretarias de fazenda estaduais/DF e fiscos municipais do ISS. Quando há TI no edital, ela é área de conhecimento do cargo de auditor, com a mesma remuneração da área geral.",
+    "leisGerais": [
+      "Lei 10.593/2002, Lei 10.910/2004, Lei 13.464/2017 e Lei 15.367/2026 (Receita Federal)",
+      "EC 132/2023, art. 37, § 18 (teto federal a partir de 01/01/2027 para fiscos estaduais, distritais e municipais)",
+      "Uma lei própria por estado, DF e município"
+    ],
+    "notas": "A partir de 01/01/2027, a EC 132/2023 troca o subteto do governador/prefeito pelo teto federal para servidores de carreira da administração tributária, sem reajustar tabelas. Em regra, o mestrado não aumenta o contracheque (ou vale só pontos na prova de títulos, como na SEFAZ-RJ). A remuneração estadual frequentemente combina parcela fixa com prêmio de produtividade variável — parcelas variáveis não entram na soma garantida de ingresso."
+  }
+]

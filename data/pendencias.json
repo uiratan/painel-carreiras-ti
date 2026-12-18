@@ -1,0 +1,452 @@
+[
+  {
+    "id": "pend-controle-tcu-gdae-aeq",
+    "carreira": "controle",
+    "orgao": "TCU",
+    "descricao": "Portaria-TCU 15/2026 confirmou auxílio-alimentação em R$ 1.860,44 (resolvido). Resolução-TCU 381/2026 segue sem ato posterior elevando GDAE acima de 40% nem ato confirmando início do pagamento do AEQ (acompanhar).",
+    "tipo": "fato_futuro",
+    "prioridade": "alta",
+    "resolvida": false
+  },
+  {
+    "id": "pend-legislativa-camara",
+    "carreira": "legislativa",
+    "orgao": "Câmara dos Deputados",
+    "descricao": "Ato da Mesa sobre GDAE acima de 40% e ato sobre certificações/treinamentos de 60h do AE (não publicados); tabela Pró-Saúde 2026; confirmar 3 cargos vagos de TI em fonte oficial e eventual nova autorização.",
+    "tipo": "fato_futuro",
+    "prioridade": "media",
+    "resolvida": false
+  },
+  {
+    "id": "pend-financeira-bc",
+    "carreira": "financeira",
+    "orgao": "Banco Central",
+    "descricao": "[Acompanhamento de fato futuro — verificado em 17/12/2026] RFB contratou a FGV em 07/12/2026 (30 Auditor + 116 Analista) e BC segue autorizado para 170 vagas (100 Auditor). Editais ainda não publicados; prazo-limite legal até 03/01/2027.",
+    "tipo": "fato_futuro",
+    "prioridade": "alta",
+    "resolvida": false
+  },
+  {
+    "id": "pend-agencias-anpd",
+    "carreira": "agencias",
+    "orgao": "ANPD",
+    "descricao": "[Acompanhamento de fato futuro — verificado em 17/12/2026] Contrato com Cebraspe assinado em 01/12/2026 (50 vagas + 150 CR, provas nas 27 capitais). Edital ainda não publicado; previsto ainda para dez/2026 (prazo-limite 24/12/2026).",
+    "tipo": "fato_futuro",
+    "prioridade": "alta",
+    "resolvida": false
+  },
+  {
+    "id": "pend-estatais-tabelas-carreira",
+    "carreira": "financeira",
+    "orgao": "Finep e Petrobras",
+    "descricao": "Tabelas completas de progressão (Finep PCE e Petrobras Anexos V) reajustadas em set/2026 não publicadas em fonte primária; topos de dez/2026 marcados como cálculo nos cargos. BNB, Banestes, Banrisul, BASA, BB e Caixa têm pendência individual.",
+    "tipo": "fonte_primaria",
+    "prioridade": "media",
+    "resolvida": false
+  },
+  {
+    "id": "pend-brb-tabela-2027",
+    "carreira": "financeira",
+    "orgao": "BRB",
+    "descricao": "Conferir tabela PCCR reajustada a partir de 01/01/2027 (INPC+0,6%) e o valor do padrão 48 de Analista de TI.",
+    "tipo": "fato_futuro",
+    "prioridade": "baixa",
+    "resolvida": false
+  },
+  {
+    "id": "pend-controle-tce-pr-2026",
+    "carreira": "controle",
+    "orgao": "TCE-PR",
+    "descricao": "Confirmar número/publicação da lei do PL 644/2026 (+4,39% desde 01/05/2026) e tabela TCE-PR 2026; ler Anexo III (Tabela de Temporalidade) da Lei 18.691/2015.",
+    "tipo": "fonte_primaria",
+    "prioridade": "media",
+    "resolvida": false
+  },
+  {
+    "id": "pend-controle-tce-ms-2026",
+    "carreira": "controle",
+    "orgao": "TCE-MS",
+    "descricao": "Tabela oficial TCE-MS 2026 (Lei 6.562/2026, +3,81%) e percentual de mestrado na Gratificação de Especialização (até 20%).",
+    "tipo": "fonte_primaria",
+    "prioridade": "baixa",
+    "resolvida": false
+  },
+  {
+    "id": "pend-controle-evolucao-tcmsp-tcerj",
+    "carreira": "controle",
+    "orgao": "TCM-SP / TCE-RJ",
+    "descricao": "Ler Anexo II da Lei SP 13.877/2004 (tempo e títulos por nível QTC) e interstícios da Lei RJ 4.787/2006.",
+    "tipo": "fonte_primaria",
+    "prioridade": "baixa",
+    "resolvida": false
+  },
+  {
+    "id": "pend-fiscal-ms-tabela-2026",
+    "carreira": "fiscal",
+    "orgao": "SEFAZ-MS",
+    "descricao": "VB B-535 2026 (R$ 31.667,91) é cálculo sobre o valor 2025 informado via e-SIC (R$ 30.505,65, lido só em notícia) × 3,81% da Lei 6.562/2026; a Lei 5.781/2021 incorporou produtividade ao VB sem publicar valor nominal. Localizar tabela nominal oficial do Grupo TAF (DOE-MS/Transparência).",
+    "tipo": "fonte_primaria",
+    "prioridade": "alta",
+    "resolvida": false
+  },
+  {
+    "id": "pend-fiscal-rs-vb-ppe",
+    "carreira": "fiscal",
+    "orgao": "SEFAZ-RS",
+    "descricao": "Remuneração oficial set/2026 (Tesouro RS, RHE3032P): inicial R$ 41.716,42, final R$ 41.845,49 (VB + PPE). Falta o VB isolado da Classe A (R$ 11.596,46 só em notícia sobre o TR da FCC) em lei ou tabela oficial.",
+    "tipo": "fonte_primaria",
+    "prioridade": "media",
+    "resolvida": false
+  },
+  {
+    "id": "pend-fiscal-ap-anexo-iii",
+    "carreira": "fiscal",
+    "orgao": "SEFAZ-AP",
+    "descricao": "Valores GFA1–GFA5 derivados de GFA6 = R$ 41.845,40 (Lei 2.965/2023) com 10% entre níveis (Lei 3.100/2024); ler o Anexo III oficial e o interstício de promoção entre classes.",
+    "tipo": "fonte_primaria",
+    "prioridade": "media",
+    "resolvida": false
+  },
+  {
+    "id": "pend-fiscal-ac-ias",
+    "carreira": "fiscal",
+    "orgao": "SEFAZ-AC",
+    "descricao": "VB I-1 2026 calculado pelas Leis 3.254/2017, 3.916/2022 e 4.098/2023 (R$ 23.501,01); confirmar no Portal da Transparência AC e ler o regulamento da indenização por atividades especiais (Lei 4.817/2026).",
+    "tipo": "fonte_primaria",
+    "prioridade": "media",
+    "resolvida": false
+  },
+  {
+    "id": "pend-fiscal-rn-upv-2026",
+    "carreira": "fiscal",
+    "orgao": "SEFAZ-RN",
+    "descricao": "Valor unitário da UPV 2026 (R$ 294,64) não lido no ato oficial (Resolução Interadministrativa SEAD/SEFAZ 50/2026).",
+    "tipo": "variavel",
+    "prioridade": "baixa",
+    "resolvida": false
+  },
+  {
+    "id": "pend-tribunais-tjpr-2026",
+    "carreira": "tribunais",
+    "orgao": "TJPR",
+    "descricao": "Ler o Anexo IIIa 2026 (BI TJPR) para confirmar AES-1/AES-12 após a Lei 23.389/2026 (4,39% desde 01/05/2026; valores atuais calculados) e o valor atualizado da GIQF-T (Dec. Judiciário 583/2025).",
+    "tipo": "fonte_primaria",
+    "prioridade": "media",
+    "resolvida": false
+  },
+  {
+    "id": "pend-tribunais-tjmt-2026",
+    "carreira": "tribunais",
+    "orgao": "TJMT",
+    "descricao": "Ler a tabela de subsídio 2026 do Analista de TI (jan/2024 + 4,83% Lei 12.793/2025 + RGA 5,4% jan/2026; valores atuais calculados) e confirmar a classe de enquadramento com mestrado. Reajuste de 6,8% vetado (veto mantido em 07/10/2026); o TJMT promete reeditar.",
+    "tipo": "fonte_primaria",
+    "prioridade": "media",
+    "resolvida": false
+  },
+  {
+    "id": "pend-tribunais-tjrj-2026",
+    "carreira": "tribunais",
+    "orgao": "TJRJ",
+    "descricao": "Verificar revisão 2026 dos servidores do TJRJ após a saída do RRF (tabela vigente de 01/01/2024).",
+    "tipo": "fato_futuro",
+    "prioridade": "baixa",
+    "resolvida": false
+  },
+  {
+    "id": "pend-tribunais-tjce-e4",
+    "carreira": "tribunais",
+    "orgao": "TJCE",
+    "descricao": "Confirmar E4 2026 (≈ 22.145,07, calculado = 21.090,54 × 1,05) em tabela oficial; a tabela da Lei 19.665/2026 está em imagem.",
+    "tipo": "fonte_primaria",
+    "prioridade": "baixa",
+    "resolvida": false
+  },
+  {
+    "id": "pend-tribunais-mprj-2026",
+    "carreira": "tribunais",
+    "orgao": "MPRJ",
+    "descricao": "Tabela oficial dos 15 padrões lida no Portal da Transparência (A1 R$ 9.534,57 a C15 R$ 22.342,68). Acompanhar o reajuste de 7,5% previsto no orçamento 2026, ainda sem lei em dez/2026.",
+    "tipo": "fato_futuro",
+    "prioridade": "media",
+    "resolvida": false
+  },
+  {
+    "id": "pend-tribunais-mpsp-gp",
+    "carreira": "tribunais",
+    "orgao": "MPSP",
+    "descricao": "Vencimentos ref. 1–20 confirmados na LC 1.410/2024. Falta fonte oficial do percentual vigente da GP (Edital 04/2025 implica 117,89%, Anexo VII da lei traz 94,67%) e de eventual revisão 2026; o portal de transparência do MPSP está atrás de verificação Cloudflare. Topo R$ 27.653,62 é cálculo.",
+    "tipo": "fonte_primaria",
+    "prioridade": "media",
+    "resolvida": false
+  },
+  {
+    "id": "pend-tribunais-rs-rga-pccs",
+    "carreira": "tribunais",
+    "orgao": "MPRS/TJRS",
+    "descricao": "Sem RGA no RS em 2026 (PEC da data-base rejeitada em 15/12/2026). Acompanhar emenda de 15,2% na LOA 2027 e o novo PCCS do MPRS (18 classes).",
+    "tipo": "fato_futuro",
+    "prioridade": "baixa",
+    "resolvida": false
+  },
+  {
+    "id": "pend-tribunais-tjsc-aq",
+    "carreira": "tribunais",
+    "orgao": "TJSC",
+    "descricao": "AQ de até 20% do ANS-5/J (LC 874/2025 art. 5º) depende de regulamentação; mínimo de anos até 5-J não confirmado.",
+    "tipo": "fato_futuro",
+    "prioridade": "baixa",
+    "resolvida": false
+  },
+  {
+    "id": "pend-controle-tcmgo-tabela",
+    "carreira": "controle",
+    "orgao": "TCM-GO",
+    "descricao": "Tabela 2026 do Auditor de Controle Externo não publicada no portal (página 'Padrão Remuneratório' vazia). A1 (R$ 11.309,09) e Classe D (D7 R$ 34.406,90) calculados pelo fator 2,0405 conferido na folha out/2026 (C1, C5, C6, C7); confirmar em tabela oficial.",
+    "tipo": "fonte_primaria",
+    "prioridade": "media",
+    "resolvida": false
+  },
+  {
+    "id": "pend-controle-tceba-tabela",
+    "carreira": "controle",
+    "orgao": "TCE-BA",
+    "descricao": "Portal mostra tabela de 2023; parcela fixa 2026 (A1 R$ 11.731,07; C6 R$ 13.478,24) calculada pelas Leis 14.734/2024 e 15.012/2025. GIF de mestrado 2% lida em texto consolidado da Lei 13.192/2014 (DOE não relido).",
+    "tipo": "fonte_primaria",
+    "prioridade": "baixa",
+    "resolvida": false
+  },
+  {
+    "id": "pend-controle-tcepb-gcex",
+    "carreira": "controle",
+    "orgao": "TCE-PB",
+    "descricao": "GCEX 2026 de R$ 10.150,47 calculado (8.759,08 × 1,0535 × 1,10); confirmar em ato oficial ou no Anexo da Lei 11.430/2019 atualizado. Com GCEX o ingresso fixo do Auditor de Controle Externo é R$ 21.863,51 (sem cargo de TI).",
+    "tipo": "fonte_primaria",
+    "prioridade": "media",
+    "resolvida": false
+  },
+  {
+    "id": "pend-controle-tcmpa-rga2026",
+    "carreira": "controle",
+    "orgao": "TCM-PA",
+    "descricao": "RGA de 6% (Lei PA 11.358/2026, desde 01/04/2026) aplicada ao TCM-PA por força do art. 59 da Lei 9.493 (red. Lei 10.953/2025); confirmar ato/folha do TCM-PA.",
+    "tipo": "fonte_primaria",
+    "prioridade": "baixa",
+    "resolvida": false
+  },
+  {
+    "id": "pend-controle-tceac-rga2026",
+    "carreira": "controle",
+    "orgao": "TCE-AC",
+    "descricao": "RGA estadual de 5,08% (jun/2026) sem aplicação confirmada ao TCE-AC (Lei 4.744/2025, art. 19, p.u., fala só da data). Ingresso mantido em R$ 7.509,27.",
+    "tipo": "fonte_primaria",
+    "prioridade": "baixa",
+    "resolvida": false
+  },
+  {
+    "id": "pend-controle-tceam-alimentacao",
+    "carreira": "controle",
+    "orgao": "TCE-AM",
+    "descricao": "Lei AM 8.534/2026, art. 3º, reajustou o auxílio-alimentação em 4,72%; valor vigente não localizado em fonte primária (R$ 1.400 só em notícia).",
+    "tipo": "fonte_primaria",
+    "prioridade": "baixa",
+    "resolvida": false
+  },
+  {
+    "id": "pend-fiscal-fortaleza-2026",
+    "carreira": "fiscal",
+    "orgao": "ISS-Fortaleza",
+    "descricao": "Localizar o decreto com as tabelas de 2026 do Auditor do Tesouro Municipal (LC 458/2026, +4,76%; hoje valores por cálculo) e o valor do ponto da RAV (Decreto 16.578/2026, 800 pontos).",
+    "tipo": "fonte_primaria",
+    "prioridade": "media",
+    "resolvida": false
+  },
+  {
+    "id": "pend-fiscal-recife-2024",
+    "carreira": "fiscal",
+    "orgao": "ISS-Recife",
+    "descricao": "Ler a Lei 19.210/2024 (possível reajuste do ATM em 2024) e consolidar a tabela ATM1–ATM19 de 2025/2026. Último valor lido: abr/2023 (Lei 19.060/2023), +1,5% em jun/2025 (Lei 19.401/2025).",
+    "tipo": "fonte_primaria",
+    "prioridade": "media",
+    "resolvida": false
+  },
+  {
+    "id": "pend-fiscal-salvador-gac",
+    "carreira": "fiscal",
+    "orgao": "ISS-Salvador",
+    "descricao": "Tabela da Gratificação por Avanço de Competência do Grupo Fisco (refs. A–V) de 2025/2026, regras de avanço e da Gratificação de Produtividade Fiscal. VB 2026 confirmado em R$ 1.989,23 (Lei 9.949/2026 e Tabelas Salariais da Transparência, que não publicam a GAC); DOM 9.228 com verificação anti-robô.",
+    "tipo": "fonte_primaria",
+    "prioridade": "media",
+    "resolvida": false
+  },
+  {
+    "id": "pend-fiscal-aracaju-lc139",
+    "carreira": "fiscal",
+    "orgao": "ISS-Aracaju",
+    "descricao": "Ler o texto oficial da LC 139/2014 (progressão entre letras A–P, dedicação exclusiva) e da Lei 3.550/2008 (percentual de mestrado). Tabela de 2026 confirmada (Lei 6.360/2026).",
+    "tipo": "fonte_primaria",
+    "prioridade": "media",
+    "resolvida": false
+  },
+  {
+    "id": "pend-fiscal-poa-1454",
+    "carreira": "fiscal",
+    "orgao": "ISS-Porto Alegre",
+    "descricao": "Confirmar a tabela do padrão AF após a Lei 14.706/2026 (+1,54% em dez/2026; valores atuais por cálculo) e se o art. 24 da LC 875/2020 exclui o AF do reajuste.",
+    "tipo": "fonte_primaria",
+    "prioridade": "baixa",
+    "resolvida": false
+  },
+  {
+    "id": "pend-fiscal-curitiba-portaria",
+    "carreira": "fiscal",
+    "orgao": "ISS-Curitiba",
+    "descricao": "Confirmar a Portaria SMGP 1112/2026 em domínio oficial (o PDF lido está em CDN) e acompanhar a regulamentação da produtividade interfederativa (0,30 × VB, art. 25, V, da Lei 16.199/2023) e os +9,14% de jan/2027.",
+    "tipo": "fato_futuro",
+    "prioridade": "media",
+    "resolvida": false
+  },
+  {
+    "id": "pend-fiscal-bh-gaaf",
+    "carreira": "fiscal",
+    "orgao": "ISS-BH",
+    "descricao": "Confirmar o teto de pontos da GAAF e o interstício da progressão por merecimento da Tributação (Lei 7.645/1999 compilada). Tabela mai/2026 confirmada (Lei 12.148/2026).",
+    "tipo": "fonte_primaria",
+    "prioridade": "baixa",
+    "resolvida": false
+  },
+  {
+    "id": "pend-fiscal-mg-gepi",
+    "carreira": "fiscal",
+    "orgao": "SEF-MG",
+    "descricao": "PL 5.234/2026 (novo ponto da GEPI = 0,03447% do vencimento I-A, ~R$ 23.879,67/mês no máximo) aprovado em 2º turno em 16/12/2026; aguarda sanção e publicação no Minas Gerais.",
+    "tipo": "fato_futuro",
+    "prioridade": "alta",
+    "resolvida": false
+  },
+  {
+    "id": "pend-fiscal-se-lc450",
+    "carreira": "fiscal",
+    "orgao": "SEFAZ-SE",
+    "descricao": "LC 450/2026 (reajuste de 4,26% do Auditor Fiscal Tributário): ler o texto (data de efeito e tabela publicada); ingresso e topo hoje são cálculo sobre o Anexo I da LC 283/2016. Valor da gratificação REV não levantado.",
+    "tipo": "fonte_primaria",
+    "prioridade": "media",
+    "resolvida": false
+  },
+  {
+    "id": "pend-fiscal-am-quota",
+    "carreira": "fiscal",
+    "orgao": "SEFAZ-AM",
+    "descricao": "Valor da quota da RPAF de nov/dez 2026 (portarias mensais GSEFAZ); último lido: R$ 21,0002 (out/2026, Portaria 0442/2026).",
+    "tipo": "variavel",
+    "prioridade": "baixa",
+    "resolvida": false
+  },
+  {
+    "id": "pend-fiscal-ma-ufr",
+    "carreira": "fiscal",
+    "orgao": "SEFAZ-MA",
+    "descricao": "Valor da UFR-MA 2026 (Lei 11.980/2023) para calcular a quota da Gratificação de Aumento de Produtividade (8,22 UFR-MA × até 1.510 quotas); reler art. 20 da Lei 9.664/2012 (interstício da progressão por tempo).",
+    "tipo": "fonte_primaria",
+    "prioridade": "media",
+    "resolvida": false
+  },
+  {
+    "id": "pend-fiscal-rr-tabela",
+    "carreira": "fiscal",
+    "orgao": "SEFAZ-RR",
+    "descricao": "Tabela oficial CGE-RR lida (base pré-RGA 2025: C1N1 R$ 2.964,39 a Esp N3 R$ 7.490,88); valores 2026 por cálculo (×1,05×1,065). Falta ler as leis da RGA 2025 e 2026 no DOE-RR e o valor atual do ponto da GEP.",
+    "tipo": "fonte_primaria",
+    "prioridade": "baixa",
+    "resolvida": false
+  },
+  {
+    "id": "pend-fiscal-ba-cet",
+    "carreira": "fiscal",
+    "orgao": "SEFAZ-BA",
+    "descricao": "Percentual e base da CET (Lei 6.932/1996) para o Auditor Fiscal.",
+    "tipo": "fonte_primaria",
+    "prioridade": "baixa",
+    "resolvida": false
+  },
+  {
+    "id": "pend-brb-analista-ti-topo",
+    "carreira": "financeira",
+    "orgao": "BRB",
+    "descricao": "Tabela do PCCR com os 48 padrões da carreira tecnológica (VP do padrão 48 de Analista de TI) não é publicada; o ACT 2026/2028 só fixa o piso (R$ 11.284,95) e remete ao interstício do PCCR. Pedir via SIC/LAI do BRB ou obter o normativo do PCCR e as regras de promoção entre classes.",
+    "tipo": "fonte_primaria",
+    "prioridade": "media",
+    "resolvida": false
+  },
+  {
+    "id": "pend-bnb-especialista-ti-topo",
+    "carreira": "financeira",
+    "orgao": "Banco do Nordeste (BNB)",
+    "descricao": "Tabela do PCR do Especialista Técnico (18 níveis) não publicada; valores oficiais só da nota de 06/12/2023 (R$ 6.556,92 / R$ 10.099,82). Obter tabela vigente (set/2026) e regras de promoção via LAI ou edital de TI futuro.",
+    "tipo": "fonte_primaria",
+    "prioridade": "media",
+    "resolvida": false
+  },
+  {
+    "id": "pend-banestes-analista-ti-topo",
+    "carreira": "financeira",
+    "orgao": "Banestes",
+    "descricao": "Tabela de níveis do PCS Banestes 2026 (Analista de TI) e regras de progressão não publicadas; o portal de Acesso à Informação traz um único valor por cargo (18/05/2026). Obter o PCS e a tabela via LAI.",
+    "tipo": "fonte_primaria",
+    "prioridade": "media",
+    "resolvida": false
+  },
+  {
+    "id": "pend-banrisul-tecnico-ti-topo",
+    "carreira": "financeira",
+    "orgao": "Banrisul",
+    "descricao": "Tabela do PCFS 2023 (trilha analista júnior/pleno/sênior de TI) e valor do último nível do cargo não publicados; vigente só o ordenado do Edital 1/2025. Obter via LAI/normativo interno.",
+    "tipo": "fonte_primaria",
+    "prioridade": "media",
+    "resolvida": false
+  },
+  {
+    "id": "pend-basa-ti-topo",
+    "carreira": "financeira",
+    "orgao": "Banco da Amazônia (BASA)",
+    "descricao": "Tabelas do PCS 2026 (carreira TI, 30 níveis) e do PCS/94 (TC1–TC12) não publicadas pelo banco; R$ 11.832,44 (TI nível 1) só em estudo do DIEESE. Obter Circular de Implantação/tabelas via LAI.",
+    "tipo": "fonte_primaria",
+    "prioridade": "media",
+    "resolvida": false
+  },
+  {
+    "id": "pend-bb-agente-ti-topo",
+    "carreira": "financeira",
+    "orgao": "Banco do Brasil",
+    "descricao": "Tabela de VP A-1 a A-12 vigente após o reajuste de set/2026 (4,60%) e VR das funções de TI (Assessor III/II/I TI, Especialista) não publicados; ACT 2026/2028 só define o interstício de 3%.",
+    "tipo": "fonte_primaria",
+    "prioridade": "media",
+    "resolvida": false
+  },
+  {
+    "id": "pend-caixa-tbn-ti-topo",
+    "carreira": "financeira",
+    "orgao": "Caixa Econômica Federal",
+    "descricao": "Tabela ESU 2008 (ref. 201 a 248) vigente após a sentença normativa de set/2026 está só na intranet (RH115, Anexo VIII); obter ref. 201 e ref. 248 em fonte oficial aberta ou via LAI, e a tabela do PFG.",
+    "tipo": "fonte_primaria",
+    "prioridade": "media",
+    "resolvida": false
+  },
+  {
+    "id": "pend-fiscal-cuiaba-cota",
+    "carreira": "fiscal",
+    "orgao": "ISS-Cuiabá",
+    "descricao": "Valor em reais da cota de Produtividade Fiscal (até 2.520 cotas) e do Esforço Coletivo (até 1.020 cotas) vigentes em 2026.",
+    "tipo": "variavel",
+    "prioridade": "media",
+    "resolvida": false
+  },
+  {
+    "id": "pend-fiscal-ce-coluna-affe",
+    "carreira": "fiscal",
+    "orgao": "SEFAZ-CE",
+    "descricao": "Decreto 37.318/2026 (Anexo IV) dá 1A R$ 16.251,18 na coluna Auditor-Fiscal 40h, mas o Edital 01/2026 traz R$ 16.136,64 (valor da coluna Adjunto/Assistente); confirmar a coluna aplicável ao AFFE da LC 371/2025.",
+    "tipo": "fonte_primaria",
+    "prioridade": "media",
+    "resolvida": false
+  }
+]
