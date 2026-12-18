@@ -41,17 +41,18 @@ Todo concurso e toda pendência têm `verificadoEm` (AAAA-MM-DD): a data da últ
 
 ## Rotina de atualização
 
-Executada todo dia por uma automação agendada, que abre um PR para revisão (nunca faz merge). Também vale quando a atualização for pedida no chat.
+Executada quando pedida no chat (`/atualizar` para o modo rápido ou `/atualizar completa`).
 
 1. Em `site/`, rodar `npm ci` (se faltar `node_modules`) e `npm run frescor`. A lista de vencidos é o ponto de partida.
-2. **Todo dia:**
+2. **Modo rápido:**
    - Conferir os concursos abertos e em andamento e os vencidos da lista: inscrições, retificações, prova, resultado, homologação e nomeações. Seguir o método acima (salário do cargo no edital, fonte de cada valor).
    - Procurar concursos novos com cargo ou área de TI nas carreiras em escopo: MCP PCI quando disponível e sempre busca na web (tribunais, TCEs, Senado, Câmara, BC, agências, Sefaz).
    - Atualizar `situacao`, datas e `verificadoEm` em `data/concursos.json`. Concurso novo exige um cargo existente em `data/cargos.json`; se o cargo não existir, criá-lo com tabela e fonte conforme o método.
-3. **Às segundas, além do diário:**
+3. **Modo completo (inclui o rápido):**
    - Pendências vencidas de `data/pendencias.json`: resolver (atualizar o dado e remover a pendência) ou atualizar `verificadoEm`.
    - Leis e tabelas: reajustes, leis novas da carreira e fontes de cargos vencidas (atualizar valores e `fonte.dataLeitura`).
    - Autorizados e previstos: portarias de autorização, PLOA e anúncios oficiais.
 4. **Quando sair** um novo Anexo IV (CSJT) ou um novo iGovTIC-JUD, rodar o importador correspondente em `scripts/`.
-5. Atualizar `atualizadoEm` em `data/perfil.json` e rodar `npm run build` em `site/`. Não abrir PR com build quebrado.
-6. Descrição do PR: o que mudou (concurso, cargo ou pendência), com a fonte e o grau (lei, edital, notícia, cálculo) de cada valor; o que foi conferido sem mudança; o que continua vencido e por quê. Sem nenhuma mudança além de `verificadoEm`, o PR ainda é aberto com o título "Conferência diária sem mudanças".
+5. Atualizar `atualizadoEm` em `data/perfil.json` e rodar `npm run build` em `site/`. Com o build quebrado, não commitar.
+6. Resumo no chat: o que mudou (concurso, cargo ou pendência), com a fonte e o grau (lei, edital, notícia, cálculo) de cada valor; o que foi conferido sem mudança; o que continua vencido e por quê.
+7. Commit e push na `master` (o push publica o painel), com uma mensagem que diga o modo e o que foi conferido, por exemplo "Atualização rápida: N concursos conferidos, X mudou de situação".

@@ -40,7 +40,7 @@ Cada concurso e cada pendência guardam `verificadoEm`, a data da última confer
 - conferência mais antiga que 3 dias (aberto), 7 (em andamento) ou 30 (autorizado, previsto, suspenso e pendências);
 - fonte do cargo lida há mais de 180 dias.
 
-O painel mostra no cabeçalho quantos itens estão vencidos e marca cada um com "A reconferir" (o motivo aparece ao passar o mouse). Uma automação agendada do Grok Build roda todo dia a rotina descrita em `AGENTS.md` e abre um PR com as mudanças e as fontes. O workflow `.github/workflows/pages.yml` valida o PR e publica depois do merge.
+O painel mostra no cabeçalho quantos itens estão vencidos e marca cada um com "A reconferir" (o motivo aparece ao passar o mouse). A atualização é feita sob demanda no chat com `/atualizar` (rápida) ou `/atualizar completa`, seguindo a rotina do `AGENTS.md`; o push na `master` publica o painel.
 
 Campos principais de cada cargo:
 
