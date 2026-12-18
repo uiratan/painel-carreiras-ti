@@ -9,8 +9,10 @@ import {
   LABELS_BASE,
   LABELS_CONFIANCA,
   LABELS_SELO_TRT,
+  pessoalTIC,
   simularRateio,
   type ResultadoTRT,
+  type ValorTIC,
 } from '../lib/trts';
 import { LABELS_SITUACAO } from '../lib/calculo';
 import { SeloSituacao } from './Badges';
@@ -19,7 +21,7 @@ interface Props {
   dados: DadosTRTs;
 }
 
-type Ordem = 'indicador' | 'autorizacoes' | 'nomeacoesAnalistas' | 'aposentadorias' | 'vagosTIC' | 'deficitTIC' | 'numero';
+type Ordem = 'indicador' | 'nomeadosTI' | 'servidoresTIC' | 'vagosTIC' | 'deficitTIC' | 'numero';
 type ModoGrafico = 'indicador' | 'autorizacoes' | 'nomeacoesAnalistas';
 
 const CORES_CONFIANCA = { alta: '#15803d', media: '#b45309', baixa: '#94a3b8' };
@@ -46,13 +48,22 @@ function valorOuLacuna(v: number | null | undefined, casas = 0) {
   return v === null || v === undefined ? <span className="muted">—</span> : formatNum(v, casas);
 }
 
+function CelulaTIC({ v }: { v: ValorTIC | null }) {
+  if (!v) return <span className="muted">—</span>;
+  return (
+    <>
+      {formatNum(v.valor, 0)}
+      {v.base && <div className="topo-meta">{v.base}</div>}
+    </>
+  );
+}
+
 function ordenar(lista: ResultadoTRT[], ordem: Ordem): ResultadoTRT[] {
   const chave = (r: ResultadoTRT): number | null => {
     if (ordem === 'indicador') return r.indicador;
-    if (ordem === 'autorizacoes') return r.autorizacoes;
-    if (ordem === 'nomeacoesAnalistas') return r.agregado?.nomeacoesAnalistasAno ?? null;
-    if (ordem === 'aposentadorias') return r.agregado?.aposentadoriasAno ?? null;
-    if (ordem === 'vagosTIC') return r.t.ticRelatorioGestao?.valor?.vagosTIC ?? null;
+    if (ordem === 'nomeadosTI') return r.t.nomeadosTI.valor;
+    if (ordem === 'servidoresTIC') return pessoalTIC(r.t).servidores?.valor ?? null;
+    if (ordem === 'vagosTIC') return pessoalTIC(r.t).vagos?.valor ?? null;
     if (ordem === 'deficitTIC') return deficitTIC(r.t)?.valor ?? null;
     return -r.t.numero;
   };
@@ -226,9 +237,9 @@ export function PainelTRTs({ dados }: Props) {
       <section className="card">
         <div className="card-header">
           <div>
-            <h2 className="card-title">Ranking dos 24 TRTs</h2>
+            <h2 className="card-title">Ranking dos 24 TRTs – TI</h2>
             <p className="card-subtitle">
-              Indicador = média anual de nomeações de TI na lista oficial do tribunal (até 3 anos); na falta, nomeados de TI do último concurso ÷ anos de validade; na falta, autorizações LOA × participação de TI nas nomeações. Clique na
+              Só dados de TI/TIC. Indicador = média anual de nomeações de TI na lista oficial do tribunal (até 3 anos); na falta, nomeados de TI do último concurso ÷ anos de validade; na falta, autorizações LOA × participação de TI nas nomeações. Dados gerais de cada TRT (todos os cargos) ficam no quadro seguinte. Clique na
               linha para ver fontes, notas e lacunas.
             </p>
           </div>
@@ -237,9 +248,8 @@ export function PainelTRTs({ dados }: Props) {
               <label htmlFor="trt-ord">Ordenar por</label>
               <select id="trt-ord" className="filter-input" value={ordem} onChange={(e) => setOrdem(e.target.value as Ordem)}>
                 <option value="indicador">Indicador de TI</option>
-                <option value="autorizacoes">Autorizações LOA</option>
-                <option value="nomeacoesAnalistas">Nomeações de Analistas/ano</option>
-                <option value="aposentadorias">Aposentadorias de Analistas/ano</option>
+                <option value="nomeadosTI">Nomeados de TI</option>
+                <option value="servidoresTIC">Servidores de TIC</option>
                 <option value="vagosTIC">Cargos de TIC vagos (RG 2025)</option>
                 <option value="deficitTIC">Déficit de TIC</option>
                 <option value="numero">Número do TRT</option>
@@ -265,21 +275,18 @@ export function PainelTRTs({ dados }: Props) {
         </div>
 
         <div className="table-wrap">
-          <table className="data-table">
+          <table className="data-table ranking-ti">
             <thead>
               <tr>
                 <th>TRT</th>
                 <th>Próximo concurso</th>
                 <th>Último concurso TI</th>
                 <th className="num">Nomeados TI</th>
-                <th className="num">Quadro TI</th>
                 <th className="num">Indicador TI/ano</th>
                 <th>Confiança</th>
-                <th className="num">Autoriz. {prov.ano}</th>
-                <th className="num" title="Analistas de todas as áreas (Anexo IV-a)">Nomeações Anal./ano*</th>
-                <th className="num" title="Analistas de todas as áreas (Anexo IV-a)">Aposent. Anal./ano*</th>
-                <th className="num" title="Analistas no padrão 13 (topo)">Padrão 13*</th>
-                <th className="num" title="Cargos de TIC vagos no Relatório de Gestão 2025 (Analista + Técnico)">Vagos TIC (RG 2025)</th>
+                <th className="num" title="Servidores de TIC no Relatório de Gestão 2025">Servidores TIC</th>
+                <th className="num" title="Mínimo do referencial da Res. CNJ 370/2021 (ENTIC-JUD) ou do CSJT">Mínimo TIC</th>
+                <th className="num" title="Cargos de TIC vagos no Relatório de Gestão 2025 (Analista + Técnico)">Vagos TIC</th>
                 <th className="num" title="Déficit de TIC em relação ao referencial da Res. CNJ 370/2021">Déficit TIC</th>
                 <th title="iGovTIC-JUD 2026, item 17.1">Quadro compatível (iGov 2026)</th>
               </tr>
@@ -323,7 +330,6 @@ export function PainelTRTs({ dados }: Props) {
                         )}
                       </td>
                       <td className="num">{valorOuLacuna(t.nomeadosTI.valor)}</td>
-                      <td className="num">{valorOuLacuna(t.quadroOcupadoTI.valor)}</td>
                       <td className="num">
                         <strong>{valorOuLacuna(r.indicador, 1)}</strong>
                         {r.base && <div className="topo-meta">{r.base === 'loa' ? 'LOA' : r.base === 'anexo_v' ? 'lista oficial' : 'histórico'}</div>}
@@ -331,26 +337,26 @@ export function PainelTRTs({ dados }: Props) {
                       <td>
                         <span className={`badge badge-conf-${r.confianca}`}>{LABELS_CONFIANCA[r.confianca]}</span>
                       </td>
-                      <td className="num">{valorOuLacuna(r.autorizacoes)}</td>
-                      <td className="num">{valorOuLacuna(r.agregado?.nomeacoesAnalistasAno ?? null, 1)}</td>
-                      <td className="num">{valorOuLacuna(r.agregado?.aposentadoriasAno ?? null, 1)}</td>
-                      <td className="num">{formatPct(r.agregado?.pctPadrao13 ?? null)}</td>
-                      <td className="num">{valorOuLacuna(t.ticRelatorioGestao?.valor?.vagosTIC ?? null)}</td>
+                      <td className="num">
+                        <CelulaTIC v={pessoalTIC(t).servidores} />
+                      </td>
+                      <td className="num">
+                        <CelulaTIC v={pessoalTIC(t).minimo} />
+                      </td>
+                      <td className="num">
+                        <CelulaTIC v={pessoalTIC(t).vagos} />
+                      </td>
                       <td className="num">
                         {(() => {
                           const d = deficitTIC(t);
                           const pct = t.ticRelatorioGestao?.valor?.deficitPct;
                           if (!d && pct != null) return <>{formatPct(pct)}<div className="topo-meta">do mínimo</div></>;
                           if (!d) return <span className="muted">—</span>;
+                          const meta = [d.base === 'forca' ? 'força de trabalho' : null, d.calculado ? 'cálculo' : null].filter(Boolean);
                           return (
                             <>
                               {formatNum(d.valor, 0)}
-                              {(d.calculado || d.base === 'forca') && (
-                                <div className="topo-meta">
-                                  {d.base === 'forca' ? 'força de trabalho' : ''}
-                                  {d.calculado ? `${d.base === 'forca' ? ', ' : ''}cálculo` : ''}
-                                </div>
-                              )}
+                              {meta.length > 0 && <div className="topo-meta">{meta.join(', ')}</div>}
                             </>
                           );
                         })()}
@@ -361,7 +367,7 @@ export function PainelTRTs({ dados }: Props) {
                     </tr>
                     {aberto && (
                       <tr>
-                        <td colSpan={14}>
+                        <td colSpan={11}>
                           <DetalheTRT r={r} anoProv={prov.ano} />
                         </td>
                       </tr>
@@ -373,23 +379,21 @@ export function PainelTRTs({ dados }: Props) {
           </table>
         </div>
         <p className="chart-legend-note">
-          * Colunas com asterisco vêm do Anexo IV-a consolidado pelo CSJT e somam Analistas de todas as áreas e
-          especialidades; servem de contexto, não entram no indicador de TI. Nomeações/ano = não estáveis ÷ 3 (estágio
-          probatório). Aposentadorias/ano = variação de aposentados em 2 a 4 anos, sem os pontos atípicos da série.
-        </p>
-        <p className="chart-legend-note">
-          As três últimas colunas usam só dados publicados em 2026. Vagos e déficit de TIC vêm do Relatório de Gestão 2025
-          de cada TRT e somam Analista e Técnico de TI, salvo quando o relatório separa (ver detalhe); déficit em relação ao
-          referencial mínimo da Res. CNJ 370/2021, declarado pelo tribunal ou calculado (necessários menos quadro). Quando só
-          há força de trabalho, ela inclui comissionados e terceirizados. Quadro compatível = resposta do item 17.1 do
-          iGovTIC-JUD 2026 (CNJ); a base de 2026 não publica os quantitativos de cargos.
+          Servidores, mínimo, vagos e déficit de TIC vêm do Relatório de Gestão 2025 de cada TRT e somam Analista e Técnico
+          de TI, salvo quando o relatório separa (ver detalhe). Mínimo = referencial da Res. CNJ 370/2021 (ENTIC-JUD) ou o
+          mínimo do CSJT, como o relatório declarar. Quando a célula diz "força de trabalho", o número inclui comissionados e
+          terceirizados; "só Analistas TI" é o quadro ocupado de Analista de TI de outra fonte oficial. Só entram dados
+          publicados em 2026; célula vazia = o relatório não informa. Os números declarados pelo TRT ao CNJ no iGovTIC-JUD
+          2024 aparecem apenas no detalhe, como referência histórica. Déficit declarado pelo tribunal ou calculado
+          (necessários menos quadro). Quadro compatível = resposta do item 17.1 do iGovTIC-JUD 2026 (CNJ); a base de 2026
+          não publica os quantitativos de cargos.
         </p>
       </section>
 
       <section className="card">
         <div className="card-header">
           <div>
-            <h2 className="card-title">Provimentos distribuídos pelo CSJT</h2>
+            <h2 className="card-title">Dados gerais dos TRTs (todos os cargos) e provimentos do CSJT</h2>
             <p className="card-subtitle">
               {prov.lei}: {prov.totalJT} reposições na Justiça do Trabalho ({prov.totalTST} TST, {prov.totalTRTs} TRTs). {prov.criterio}{' '}
               {prov.observacoes}
@@ -426,6 +430,9 @@ export function PainelTRTs({ dados }: Props) {
                 <th className="num">Cargos vagos (todos)</th>
                 <th className="num">Autoriz. {prov.ano}</th>
                 <th className="num">Simulação {prov.simulacao.ano} (cálculo)</th>
+                <th className="num" title="Analistas de todas as áreas (Anexo IV-a)">Nomeações Anal./ano*</th>
+                <th className="num" title="Analistas de todas as áreas (Anexo IV-a)">Aposent. Anal./ano*</th>
+                <th className="num" title="Analistas no padrão 13 (topo)">Padrão 13*</th>
                 <th>Observação</th>
               </tr>
             </thead>
@@ -434,6 +441,7 @@ export function PainelTRTs({ dados }: Props) {
                 .sort((a, b) => (simulacao.get(b.id) ?? 0) - (simulacao.get(a.id) ?? 0) || a.numero - b.numero)
                 .map((t) => {
                   const p = t.provimentoLOA.find((x) => x.ano === prov.ano);
+                  const ag = resultados.find((r) => r.t.id === t.id)?.agregado ?? null;
                   return (
                     <tr key={t.id}>
                       <td>TRT-{t.numero} ({t.uf.join('/')})</td>
@@ -441,6 +449,9 @@ export function PainelTRTs({ dados }: Props) {
                       <td className="num">{formatNum(t.cargosVagosTotal.valor, 0)}</td>
                       <td className="num">{formatNum(p?.autorizacoes ?? null, 0)}</td>
                       <td className="num">{formatNum(simulacao.get(t.id) ?? null, 0)}</td>
+                      <td className="num">{valorOuLacuna(ag?.nomeacoesAnalistasAno ?? null, 1)}</td>
+                      <td className="num">{valorOuLacuna(ag?.aposentadoriasAno ?? null, 1)}</td>
+                      <td className="num">{formatPct(ag?.pctPadrao13 ?? null)}</td>
                       <td className="muted">
                         {p?.motivo ?? ''}
                         {t.criacaoCargosTI
@@ -455,6 +466,11 @@ export function PainelTRTs({ dados }: Props) {
             </tbody>
           </table>
         </div>
+        <p className="chart-legend-note">
+          * Colunas com asterisco vêm do Anexo IV-a consolidado pelo CSJT e somam Analistas de todas as áreas e
+          especialidades; servem de contexto, não entram no indicador de TI. Nomeações/ano = não estáveis ÷ 3 (estágio
+          probatório). Aposentadorias/ano = variação de aposentados em 2 a 4 anos, sem os pontos atípicos da série.
+        </p>
       </section>
     </>
   );
@@ -587,6 +603,7 @@ function DetalheTIC2026({ t }: { t: Tribunal }) {
   const rg = t.ticRelatorioGestao;
   const v = rg?.valor;
   const ig = t.ticIgov2026;
+  const ig24 = t.ticIgov2024;
   const d = deficitTIC(t);
   const num = (x: number | null | undefined) => (x === null || x === undefined ? '—' : formatNum(x, 0));
   return (
@@ -638,6 +655,32 @@ function DetalheTIC2026({ t }: { t: Tribunal }) {
           <span className="muted">Relatório de Gestão 2025 sem números de TIC{rg?.detalhe ? ` (${rg.detalhe})` : ''}.</span>
           <SeloTRT fonte={rg?.fonte ?? null} />
         </div>
+      )}
+      {ig24 && (
+        <>
+          <h4>Histórico: iGovTIC-JUD 2024 (declarado pelo TRT ao CNJ, fora do quadro)</h4>
+          <LinhaMetrica
+            rotulo="Cargos de TIC: quadro / ocupados / vagos"
+            valor={`${num(ig24.quadroTIC)} / ${num(ig24.ocupados)} / ${num(ig24.vagos)}`}
+            fonte={ig24.fonte}
+            extra={`ocupados inclui comissionados · ${ig24.periodo}`}
+          />
+          <LinhaMetrica
+            rotulo="Cargos necessários (Guia da ENTIC-JUD)"
+            valor={num(ig24.necessarios)}
+            fonte={ig24.fonte}
+            extra={`usuários internos ${num(ig24.usuariosInternos)}, total de usuários de TIC ${num(ig24.turtic)}`}
+          />
+          {ig24.necessarios != null && ig24.quadroTIC != null && (
+            <LinhaMetrica
+              rotulo="Déficit de TIC em 2024"
+              valor={formatNum(ig24.necessarios - ig24.quadroTIC, 0)}
+              fonte={{ url: ig24.fonte.url, selo: 'calculo', descricao: 'Cargos necessários menos cargos do quadro, iGovTIC-JUD 2024' }}
+              extra="necessários menos quadro (cálculo)"
+            />
+          )}
+          {ig24.observacao && <p className="muted">{ig24.observacao}</p>}
+        </>
       )}
       {ig && (
         <>

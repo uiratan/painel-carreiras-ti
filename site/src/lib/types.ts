@@ -251,6 +251,20 @@ export interface TicRelatorioGestao {
   forcaTrabalhoMinima?: number | null;
 }
 
+/** Perguntas 9 a 15 do iGovTIC-JUD 2024 (CNJ), última base que publica quantitativos de TIC por órgão. */
+export interface TicIgov2024 {
+  quadroTIC: number | null;
+  necessarios: number | null;
+  /** Inclui servidores de TIC em cargos comissionados. */
+  ocupados: number | null;
+  vagos: number | null;
+  usuariosInternos: number | null;
+  turtic: number | null;
+  observacao: string | null;
+  periodo: string;
+  fonte: FonteTRT;
+}
+
 export interface ProvimentoLOA {
   ano: number;
   autorizacoes: number | null;
@@ -294,6 +308,7 @@ export interface Tribunal {
   analistasAnexoIV: { serie: PontoAnexoIV[]; fonte: FonteTRT };
   ticIgov2026?: TicIgov2026;
   ticRelatorioGestao?: MetricaTRT<TicRelatorioGestao>;
+  ticIgov2024?: TicIgov2024;
   notas: string[];
   lacunas: string[];
 }

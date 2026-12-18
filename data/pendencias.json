@@ -484,5 +484,32 @@
     "tipo": "fonte_primaria",
     "prioridade": "media",
     "resolvida": false
+  },
+  {
+    "id": "pend-tribunais-igovtic-2026-quantitativos",
+    "carreira": "tribunais",
+    "orgao": "CNJ (TRTs)",
+    "descricao": "Quantitativos de TIC do iGovTIC-JUD 2026 (Diagnóstico Complementar – Força de Trabalho de TIC, perguntas 9 a 15: cargos de TIC do quadro, necessários pelo referencial, ocupados, vagos, TUInt e TURTIC) foram coletados pelo CNJ, mas não constam da base publicada (CSV/XLSX) nem do painel. Pedir via Lei de Acesso à Informação ao CNJ, que tem a base dos 24 TRTs, ou a cada TRT.",
+    "tipo": "fonte_primaria",
+    "prioridade": "alta",
+    "resolvida": false
+  },
+  {
+    "id": "pend-tribunais-rg2025-tic",
+    "carreira": "tribunais",
+    "orgao": "TRTs",
+    "descricao": "Relatórios de Gestão 2025 sem números de pessoal de TIC: TRT-3, TRT-8, TRT-9, TRT-11, TRT-12, TRT-15, TRT-16, TRT-18, TRT-21 e TRT-23. TRT-10: relatório não lido (portal estrategia.trt10.jus.br fora do ar em 18/12/2026; tentar de novo). Cargos de TIC vagos só informados por TRT-2 (17), TRT-6 (3, todos de Técnico TI) e TRT-19 (1, Técnico TI).",
+    "tipo": "fonte_primaria",
+    "prioridade": "media",
+    "resolvida": false
+  },
+  {
+    "id": "pend-tribunais-tic-quantitativos-2024",
+    "carreira": "tribunais",
+    "orgao": "TRTs (pessoal de TIC)",
+    "descricao": "O quadro de TIC dos TRTs usa só dados publicados em 2026 (Relatórios de Gestão 2025); os que não informam pessoal de TIC ficam vazios. Os quantitativos do iGovTIC-JUD 2024 (evidências até maio/2024, última base do CNJ com números por órgão) aparecem só no detalhe, como histórico. Buscar números recentes em PDTIC, atas de comitês de TIC ou pedido via LAI aos TRTs sem dado. O TRT-12 declarou em 2024 91 cargos de TIC vagos com quadro de 64, valor incompatível e não usado.",
+    "tipo": "fonte_primaria",
+    "prioridade": "media",
+    "resolvida": false
   }
 ]

@@ -257,6 +257,30 @@ export function deficitTIC(t: Tribunal): DeficitTIC | null {
   return null;
 }
 
+export interface ValorTIC {
+  valor: number;
+  /** Rótulo curto da base quando não é o quadro permanente de TIC. */
+  base: string | null;
+}
+
+/**
+ * Pessoal de TIC para a tabela, só com dados publicados em 2026: Relatório de Gestão 2025 (servidores, depois força
+ * de trabalho) e, por último, Analistas de TI ocupados de outra fonte oficial.
+ */
+export function pessoalTIC(t: Tribunal): { servidores: ValorTIC | null; minimo: ValorTIC | null; vagos: ValorTIC | null } {
+  const v = t.ticRelatorioGestao?.valor;
+  let servidores: ValorTIC | null = null;
+  if (v?.quadroTIC != null) servidores = { valor: v.quadroTIC, base: null };
+  else if (v?.servidoresTIC != null) servidores = { valor: v.servidoresTIC, base: null };
+  else if (v?.forcaTrabalhoTotal != null) servidores = { valor: v.forcaTrabalhoTotal, base: 'força de trabalho' };
+  else if (t.quadroOcupadoTI.valor !== null) servidores = { valor: t.quadroOcupadoTI.valor, base: 'só Analistas TI' };
+  let minimo: ValorTIC | null = null;
+  if (v?.necessarios != null) minimo = { valor: v.necessarios, base: null };
+  else if (v?.forcaTrabalhoMinima != null) minimo = { valor: v.forcaTrabalhoMinima, base: 'força de trabalho' };
+  const vagos: ValorTIC | null = v?.vagosTIC != null ? { valor: v.vagosTIC, base: null } : null;
+  return { servidores, minimo, vagos };
+}
+
 export function formatNum(v: number | null, casas = 1): string {
   if (v === null || Number.isNaN(v)) return '—';
   return v.toLocaleString('pt-BR', { minimumFractionDigits: 0, maximumFractionDigits: casas });

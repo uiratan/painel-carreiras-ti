@@ -443,6 +443,37 @@
           "descricao": "CNJ – iGovTIC-JUD 2026, base até o nível de pergunta (autodeclarado e validado pelo CNJ)",
           "consultadoEm": "2026-12-18"
         }
+      },
+      "ticRelatorioGestao": {
+        "valor": {
+          "servidoresTIC": 109,
+          "necessarios": 141
+        },
+        "fonte": {
+          "url": "https://www.trt1.jus.br/documents/25104232/9f32e74f-34ce-c004-2580-5a3835589664",
+          "selo": "transparencia",
+          "descricao": "Relatório de Gestão 2025 do TRT, p. 86",
+          "consultadoEm": "2026-12-18"
+        },
+        "periodo": "exercício 2025",
+        "detalhe": "Atualmente, a área de TIC conta com 109 servidores da carreira especializada, quantitativo inferior ao mínimo de 141 estipulado pela Resolução CNJ nº 370/2021."
+      },
+      "ticIgov2024": {
+        "quadroTIC": 111,
+        "necessarios": 166,
+        "ocupados": 121,
+        "vagos": 0,
+        "usuariosInternos": 5127,
+        "turtic": 21734,
+        "observacao": null,
+        "periodo": "ciclo 2024 do iGovTIC-JUD (evidências de setembro de 2023 a maio de 2024)",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/wp-content/uploads/2024/11/igovtic-jud-2024-resultado-geral-2024-11-11-revisao-portal.csv",
+          "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
+          "selo": "csjt_cnj",
+          "descricao": "CNJ – iGovTIC-JUD 2024, resultado geral, perguntas 9 a 15 (autodeclarado pelo tribunal)",
+          "consultadoEm": "2026-12-18"
+        }
       }
     },
     {
@@ -851,6 +882,38 @@
           "descricao": "CNJ – iGovTIC-JUD 2026, base até o nível de pergunta (autodeclarado e validado pelo CNJ)",
           "consultadoEm": "2026-12-18"
         }
+      },
+      "ticRelatorioGestao": {
+        "valor": {
+          "vagosTIC": 17,
+          "forcaTrabalhoTotal": 211,
+          "forcaTrabalhoMinima": 256
+        },
+        "fonte": {
+          "url": "https://ww2.trt2.jus.br/fileadmin/contas_publicas/gestao/Relatorio_de_Gestao_2025.pdf",
+          "selo": "transparencia",
+          "descricao": "Relatório de Gestão 2025 do TRT, p. 182",
+          "consultadoEm": "2026-12-18"
+        },
+        "periodo": "exercício 2025",
+        "detalhe": "Um ponto crítico identificado é o déficit de servidores(as). Atualmente, a força de trabalho de TIC (211 pessoas) está abaixo do mínimo ideal calculado pelo CSJT (256 pessoas). Há 17 cargos vagos no quadro permanente, o que exige esforços contínuos em capacitação e otimização de recursos para suprir a demanda da transformação digital."
+      },
+      "ticIgov2024": {
+        "quadroTIC": 134,
+        "necessarios": 165,
+        "ocupados": 129,
+        "vagos": 5,
+        "usuariosInternos": 8227,
+        "turtic": 21237,
+        "observacao": null,
+        "periodo": "ciclo 2024 do iGovTIC-JUD (evidências de setembro de 2023 a maio de 2024)",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/wp-content/uploads/2024/11/igovtic-jud-2024-resultado-geral-2024-11-11-revisao-portal.csv",
+          "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
+          "selo": "csjt_cnj",
+          "descricao": "CNJ – iGovTIC-JUD 2024, resultado geral, perguntas 9 a 15 (autodeclarado pelo tribunal)",
+          "consultadoEm": "2026-12-18"
+        }
       }
     },
     {
@@ -1247,7 +1310,8 @@
       "lacunas": [
         "Não foi obtida relação nominal por especialidade nem cargos vagos de TI.",
         "A data de publicação da homologação no DOU não foi conferida; a validade inicial terminava em 17/02/2025, o que indica publicação em 17/02/2023.",
-        "proximoConcurso: fonte não oficial descartada; conferir em diário oficial."
+        "proximoConcurso: fonte não oficial descartada; conferir em diário oficial.",
+        "Relatório de Gestão 2025 sem números de TIC: Relatório não informa TIC em números absolutos. A seção 5.1.5, de gestão de TIC (pp. 134–139), não tem dado de pessoal. Os únicos números são um percentual que soma TIC com a Escola Judicial (p. 58) e o total geral 'Em 31/12/2025 havia 432 cargos vagos de servidores sem autorização para nomeação' (p. 75), que não é específico de TIC."
       ],
       "ticIgov2026": {
         "item171": "Não",
@@ -1262,6 +1326,34 @@
           "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
           "selo": "csjt_cnj",
           "descricao": "CNJ – iGovTIC-JUD 2026, base até o nível de pergunta (autodeclarado e validado pelo CNJ)",
+          "consultadoEm": "2026-12-18"
+        }
+      },
+      "ticRelatorioGestao": {
+        "valor": null,
+        "fonte": {
+          "url": "https://portal.trt3.jus.br/internet/transparencia/prestacao-de-contas-ordinaria-anual-1/relatorio-de-gestao-in-tcu-n-84-2020-art-8o-inc-iii/prestacao-de-contas-ordinaria-anual/2025.pdf/@@download/file",
+          "selo": "transparencia",
+          "descricao": "Relatório de Gestão 2025 do TRT, p. 58",
+          "consultadoEm": "2026-12-18"
+        },
+        "periodo": "exercício 2025",
+        "detalhe": "Relatório não informa TIC em números absolutos. A seção 5.1.5, de gestão de TIC (pp. 134–139), não tem dado de pessoal. Os únicos números são um percentual que soma TIC com a Escola Judicial (p. 58) e o total geral 'Em 31/12/2025 havia 432 cargos vagos de servidores sem autorização para nomeação' (p. 75), que não é específico de TIC."
+      },
+      "ticIgov2024": {
+        "quadroTIC": 130,
+        "necessarios": 144,
+        "ocupados": 123,
+        "vagos": 7,
+        "usuariosInternos": 5746,
+        "turtic": 14259,
+        "observacao": null,
+        "periodo": "ciclo 2024 do iGovTIC-JUD (evidências de setembro de 2023 a maio de 2024)",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/wp-content/uploads/2024/11/igovtic-jud-2024-resultado-geral-2024-11-11-revisao-portal.csv",
+          "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
+          "selo": "csjt_cnj",
+          "descricao": "CNJ – iGovTIC-JUD 2024, resultado geral, perguntas 9 a 15 (autodeclarado pelo tribunal)",
           "consultadoEm": "2026-12-18"
         }
       }
@@ -1683,6 +1775,37 @@
           "descricao": "CNJ – iGovTIC-JUD 2026, base até o nível de pergunta (autodeclarado e validado pelo CNJ)",
           "consultadoEm": "2026-12-18"
         }
+      },
+      "ticRelatorioGestao": {
+        "valor": {
+          "servidoresTIC": 106,
+          "forcaTrabalhoTotal": 144
+        },
+        "fonte": {
+          "url": "https://www.trt4.jus.br/portais/media/503576091/Relat%C3%B3rio%202025_vers%C3%A3o%20final.pdf",
+          "selo": "transparencia",
+          "descricao": "Relatório de Gestão 2025 do TRT, p. 54",
+          "consultadoEm": "2026-12-18"
+        },
+        "periodo": "exercício 2025",
+        "detalhe": "[Infográfico SGTI – QUEM SOMOS] 106 Servidores(as) ocupantes de cargos com especialidade TI; 31 Servidores(as) ocupantes de cargos de outras áreas; 12 Terceirizados(as); Quadro Especializado: 144 Pessoas"
+      },
+      "ticIgov2024": {
+        "quadroTIC": 106,
+        "necessarios": 128,
+        "ocupados": 99,
+        "vagos": 7,
+        "usuariosInternos": 4322,
+        "turtic": 9740,
+        "observacao": null,
+        "periodo": "ciclo 2024 do iGovTIC-JUD (evidências de setembro de 2023 a maio de 2024)",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/wp-content/uploads/2024/11/igovtic-jud-2024-resultado-geral-2024-11-11-revisao-portal.csv",
+          "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
+          "selo": "csjt_cnj",
+          "descricao": "CNJ – iGovTIC-JUD 2024, resultado geral, perguntas 9 a 15 (autodeclarado pelo tribunal)",
+          "consultadoEm": "2026-12-18"
+        }
       }
     },
     {
@@ -2089,6 +2212,36 @@
           "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
           "selo": "csjt_cnj",
           "descricao": "CNJ – iGovTIC-JUD 2026, base até o nível de pergunta (autodeclarado e validado pelo CNJ)",
+          "consultadoEm": "2026-12-18"
+        }
+      },
+      "ticRelatorioGestao": {
+        "valor": {
+          "servidoresTIC": 110
+        },
+        "fonte": {
+          "url": "https://www.trt5.jus.br/sites/default/files/sistema/documentos/2026-03/relatorio_de_gestao_2025_0.pdf",
+          "selo": "transparencia",
+          "descricao": "Relatório de Gestão 2025 do TRT, p. 394",
+          "consultadoEm": "2026-12-18"
+        },
+        "periodo": "exercício 2025",
+        "detalhe": "Considerando-se os servidores da Área Judiciária de 1º e 2º Graus, Área Administrativa, Tecnologia da Informação e Escola Judicial, o TRT5 possui um total de 2.225 servidores, assim distribuídos: [...] TIC ** (110) [...] ** Unidades que não compõem o percentual descrito no caput do artigo 11 da Resolução CNJ Nº 219/2016, sendo que o quadro de pessoal da área de tecnologia da informação o tribunal deve observar o disposto na Resolução CNJ Nº 370/2021"
+      },
+      "ticIgov2024": {
+        "quadroTIC": 87,
+        "necessarios": 131,
+        "ocupados": 84,
+        "vagos": 3,
+        "usuariosInternos": 5070,
+        "turtic": 10037,
+        "observacao": null,
+        "periodo": "ciclo 2024 do iGovTIC-JUD (evidências de setembro de 2023 a maio de 2024)",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/wp-content/uploads/2024/11/igovtic-jud-2024-resultado-geral-2024-11-11-revisao-portal.csv",
+          "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
+          "selo": "csjt_cnj",
+          "descricao": "CNJ – iGovTIC-JUD 2024, resultado geral, perguntas 9 a 15 (autodeclarado pelo tribunal)",
           "consultadoEm": "2026-12-18"
         }
       }
@@ -2503,6 +2656,36 @@
           "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
           "selo": "csjt_cnj",
           "descricao": "CNJ – iGovTIC-JUD 2026, base até o nível de pergunta (autodeclarado e validado pelo CNJ)",
+          "consultadoEm": "2026-12-18"
+        }
+      },
+      "ticRelatorioGestao": {
+        "valor": {
+          "vagosTIC": 3
+        },
+        "fonte": {
+          "url": "https://www.trt6.jus.br/portal/sites/default/files/documents/relatorio_2025_final_1.pdf",
+          "selo": "transparencia",
+          "descricao": "Relatório de Gestão 2025 do TRT, p. 137",
+          "consultadoEm": "2026-12-18"
+        },
+        "periodo": "exercício 2025",
+        "detalhe": "Em relação ao quadro especializado de TIC, atualmente, a força de trabalho em TIC do Tribunal corresponde a apenas 75,23% do referencial mínimo estabelecido pela ENTIC-JUD 2021-2026. [...] foi realizada análise de rotatividade dos(as) servidores(as) de TIC do quadro permanente, a qual apurou que, no período de três anos, existiram cinco desligamentos decorrentes de posse em cargo inacumulável e um por exoneração a pedido. Ainda, há três cargos de Técnico Judiciário com especialidade em Tecnologia da Informação que estão vagos em decorrência de aposentadoria e falecimento - porém sem autorização de provimento pelo CSJT, por questões de restrição orçamentária."
+      },
+      "ticIgov2024": {
+        "quadroTIC": 79,
+        "necessarios": 105,
+        "ocupados": 64,
+        "vagos": 3,
+        "usuariosInternos": 2626,
+        "turtic": 6121,
+        "observacao": null,
+        "periodo": "ciclo 2024 do iGovTIC-JUD (evidências de setembro de 2023 a maio de 2024)",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/wp-content/uploads/2024/11/igovtic-jud-2024-resultado-geral-2024-11-11-revisao-portal.csv",
+          "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
+          "selo": "csjt_cnj",
+          "descricao": "CNJ – iGovTIC-JUD 2024, resultado geral, perguntas 9 a 15 (autodeclarado pelo tribunal)",
           "consultadoEm": "2026-12-18"
         }
       }
@@ -2926,6 +3109,37 @@
           "descricao": "CNJ – iGovTIC-JUD 2026, base até o nível de pergunta (autodeclarado e validado pelo CNJ)",
           "consultadoEm": "2026-12-18"
         }
+      },
+      "ticRelatorioGestao": {
+        "valor": {
+          "servidoresTIC": 52,
+          "deficit": 44
+        },
+        "fonte": {
+          "url": "https://www.trt7.jus.br/files/transparencia/estatistica_relatorio_desempenho/relatorios_de_gestao/2025/trt7_relatorio_de_gestao_2025.pdf",
+          "selo": "transparencia",
+          "descricao": "Relatório de Gestão 2025 do TRT, p. 79",
+          "consultadoEm": "2026-12-18"
+        },
+        "periodo": "exercício 2025",
+        "detalhe": "52 servidores especializados em TIC lotados na SETIC 44 cargos é o déficit atual no quadro. (REF: Resolução CNJ nº 370/2021)"
+      },
+      "ticIgov2024": {
+        "quadroTIC": 48,
+        "necessarios": 93,
+        "ocupados": 50,
+        "vagos": 0,
+        "usuariosInternos": 2021,
+        "turtic": 4467,
+        "observacao": null,
+        "periodo": "ciclo 2024 do iGovTIC-JUD (evidências de setembro de 2023 a maio de 2024)",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/wp-content/uploads/2024/11/igovtic-jud-2024-resultado-geral-2024-11-11-revisao-portal.csv",
+          "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
+          "selo": "csjt_cnj",
+          "descricao": "CNJ – iGovTIC-JUD 2024, resultado geral, perguntas 9 a 15 (autodeclarado pelo tribunal)",
+          "consultadoEm": "2026-12-18"
+        }
       }
     },
     {
@@ -3327,7 +3541,8 @@
         "Edital nº 2/2026 (DOU-3 de 08/10/2026, p. 191): no concurso de 2026, as vagas de Analista de TI serão providas exclusivamente em Belém/PA; só os cargos 01, 02, 21 e 24 escolhem cidade."
       ],
       "lacunas": [
-        "Os anexos da Res. CNJ 102 publicados (I e II) não separam especialidade. Quadro ocupado, cargos vagos e vacâncias de Analista TI não localizados."
+        "Os anexos da Res. CNJ 102 publicados (I e II) não separam especialidade. Quadro ocupado, cargos vagos e vacâncias de Analista TI não localizados.",
+        "Relatório de Gestão 2025 sem números de TIC: O relatório não informa quadro, vagos, déficit nem referencial de TIC. A única informação de pessoal de TI é 1 posse de Analista Judiciário de TI em 2025 (página 50 do PDF), que não corresponde a nenhum campo pedido. Na página 46 do PDF há números gerais, não de TIC: 'Ao final do exercício, este Tribunal contava com um total de 95 (noventa e cinco) cargos de servidores vagos sem autorização para provimento.' A seção de TIC (SETIN, páginas 62 a 66) traz apenas orçamento e contratações."
       ],
       "ticIgov2026": {
         "item171": "Não",
@@ -3342,6 +3557,34 @@
           "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
           "selo": "csjt_cnj",
           "descricao": "CNJ – iGovTIC-JUD 2026, base até o nível de pergunta (autodeclarado e validado pelo CNJ)",
+          "consultadoEm": "2026-12-18"
+        }
+      },
+      "ticRelatorioGestao": {
+        "valor": null,
+        "fonte": {
+          "url": "https://www.trt8.jus.br/sites/portal/files/pdfs/relatorio_de_gestao/relatorio_de_gestao_2025_id52763.pdf",
+          "selo": "transparencia",
+          "descricao": "Relatório de Gestão 2025 do TRT, p. 50",
+          "consultadoEm": "2026-12-18"
+        },
+        "periodo": "exercício 2025",
+        "detalhe": "O relatório não informa quadro, vagos, déficit nem referencial de TIC. A única informação de pessoal de TI é 1 posse de Analista Judiciário de TI em 2025 (página 50 do PDF), que não corresponde a nenhum campo pedido. Na página 46 do PDF há números gerais, não de TIC: 'Ao final do exercício, este Tribunal contava com um total de 95 (noventa e cinco) cargos de servidores vagos sem autorização para provimento.' A seção de TIC (SETIN, páginas 62 a 66) traz apenas orçamento e contratações."
+      },
+      "ticIgov2024": {
+        "quadroTIC": 63,
+        "necessarios": 94,
+        "ocupados": 72,
+        "vagos": 3,
+        "usuariosInternos": 2178,
+        "turtic": 4641,
+        "observacao": null,
+        "periodo": "ciclo 2024 do iGovTIC-JUD (evidências de setembro de 2023 a maio de 2024)",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/wp-content/uploads/2024/11/igovtic-jud-2024-resultado-geral-2024-11-11-revisao-portal.csv",
+          "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
+          "selo": "csjt_cnj",
+          "descricao": "CNJ – iGovTIC-JUD 2024, resultado geral, perguntas 9 a 15 (autodeclarado pelo tribunal)",
           "consultadoEm": "2026-12-18"
         }
       }
@@ -3729,7 +3972,8 @@
       "lacunas": [
         "Não obtive número de Analistas TI nomeados do concurso 2015, porque a página oficial só busca por nome.",
         "Não abri a homologação e a validade do concurso 2015.",
-        "A página 'transparenciaCargo' é dinâmica e não foi lida. Quadro ocupado e cargos vagos de TI não localizados."
+        "A página 'transparenciaCargo' é dinâmica e não foi lida. Quadro ocupado e cargos vagos de TI não localizados.",
+        "Relatório de Gestão 2025 sem números de TIC: O relatório não informa números de pessoal de TIC. Na página 76 do PDF há o quadro geral, sem TIC: '2478 cargos de servidores [...] Até 31 de dezembro de 2025 havia 220 cargos vagos, dos quais 47 são de analista judiciário'. A seção de TIC (páginas 88 a 90) traz apenas iGovTIC-JUD e orçamento. O PDF foi localizado pela página de Relatórios de Gestão do portal (paginaDownload.xhtml?id=1481)."
       ],
       "ticIgov2026": {
         "item171": "Não",
@@ -3744,6 +3988,34 @@
           "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
           "selo": "csjt_cnj",
           "descricao": "CNJ – iGovTIC-JUD 2026, base até o nível de pergunta (autodeclarado e validado pelo CNJ)",
+          "consultadoEm": "2026-12-18"
+        }
+      },
+      "ticRelatorioGestao": {
+        "valor": null,
+        "fonte": {
+          "url": "https://www.trt9.jus.br/portal/arquivos/9017291",
+          "selo": "transparencia",
+          "descricao": "Relatório de Gestão 2025 do TRT",
+          "consultadoEm": "2026-12-18"
+        },
+        "periodo": "exercício 2025",
+        "detalhe": "O relatório não informa números de pessoal de TIC. Na página 76 do PDF há o quadro geral, sem TIC: '2478 cargos de servidores [...] Até 31 de dezembro de 2025 havia 220 cargos vagos, dos quais 47 são de analista judiciário'. A seção de TIC (páginas 88 a 90) traz apenas iGovTIC-JUD e orçamento. O PDF foi localizado pela página de Relatórios de Gestão do portal (paginaDownload.xhtml?id=1481)."
+      },
+      "ticIgov2024": {
+        "quadroTIC": 108,
+        "necessarios": 139,
+        "ocupados": 128,
+        "vagos": 2,
+        "usuariosInternos": 3459,
+        "turtic": 12801,
+        "observacao": null,
+        "periodo": "ciclo 2024 do iGovTIC-JUD (evidências de setembro de 2023 a maio de 2024)",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/wp-content/uploads/2024/11/igovtic-jud-2024-resultado-geral-2024-11-11-revisao-portal.csv",
+          "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
+          "selo": "csjt_cnj",
+          "descricao": "CNJ – iGovTIC-JUD 2024, resultado geral, perguntas 9 a 15 (autodeclarado pelo tribunal)",
           "consultadoEm": "2026-12-18"
         }
       }
@@ -4159,7 +4431,8 @@
         "O TRT-10 não menciona o PL 7.927/2014 nas fontes consultadas."
       ],
       "lacunas": [
-        "O relatório de gestão de pessoas (link 'cargos vagos' do CSJT) não traz especialidade. Quadro ocupado e cargos vagos de Analista TI não localizados."
+        "O relatório de gestão de pessoas (link 'cargos vagos' do CSJT) não traz especialidade. Quadro ocupado e cargos vagos de Analista TI não localizados.",
+        "Relatório de Gestão 2025 sem números de TIC: Relatório 2025 não localizado no portal. O portal oficial lista o 'Relatório de Gestão 2025' em https://estrategia.trt10.jus.br/governanca/relatorios-de-resultados.html, mas o subdomínio estrategia.trt10.jus.br retornou 504 do CloudFront em todas as tentativas, por curl e pelo navegador, e 403 pelo WebFetch. O Wayback Machine não tem o PDF de 2025. As páginas de transparência em www.trt10.jus.br apenas redirecionam para esse subdomínio. É preciso tentar de novo mais tarde."
       ],
       "ticIgov2026": {
         "item171": null,
@@ -4174,6 +4447,29 @@
           "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
           "selo": "csjt_cnj",
           "descricao": "CNJ – iGovTIC-JUD 2026, base até o nível de pergunta (autodeclarado e validado pelo CNJ)",
+          "consultadoEm": "2026-12-18"
+        }
+      },
+      "ticRelatorioGestao": {
+        "valor": null,
+        "fonte": null,
+        "periodo": "exercício 2025",
+        "detalhe": "Relatório 2025 não localizado no portal. O portal oficial lista o 'Relatório de Gestão 2025' em https://estrategia.trt10.jus.br/governanca/relatorios-de-resultados.html, mas o subdomínio estrategia.trt10.jus.br retornou 504 do CloudFront em todas as tentativas, por curl e pelo navegador, e 403 pelo WebFetch. O Wayback Machine não tem o PDF de 2025. As páginas de transparência em www.trt10.jus.br apenas redirecionam para esse subdomínio. É preciso tentar de novo mais tarde."
+      },
+      "ticIgov2024": {
+        "quadroTIC": 44,
+        "necessarios": 99,
+        "ocupados": 50,
+        "vagos": 0,
+        "usuariosInternos": 1722,
+        "turtic": 5229,
+        "observacao": null,
+        "periodo": "ciclo 2024 do iGovTIC-JUD (evidências de setembro de 2023 a maio de 2024)",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/wp-content/uploads/2024/11/igovtic-jud-2024-resultado-geral-2024-11-11-revisao-portal.csv",
+          "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
+          "selo": "csjt_cnj",
+          "descricao": "CNJ – iGovTIC-JUD 2024, resultado geral, perguntas 9 a 15 (autodeclarado pelo tribunal)",
           "consultadoEm": "2026-12-18"
         }
       }
@@ -4571,7 +4867,8 @@
       "lacunas": [
         "Não há Anexo V posterior a março de 2024 na listagem pública. O quadro atual não foi confirmado.",
         "A planilha de nomeados não traz data do ato. Não deu para distribuir as nomeações por ano.",
-        "Cargos vagos de TI e vacâncias por especialidade não localizados."
+        "Cargos vagos de TI e vacâncias por especialidade não localizados.",
+        "Relatório de Gestão 2025 sem números de TIC: O relatório não informa quadro, vagos, déficit, servidores ou mínimo de TIC. O único número de TIC é a rotatividade da SETIC, de 32,31% em 2025 (página 139 do PDF), que não corresponde a nenhum campo pedido. Na página 151 do PDF, o relatório diz apenas que, 'Para a área de tecnologia da informação, adota-se o público interno e externo atendido, conforme disposto na Resolução do Conselho Nacional de Justiça de n.º 370/2021', sem números. Na página 190 do PDF, a matriz de riscos de TIC cita 'Déficit de Capital Humano', também sem números. O PDF está na Biblioteca Digital oficial do TRT-11 (bd.trt11.jus.br), com link a partir de Transparência > Auditoria e Prestação de Contas."
       ],
       "ticIgov2026": {
         "item171": "Não",
@@ -4586,6 +4883,34 @@
           "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
           "selo": "csjt_cnj",
           "descricao": "CNJ – iGovTIC-JUD 2026, base até o nível de pergunta (autodeclarado e validado pelo CNJ)",
+          "consultadoEm": "2026-12-18"
+        }
+      },
+      "ticRelatorioGestao": {
+        "valor": null,
+        "fonte": {
+          "url": "https://bd.trt11.jus.br/xmlui/bitstream/handle/bdtrt11/839443/Relat%c3%b3rio_de_Gest%c3%a3o_2025_para_publica%c3%a7%c3%a3o_portalTRT11.pdf?sequence=1&isAllowed=y",
+          "selo": "transparencia",
+          "descricao": "Relatório de Gestão 2025 do TRT, p. 139",
+          "consultadoEm": "2026-12-18"
+        },
+        "periodo": "exercício 2025",
+        "detalhe": "O relatório não informa quadro, vagos, déficit, servidores ou mínimo de TIC. O único número de TIC é a rotatividade da SETIC, de 32,31% em 2025 (página 139 do PDF), que não corresponde a nenhum campo pedido. Na página 151 do PDF, o relatório diz apenas que, 'Para a área de tecnologia da informação, adota-se o público interno e externo atendido, conforme disposto na Resolução do Conselho Nacional de Justiça de n.º 370/2021', sem números. Na página 190 do PDF, a matriz de riscos de TIC cita 'Déficit de Capital Humano', também sem números. O PDF está na Biblioteca Digital oficial do TRT-11 (bd.trt11.jus.br), com link a partir de Transparência > Auditoria e Prestação de Contas."
+      },
+      "ticIgov2024": {
+        "quadroTIC": 54,
+        "necessarios": 66,
+        "ocupados": 47,
+        "vagos": 11,
+        "usuariosInternos": 1053,
+        "turtic": 2364,
+        "observacao": null,
+        "periodo": "ciclo 2024 do iGovTIC-JUD (evidências de setembro de 2023 a maio de 2024)",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/wp-content/uploads/2024/11/igovtic-jud-2024-resultado-geral-2024-11-11-revisao-portal.csv",
+          "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
+          "selo": "csjt_cnj",
+          "descricao": "CNJ – iGovTIC-JUD 2024, resultado geral, perguntas 9 a 15 (autodeclarado pelo tribunal)",
           "consultadoEm": "2026-12-18"
         }
       }
@@ -4994,7 +5319,8 @@
         "O vago de TI existente não tem autorização de provimento do CSJT. A nomeação depende de autorização e de remoção interna prévia (Portaria PRESI 164/2017)."
       ],
       "lacunas": [
-        "O TRT-12 diz publicar as vacâncias só no DEJT, sem consolidado por especialidade. Vacâncias de TI não contadas."
+        "O TRT-12 diz publicar as vacâncias só no DEJT, sem consolidado por especialidade. Vacâncias de TI não contadas.",
+        "Relatório de Gestão 2025 sem números de TIC: O relatório não informa números de pessoal de TIC. A seção 4.8, de Gestão de TIC (páginas 65 a 67 do PDF), traz governança, iGovTIC-JUD e orçamento. Na página 54 do PDF há apenas o déficit geral: 'O déficit existente em 31 de dezembro de 2025 era de 4 cargos de magistrados e 143 de servidores.' O PDF foi localizado em https://portal.trt12.jus.br/in84_page1 (Prestação de contas)."
       ],
       "ticIgov2026": {
         "item171": "Não",
@@ -5009,6 +5335,34 @@
           "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
           "selo": "csjt_cnj",
           "descricao": "CNJ – iGovTIC-JUD 2026, base até o nível de pergunta (autodeclarado e validado pelo CNJ)",
+          "consultadoEm": "2026-12-18"
+        }
+      },
+      "ticRelatorioGestao": {
+        "valor": null,
+        "fonte": {
+          "url": "https://portal.trt12.jus.br/sites/default/files/2026-03/Relat%C3%B3rio%20Gest%C3%A3o%20-%20Vers%C3%A3o%20final%20publica%C3%A7%C3%A3o.pdf",
+          "selo": "transparencia",
+          "descricao": "Relatório de Gestão 2025 do TRT",
+          "consultadoEm": "2026-12-18"
+        },
+        "periodo": "exercício 2025",
+        "detalhe": "O relatório não informa números de pessoal de TIC. A seção 4.8, de Gestão de TIC (páginas 65 a 67 do PDF), traz governança, iGovTIC-JUD e orçamento. Na página 54 do PDF há apenas o déficit geral: 'O déficit existente em 31 de dezembro de 2025 era de 4 cargos de magistrados e 143 de servidores.' O PDF foi localizado em https://portal.trt12.jus.br/in84_page1 (Prestação de contas)."
+      },
+      "ticIgov2024": {
+        "quadroTIC": 64,
+        "necessarios": 130,
+        "ocupados": 77,
+        "vagos": null,
+        "usuariosInternos": 2200,
+        "turtic": 10347,
+        "observacao": "O TRT-12 declarou 91 cargos vagos com quadro de 64 e 77 ocupados; o número de vagos é incompatível com os demais e não foi usado.",
+        "periodo": "ciclo 2024 do iGovTIC-JUD (evidências de setembro de 2023 a maio de 2024)",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/wp-content/uploads/2024/11/igovtic-jud-2024-resultado-geral-2024-11-11-revisao-portal.csv",
+          "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
+          "selo": "csjt_cnj",
+          "descricao": "CNJ – iGovTIC-JUD 2024, resultado geral, perguntas 9 a 15 (autodeclarado pelo tribunal)",
           "consultadoEm": "2026-12-18"
         }
       }
@@ -5405,6 +5759,38 @@
           "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
           "selo": "csjt_cnj",
           "descricao": "CNJ – iGovTIC-JUD 2026, base até o nível de pergunta (autodeclarado e validado pelo CNJ)",
+          "consultadoEm": "2026-12-18"
+        }
+      },
+      "ticRelatorioGestao": {
+        "valor": {
+          "dataBase": "2025-05",
+          "servidoresTIC": 67,
+          "necessarios": 81
+        },
+        "fonte": {
+          "url": "https://www.trt13.jus.br/transparencia/relatorio-de-gestao/relatorio-de-gestao-2025/relatorio-de-gestao-exercicio-2025.pdf/view",
+          "selo": "transparencia",
+          "descricao": "Relatório de Gestão 2025 do TRT, p. 90",
+          "consultadoEm": "2026-12-18"
+        },
+        "periodo": "exercício 2025",
+        "detalhe": "Quanto ao pessoal de TIC, atualmente, há carência de servidores especializados. [...] Resolução CNJ n.º 370/2021. Segundo o normativo, considerando a coleta realizada em maio de 2025, de 1.213 usuários internos e 19.960 externos, são necessários no mínimo 81 servidores de TIC do quadro permanente, mas temos apenas 67 lotados efetivamente na SETIC. É de extrema importância o suprimento desse déficit por meio de novas nomeações [...]"
+      },
+      "ticIgov2024": {
+        "quadroTIC": 70,
+        "necessarios": 76,
+        "ocupados": 64,
+        "vagos": 6,
+        "usuariosInternos": 1218,
+        "turtic": 2880,
+        "observacao": null,
+        "periodo": "ciclo 2024 do iGovTIC-JUD (evidências de setembro de 2023 a maio de 2024)",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/wp-content/uploads/2024/11/igovtic-jud-2024-resultado-geral-2024-11-11-revisao-portal.csv",
+          "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
+          "selo": "csjt_cnj",
+          "descricao": "CNJ – iGovTIC-JUD 2024, resultado geral, perguntas 9 a 15 (autodeclarado pelo tribunal)",
           "consultadoEm": "2026-12-18"
         }
       }
@@ -5818,6 +6204,37 @@
           "descricao": "CNJ – iGovTIC-JUD 2026, base até o nível de pergunta (autodeclarado e validado pelo CNJ)",
           "consultadoEm": "2026-12-18"
         }
+      },
+      "ticRelatorioGestao": {
+        "valor": {
+          "servidoresTIC": 58,
+          "forcaTrabalhoTotal": 64
+        },
+        "fonte": {
+          "url": "https://files.trt14.jus.br/portal/public/rel-prest-contas-2026-03/050%20-%20RELAT%C3%93RIO%20-%20Relat%C3%B3rio%20de%20Gest%C3%A3o%202025_compressed.pdf",
+          "selo": "transparencia",
+          "descricao": "Relatório de Gestão 2025 do TRT, p. 51",
+          "consultadoEm": "2026-12-18"
+        },
+        "periodo": "exercício 2025",
+        "detalhe": "Em 2025, a SETIC atuou em conformidade com a ENTICJUD Resolução CNJ 370/2021) [...] A força de trabalho atual é composta por 64 profissionais 58 servidores(as) e 6 terceirizados(as). Os principais desafios enfrentados foram: ● Déficit de pessoal em relação ao recomendado pelo CNJ."
+      },
+      "ticIgov2024": {
+        "quadroTIC": 55,
+        "necessarios": 69,
+        "ocupados": 54,
+        "vagos": 1,
+        "usuariosInternos": 1365,
+        "turtic": 2509,
+        "observacao": null,
+        "periodo": "ciclo 2024 do iGovTIC-JUD (evidências de setembro de 2023 a maio de 2024)",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/wp-content/uploads/2024/11/igovtic-jud-2024-resultado-geral-2024-11-11-revisao-portal.csv",
+          "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
+          "selo": "csjt_cnj",
+          "descricao": "CNJ – iGovTIC-JUD 2024, resultado geral, perguntas 9 a 15 (autodeclarado pelo tribunal)",
+          "consultadoEm": "2026-12-18"
+        }
       }
     },
     {
@@ -6215,7 +6632,8 @@
       ],
       "lacunas": [
         "Não foi localizada a lista de ampla concorrência de Analista TI do concurso 2024/2025.",
-        "O Anexo IV do TRT-15 não foi lido. O quadro ocupado e os cargos vagos de TI ficaram sem dado."
+        "O Anexo IV do TRT-15 não foi lido. O quadro ocupado e os cargos vagos de TI ficaram sem dado.",
+        "Relatório de Gestão 2025 sem números de TIC: O relatório não informa o pessoal de TIC isolado: os 142 somam Escola Judicial e SETIC. A seção de TI (p. 58-59) cita a Res. CNJ 370/2021 e traz orçamento, mas não pessoal. Os déficits de cargos citados (292 em 2025; estimativa de 1.778) são do Tribunal inteiro, não de TIC. A página é a do PDF (impressa 36)."
       ],
       "ticIgov2026": {
         "item171": "Não",
@@ -6230,6 +6648,34 @@
           "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
           "selo": "csjt_cnj",
           "descricao": "CNJ – iGovTIC-JUD 2026, base até o nível de pergunta (autodeclarado e validado pelo CNJ)",
+          "consultadoEm": "2026-12-18"
+        }
+      },
+      "ticRelatorioGestao": {
+        "valor": null,
+        "fonte": {
+          "url": "https://trt15.jus.br/sites/portal/files/transparencia/contas_anuais/2025%20-%20Relat%C3%B3rio%20de%20Gest%C3%A3o.pdf",
+          "selo": "transparencia",
+          "descricao": "Relatório de Gestão 2025 do TRT, p. 37",
+          "consultadoEm": "2026-12-18"
+        },
+        "periodo": "exercício 2025",
+        "detalhe": "O relatório não informa o pessoal de TIC isolado: os 142 somam Escola Judicial e SETIC. A seção de TI (p. 58-59) cita a Res. CNJ 370/2021 e traz orçamento, mas não pessoal. Os déficits de cargos citados (292 em 2025; estimativa de 1.778) são do Tribunal inteiro, não de TIC. A página é a do PDF (impressa 36)."
+      },
+      "ticIgov2024": {
+        "quadroTIC": 110,
+        "necessarios": 128,
+        "ocupados": 110,
+        "vagos": 5,
+        "usuariosInternos": 5364,
+        "turtic": 17377,
+        "observacao": null,
+        "periodo": "ciclo 2024 do iGovTIC-JUD (evidências de setembro de 2023 a maio de 2024)",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/wp-content/uploads/2024/11/igovtic-jud-2024-resultado-geral-2024-11-11-revisao-portal.csv",
+          "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
+          "selo": "csjt_cnj",
+          "descricao": "CNJ – iGovTIC-JUD 2024, resultado geral, perguntas 9 a 15 (autodeclarado pelo tribunal)",
           "consultadoEm": "2026-12-18"
         }
       }
@@ -6634,7 +7080,8 @@
         "O nomeado de 2025 (Lucas Rodrigues Ferreira) era também o 5º do TRT-13."
       ],
       "lacunas": [
-        "Não foram localizados no portal do TRT-16 a relação nominal nem os cargos vagos por especialidade."
+        "Não foram localizados no portal do TRT-16 a relação nominal nem os cargos vagos por especialidade.",
+        "Relatório de Gestão 2025 sem números de TIC: O relatório não informa quadro, vagos, mínimo nem déficit de TIC. O único número de TIC é o de servidores capacitados (40), que não equivale ao total lotado. A força de trabalho geral é de 575 servidores em 31/12/2025 (p. 79). O portal tem à parte um 'Estudo Qualitativo, Quantitativo e de Rotatividade do Quadro Pessoal de TIC - 2025' (Governança de TIC > Relatórios), que não foi lido."
       ],
       "ticIgov2026": {
         "item171": "Não",
@@ -6649,6 +7096,34 @@
           "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
           "selo": "csjt_cnj",
           "descricao": "CNJ – iGovTIC-JUD 2026, base até o nível de pergunta (autodeclarado e validado pelo CNJ)",
+          "consultadoEm": "2026-12-18"
+        }
+      },
+      "ticRelatorioGestao": {
+        "valor": null,
+        "fonte": {
+          "url": "https://www.trt16.jus.br/site/conteudo/transparencia-drupal/contasAnuais/inteiro_teor.php?id=97",
+          "selo": "transparencia",
+          "descricao": "Relatório de Gestão 2025 do TRT, p. 93",
+          "consultadoEm": "2026-12-18"
+        },
+        "periodo": "exercício 2025",
+        "detalhe": "O relatório não informa quadro, vagos, mínimo nem déficit de TIC. O único número de TIC é o de servidores capacitados (40), que não equivale ao total lotado. A força de trabalho geral é de 575 servidores em 31/12/2025 (p. 79). O portal tem à parte um 'Estudo Qualitativo, Quantitativo e de Rotatividade do Quadro Pessoal de TIC - 2025' (Governança de TIC > Relatórios), que não foi lido."
+      },
+      "ticIgov2024": {
+        "quadroTIC": 36,
+        "necessarios": 80,
+        "ocupados": 42,
+        "vagos": 0,
+        "usuariosInternos": 1113,
+        "turtic": 3187,
+        "observacao": null,
+        "periodo": "ciclo 2024 do iGovTIC-JUD (evidências de setembro de 2023 a maio de 2024)",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/wp-content/uploads/2024/11/igovtic-jud-2024-resultado-geral-2024-11-11-revisao-portal.csv",
+          "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
+          "selo": "csjt_cnj",
+          "descricao": "CNJ – iGovTIC-JUD 2024, resultado geral, perguntas 9 a 15 (autodeclarado pelo tribunal)",
           "consultadoEm": "2026-12-18"
         }
       }
@@ -7057,6 +7532,37 @@
           "descricao": "CNJ – iGovTIC-JUD 2026, base até o nível de pergunta (autodeclarado e validado pelo CNJ)",
           "consultadoEm": "2026-12-18"
         }
+      },
+      "ticRelatorioGestao": {
+        "valor": {
+          "dataBase": "2025-05",
+          "deficit": 24
+        },
+        "fonte": {
+          "url": "https://portal.trt17.jus.br/documents/237396/250819/relat%C3%B3rio+de+gest%C3%A3o+2025+v2.pdf/87ce0434-ecf8-b464-1350-f63a88a22179?version=1.0&download=true",
+          "selo": "transparencia",
+          "descricao": "Relatório de Gestão 2025 do TRT, p. 65",
+          "consultadoEm": "2026-12-18"
+        },
+        "periodo": "exercício 2025",
+        "detalhe": "[...] Resolução n.º 370/2021, que estabelece a Estratégia Nacional de TIC do Poder Judiciário (ENTIC-JUD) para o sexênio 2021-2026 e trata do quantitativo mínimo para a força de trabalho de TIC nos Tribunais. No último levantamento realizado para o iGovTIC-JUD em maio de 2025, e considerando o quadro atual de servidores lotados na SETIC, a área atua hoje com apenas 72,62% da força de trabalho necessária (déficit de 24 servidores)."
+      },
+      "ticIgov2024": {
+        "quadroTIC": 53,
+        "necessarios": 82,
+        "ocupados": 62,
+        "vagos": 0,
+        "usuariosInternos": 1216,
+        "turtic": 3312,
+        "observacao": null,
+        "periodo": "ciclo 2024 do iGovTIC-JUD (evidências de setembro de 2023 a maio de 2024)",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/wp-content/uploads/2024/11/igovtic-jud-2024-resultado-geral-2024-11-11-revisao-portal.csv",
+          "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
+          "selo": "csjt_cnj",
+          "descricao": "CNJ – iGovTIC-JUD 2024, resultado geral, perguntas 9 a 15 (autodeclarado pelo tribunal)",
+          "consultadoEm": "2026-12-18"
+        }
       }
     },
     {
@@ -7456,7 +7962,8 @@
       ],
       "lacunas": [
         "O painel não traz data de nomeação por candidato (só 4 portarias anexadas, nenhuma de Analista TI). Por isso não há nomeações por ano.",
-        "A consulta 35 tem séries mensais (referências anteriores) que permitiriam estimar a vacância; isso não foi feito."
+        "A consulta 35 tem séries mensais (referências anteriores) que permitiriam estimar a vacância; isso não foi feito.",
+        "Relatório de Gestão 2025 sem números de TIC: Relatório Integrado de Gestão do exercício 2025: o arquivo está cadastrado como 'Relatório Integrado de Gestão 2026', na pasta 'Relatórios Anuais - Exercício 2025' (Transparência > Auditoria e Prestação de Contas). O Tribunal deu ciência dele pela RA STP 54/2026. A seção 5.7 (p. 58-66) cita a Res. CNJ 370/2021 e a 'Política de Gestão de Pessoal de TIC (RA nº 57/2025)', mas o relatório não traz nenhum número de pessoal de TIC."
       ],
       "ticIgov2026": {
         "item171": "Não",
@@ -7471,6 +7978,34 @@
           "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
           "selo": "csjt_cnj",
           "descricao": "CNJ – iGovTIC-JUD 2026, base até o nível de pergunta (autodeclarado e validado pelo CNJ)",
+          "consultadoEm": "2026-12-18"
+        }
+      },
+      "ticRelatorioGestao": {
+        "valor": null,
+        "fonte": {
+          "url": "https://sistemas.trt18.jus.br/transparencia-api/documento/9687/download/11711",
+          "selo": "transparencia",
+          "descricao": "Relatório de Gestão 2025 do TRT",
+          "consultadoEm": "2026-12-18"
+        },
+        "periodo": "exercício 2025",
+        "detalhe": "Relatório Integrado de Gestão do exercício 2025: o arquivo está cadastrado como 'Relatório Integrado de Gestão 2026', na pasta 'Relatórios Anuais - Exercício 2025' (Transparência > Auditoria e Prestação de Contas). O Tribunal deu ciência dele pela RA STP 54/2026. A seção 5.7 (p. 58-66) cita a Res. CNJ 370/2021 e a 'Política de Gestão de Pessoal de TIC (RA nº 57/2025)', mas o relatório não traz nenhum número de pessoal de TIC."
+      },
+      "ticIgov2024": {
+        "quadroTIC": 77,
+        "necessarios": 103,
+        "ocupados": 72,
+        "vagos": 1,
+        "usuariosInternos": 2190,
+        "turtic": 5863,
+        "observacao": null,
+        "periodo": "ciclo 2024 do iGovTIC-JUD (evidências de setembro de 2023 a maio de 2024)",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/wp-content/uploads/2024/11/igovtic-jud-2024-resultado-geral-2024-11-11-revisao-portal.csv",
+          "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
+          "selo": "csjt_cnj",
+          "descricao": "CNJ – iGovTIC-JUD 2024, resultado geral, perguntas 9 a 15 (autodeclarado pelo tribunal)",
           "consultadoEm": "2026-12-18"
         }
       }
@@ -7880,6 +8415,37 @@
           "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
           "selo": "csjt_cnj",
           "descricao": "CNJ – iGovTIC-JUD 2026, base até o nível de pergunta (autodeclarado e validado pelo CNJ)",
+          "consultadoEm": "2026-12-18"
+        }
+      },
+      "ticRelatorioGestao": {
+        "valor": {
+          "vagosTIC": 1,
+          "servidoresTIC": 47
+        },
+        "fonte": {
+          "url": "https://site.trt19.jus.br/sites/default/files/2026-03/54311.pdf",
+          "selo": "transparencia",
+          "descricao": "Relatório de Gestão 2025 do TRT, p. 63",
+          "consultadoEm": "2026-12-18"
+        },
+        "periodo": "exercício 2025",
+        "detalhe": "p.63: \"Para fins desse cálculo, foi considerado o quantitativo de 571 servidores, excluindo-se os servidores lotados na Escola Judicial, no total de 8, e na Secretaria de Tecnologia da Informação e Comunicação, no total de 47\". p.64: \"Atualmente, o Tribunal registra 20 cargos vagos, distribuídos da seguinte forma: [...] 1 de Técnico Judiciário – Tecnologia da Informação [...] A exceção é o cargo de Técnico Judiciário – Tecnologia da Informação, cuja vacância decorreu de posse em cargo inacumulável.\" p.113: \"incluindo esforços recentes para ampliar o quadro de servidores, apesar do quadro de pessoal especializado em TIC continuar abaixo do mínimo previsto pelo CNJ.\""
+      },
+      "ticIgov2024": {
+        "quadroTIC": 42,
+        "necessarios": 64,
+        "ocupados": 29,
+        "vagos": 13,
+        "usuariosInternos": 831,
+        "turtic": 2265,
+        "observacao": null,
+        "periodo": "ciclo 2024 do iGovTIC-JUD (evidências de setembro de 2023 a maio de 2024)",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/wp-content/uploads/2024/11/igovtic-jud-2024-resultado-geral-2024-11-11-revisao-portal.csv",
+          "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
+          "selo": "csjt_cnj",
+          "descricao": "CNJ – iGovTIC-JUD 2024, resultado geral, perguntas 9 a 15 (autodeclarado pelo tribunal)",
           "consultadoEm": "2026-12-18"
         }
       }
@@ -8296,6 +8862,36 @@
           "descricao": "CNJ – iGovTIC-JUD 2026, base até o nível de pergunta (autodeclarado e validado pelo CNJ)",
           "consultadoEm": "2026-12-18"
         }
+      },
+      "ticRelatorioGestao": {
+        "valor": {
+          "servidoresTIC": 29
+        },
+        "fonte": {
+          "url": "https://www.trt20.jus.br/images/automatico/sci/prestacao_de_contas/3%20-%20Relat%C3%B3rios%20de%20Gest%C3%A3o/0_2025/Relat%C3%B3rio%20de%20Gest%C3%A3o%202025.pdf",
+          "selo": "transparencia",
+          "descricao": "Relatório de Gestão 2025 do TRT, p. 51",
+          "consultadoEm": "2026-12-18"
+        },
+        "periodo": "exercício 2025",
+        "detalhe": "p.51 (infográfico 'ESTRUTURA DE TIC', seção 19. Gestão da Tecnologia da Informação): \"29 Servidores na área de TIC\"."
+      },
+      "ticIgov2024": {
+        "quadroTIC": 33,
+        "necessarios": 58,
+        "ocupados": 30,
+        "vagos": 3,
+        "usuariosInternos": 784,
+        "turtic": 1962,
+        "observacao": null,
+        "periodo": "ciclo 2024 do iGovTIC-JUD (evidências de setembro de 2023 a maio de 2024)",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/wp-content/uploads/2024/11/igovtic-jud-2024-resultado-geral-2024-11-11-revisao-portal.csv",
+          "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
+          "selo": "csjt_cnj",
+          "descricao": "CNJ – iGovTIC-JUD 2024, resultado geral, perguntas 9 a 15 (autodeclarado pelo tribunal)",
+          "consultadoEm": "2026-12-18"
+        }
       }
     },
     {
@@ -8687,7 +9283,8 @@
       "lacunas": [
         "Não acessei o 'Painel de quadro de vagas' do TRT-21, que pode ter dados por especialidade.",
         "Não encontrei relação nominal com especialidade.",
-        "Não está claro se a nomeação do 1º colocado chegou a sair no DOU antes da desistência."
+        "Não está claro se a nomeação do 1º colocado chegou a sair no DOU antes da desistência.",
+        "Relatório de Gestão 2025 sem números de TIC: O relatório não informa números de pessoal de TIC. A seção de TIC (p.94-98) traz apenas o iGovTIC-JUD 2025 (nota 86,07, nível Excelência, tema 'Pessoas' 80,00), contratações, chamados e metas não alcançadas. A seção de pessoal (p.76) informa 26 saídas e 26 cargos vagos em 2025 no tribunal inteiro, sem separar TIC. As páginas 76 e 94-98 são imagens e foram conferidas visualmente."
       ],
       "ticIgov2026": {
         "item171": "Não",
@@ -8702,6 +9299,34 @@
           "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
           "selo": "csjt_cnj",
           "descricao": "CNJ – iGovTIC-JUD 2026, base até o nível de pergunta (autodeclarado e validado pelo CNJ)",
+          "consultadoEm": "2026-12-18"
+        }
+      },
+      "ticRelatorioGestao": {
+        "valor": null,
+        "fonte": {
+          "url": "https://www.trt21.jus.br/sites/default/files/expedientes/Relat%C3%B3rioGest%C3%A3o/Relat%C3%B3rio%20de%20Gest%C3%A3o%202025_0.pdf",
+          "selo": "transparencia",
+          "descricao": "Relatório de Gestão 2025 do TRT",
+          "consultadoEm": "2026-12-18"
+        },
+        "periodo": "exercício 2025",
+        "detalhe": "O relatório não informa números de pessoal de TIC. A seção de TIC (p.94-98) traz apenas o iGovTIC-JUD 2025 (nota 86,07, nível Excelência, tema 'Pessoas' 80,00), contratações, chamados e metas não alcançadas. A seção de pessoal (p.76) informa 26 saídas e 26 cargos vagos em 2025 no tribunal inteiro, sem separar TIC. As páginas 76 e 94-98 são imagens e foram conferidas visualmente."
+      },
+      "ticIgov2024": {
+        "quadroTIC": 35,
+        "necessarios": 72,
+        "ocupados": 39,
+        "vagos": 0,
+        "usuariosInternos": 1219,
+        "turtic": 2684,
+        "observacao": null,
+        "periodo": "ciclo 2024 do iGovTIC-JUD (evidências de setembro de 2023 a maio de 2024)",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/wp-content/uploads/2024/11/igovtic-jud-2024-resultado-geral-2024-11-11-revisao-portal.csv",
+          "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
+          "selo": "csjt_cnj",
+          "descricao": "CNJ – iGovTIC-JUD 2024, resultado geral, perguntas 9 a 15 (autodeclarado pelo tribunal)",
           "consultadoEm": "2026-12-18"
         }
       }
@@ -9114,6 +9739,36 @@
           "descricao": "CNJ – iGovTIC-JUD 2026, base até o nível de pergunta (autodeclarado e validado pelo CNJ)",
           "consultadoEm": "2026-12-18"
         }
+      },
+      "ticRelatorioGestao": {
+        "valor": {
+          "deficitPct": 0.5
+        },
+        "fonte": {
+          "url": "https://www.trt22.jus.br/sites/default/files/drive-imce/governanca-estrategia/relatorio-gestao/Relat%C3%B3rio%20de%20Gest%C3%A3o%20TRT22%202025%20v1.0_Assinado.pdf",
+          "selo": "transparencia",
+          "descricao": "Relatório de Gestão 2025 do TRT, p. 100",
+          "consultadoEm": "2026-12-18"
+        },
+        "periodo": "exercício 2025",
+        "detalhe": "p.100 (Gestão da Tecnologia e Informação – Desafios): \"Défict de 50% em relação ao número mínimo de servidores da área de TIC definido pelo CNJ.\""
+      },
+      "ticIgov2024": {
+        "quadroTIC": 34,
+        "necessarios": 56,
+        "ocupados": 34,
+        "vagos": 0,
+        "usuariosInternos": 581,
+        "turtic": 1877,
+        "observacao": null,
+        "periodo": "ciclo 2024 do iGovTIC-JUD (evidências de setembro de 2023 a maio de 2024)",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/wp-content/uploads/2024/11/igovtic-jud-2024-resultado-geral-2024-11-11-revisao-portal.csv",
+          "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
+          "selo": "csjt_cnj",
+          "descricao": "CNJ – iGovTIC-JUD 2024, resultado geral, perguntas 9 a 15 (autodeclarado pelo tribunal)",
+          "consultadoEm": "2026-12-18"
+        }
       }
     },
     {
@@ -9498,7 +10153,8 @@
         "O texto do edital foi lido numa cópia em portal de notícias e conferido na página oficial da FCC: datas, cargos e remuneração batem."
       ],
       "lacunas": [
-        "O Anexo IV do TRT-23 não separa por especialidade, e não encontrei relação nominal nem lista oficial de nomeados do concurso de 2022."
+        "O Anexo IV do TRT-23 não separa por especialidade, e não encontrei relação nominal nem lista oficial de nomeados do concurso de 2022.",
+        "Relatório de Gestão 2025 sem números de TIC: Relatório publicado na página Transparência > Auditoria e Prestação de Contas. O metadado do PDF ainda tem o título 'Em elaboração (Versão 2)'. As páginas indicadas são as do PDF; as impressas são uma a menos (a p.88 do PDF corresponde à p.87 impressa). O relatório só traz postos críticos de TIC: chefias de banco de dados, servidores de aplicação, sistemas operacionais, suporte ao PJe, arquitetura e redes, além de servidores de TIC do PJe. Não traz quadro total, número de servidores, mínimo exigido nem déficit de TIC. Os 'desligamentos' são de postos e podem incluir movimentação interna, por isso não foram registrados como 'saidas'. A Figura 50 é imagem e foi lida visualmente. O Gráfico 10 (p.83) informa 38 cargos vagos no tribunal inteiro em dezembro de 2025, sem separar TIC."
       ],
       "ticIgov2026": {
         "item171": null,
@@ -9513,6 +10169,34 @@
           "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
           "selo": "csjt_cnj",
           "descricao": "CNJ – iGovTIC-JUD 2026, base até o nível de pergunta (autodeclarado e validado pelo CNJ)",
+          "consultadoEm": "2026-12-18"
+        }
+      },
+      "ticRelatorioGestao": {
+        "valor": null,
+        "fonte": {
+          "url": "https://portal.trt23.jus.br/portal/sites/portal/files/groups/dg/relatorio_de_gestao_do_exercicio_de_2025_1.pdf",
+          "selo": "transparencia",
+          "descricao": "Relatório de Gestão 2025 do TRT, p. 88",
+          "consultadoEm": "2026-12-18"
+        },
+        "periodo": "exercício 2025",
+        "detalhe": "Relatório publicado na página Transparência > Auditoria e Prestação de Contas. O metadado do PDF ainda tem o título 'Em elaboração (Versão 2)'. As páginas indicadas são as do PDF; as impressas são uma a menos (a p.88 do PDF corresponde à p.87 impressa). O relatório só traz postos críticos de TIC: chefias de banco de dados, servidores de aplicação, sistemas operacionais, suporte ao PJe, arquitetura e redes, além de servidores de TIC do PJe. Não traz quadro total, número de servidores, mínimo exigido nem déficit de TIC. Os 'desligamentos' são de postos e podem incluir movimentação interna, por isso não foram registrados como 'saidas'. A Figura 50 é imagem e foi lida visualmente. O Gráfico 10 (p.83) informa 38 cargos vagos no tribunal inteiro em dezembro de 2025, sem separar TIC."
+      },
+      "ticIgov2024": {
+        "quadroTIC": 48,
+        "necessarios": 82,
+        "ocupados": 59,
+        "vagos": 1,
+        "usuariosInternos": 1246,
+        "turtic": 3412,
+        "observacao": null,
+        "periodo": "ciclo 2024 do iGovTIC-JUD (evidências de setembro de 2023 a maio de 2024)",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/wp-content/uploads/2024/11/igovtic-jud-2024-resultado-geral-2024-11-11-revisao-portal.csv",
+          "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
+          "selo": "csjt_cnj",
+          "descricao": "CNJ – iGovTIC-JUD 2024, resultado geral, perguntas 9 a 15 (autodeclarado pelo tribunal)",
           "consultadoEm": "2026-12-18"
         }
       }
@@ -9936,6 +10620,36 @@
           "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
           "selo": "csjt_cnj",
           "descricao": "CNJ – iGovTIC-JUD 2026, base até o nível de pergunta (autodeclarado e validado pelo CNJ)",
+          "consultadoEm": "2026-12-18"
+        }
+      },
+      "ticRelatorioGestao": {
+        "valor": {
+          "saidas": 3
+        },
+        "fonte": {
+          "url": "https://www.trt24.jus.br/documents/20182/9127038/Relat%C3%B3rio+de+Gest%C3%A3o+2025",
+          "selo": "transparencia",
+          "descricao": "Relatório de Gestão 2025 do TRT, p. 96",
+          "consultadoEm": "2026-12-18"
+        },
+        "periodo": "exercício 2025",
+        "detalhe": "p.96 (Desafios): \"A SETIC enfrenta um cenário sensível em sua força de trabalho em razão da redução de 12 profissionais em um curto espaço de tempo [...] A principal redução ocorreu na Central de Atendimento, que perdeu sete colaboradores em razão do encerramento de contrato [...] Além disso, três servidores tomaram posse em outros órgãos públicos\". p.41 (fraquezas na análise SWOT): \"Carência de pessoal especialista da área de TI e demais unidades administrativas (Força de Trabalho)\"."
+      },
+      "ticIgov2024": {
+        "quadroTIC": 36,
+        "necessarios": 74,
+        "ocupados": 43,
+        "vagos": 0,
+        "usuariosInternos": 1105,
+        "turtic": 2805,
+        "observacao": null,
+        "periodo": "ciclo 2024 do iGovTIC-JUD (evidências de setembro de 2023 a maio de 2024)",
+        "fonte": {
+          "url": "https://www.cnj.jus.br/wp-content/uploads/2024/11/igovtic-jud-2024-resultado-geral-2024-11-11-revisao-portal.csv",
+          "pagina": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/comite-nacional-de-gestao-de-tecnologia-da-informacao-e-comunicacao-do-poder-judiciario/resultado-do-questionario-de-tic/",
+          "selo": "csjt_cnj",
+          "descricao": "CNJ – iGovTIC-JUD 2024, resultado geral, perguntas 9 a 15 (autodeclarado pelo tribunal)",
           "consultadoEm": "2026-12-18"
         }
       }

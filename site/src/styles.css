@@ -646,6 +646,25 @@ a.badge {
   color: var(--text-muted);
 }
 
+table.data-table.ranking-ti {
+  font-size: 0.82rem;
+}
+
+table.data-table.ranking-ti th {
+  white-space: normal;
+  vertical-align: bottom;
+  padding: 8px 6px;
+  font-size: 0.7rem;
+}
+
+table.data-table.ranking-ti td {
+  padding: 8px 6px;
+}
+
+table.data-table.ranking-ti .topo-meta {
+  white-space: normal;
+}
+
 table.data-table.mini-table {
   font-size: 0.78rem;
 }
